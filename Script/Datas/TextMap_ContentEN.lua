@@ -13346,13 +13346,13 @@ Complete any Phoxhunter Commission
           ContentEN = "Class Never Dismisses"
         },
         EQUIP_150201_DESC = {
-          ContentEN = "Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by <H>Lady Nifle</>'s [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s."
+          ContentEN = "<H>Lady Nifle</>'s Passive Skill Level +10. Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s."
         },
         EQUIP_150202_DESC = {
-          ContentEN = "<H>Lady Nifle</> no longer switches to [Lunar Hunt] after casting [Solar Eclipse]."
+          ContentEN = "<H>Lady Nifle</>'s Combat Skill Level +10. Lady Nifle no longer switches to [Lunar Hunt] after casting [Solar Eclipse]."
         },
         EQUIP_150203_DESC = {
-          ContentEN = "<H>Lady Nifle</>'s [Lunar Hunt] deals #1 more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt]."
+          ContentEN = "<H>Lady Nifle</>'s Combat Skill Level +10. [Lunar Hunt] deals #1 more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt]."
         },
         EQUIP_150401_DESC = {
           ContentEN = "<H>Su Yi</>'s [Soar] now lasts indefinitely. At 10 stacks, her Skill Speed increases by #1 and [Sword Aflash]'s ammo cost is set to 3 per attack."
@@ -13364,28 +13364,28 @@ Complete any Phoxhunter Commission
           ContentEN = "The damage multiplier of <H>Jagged Growl</>'s projectiles increases by 120%. Multishot now increases the duration of the primary projectile instead of firing additional projectiles. Up to 3 primary projectiles can be active at once."
         },
         EQUIP_210101_DESC = {
-          ContentEN = "Each time <H>Rebecca</>'s [Aurelia Aurita] attacks, it has a #1 chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of #2."
+          ContentEN = "<H>Rebecca</>'s Combat Skill +10. Each time [Aurelia Aurita] attacks, it has a #1 chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of #2."
         },
         EQUIP_240101_DESC = {
-          ContentEN = "The Skill Intensity Increase granted by <H>Fushu</>'s [Nine-Needle Therapy] is no longer capped."
+          ContentEN = "<H>Fushu</>'s Ultimate Skill Level +10. The Skill Intensity Increase granted by [Nine-Needle Therapy] is no longer capped."
         },
         EQUIP_240102_DESC = {
-          ContentEN = "When <H>Fushu</> casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, her PEN stats increase by #1 of her Skill Intensity."
+          ContentEN = "<H>Fushu</>'s Ultimate Skill Level +10. When she casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, she gains PEN to all elements equal to #1 of her Skill Intensity."
         },
         EQUIP_240103_DESC = {
           ContentEN = "<H>Fushu</>'s Intron Lv. 6 effect changes to: While the ATK Speed Increase from [Holistic Harmony] is active, she gains #1 additional damage of each type: Hydro, Pyro, Anemo and Electro."
         },
         EQUIP_310201_DESC = {
-          ContentEN = "<H>Hilda</>'s [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to #1 and damage multiplier to #2."
+          ContentEN = "<H>Hilda</>'s Ultimate Skill Level +10. [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to #1 and damage multiplier to #2."
         },
         EQUIP_310202_DESC = {
-          ContentEN = "While <H>Hilda</>'s [Elegant Anger] is active, she deals #1 more damage, and her ranged weapon automatically reloads when its magazine is empty."
+          ContentEN = "<H>Hilda</>'s Passive Skill Level +10. While [Elegant Anger] is active, she deals #1 more damage, and her ranged weapon automatically reloads when its magazine is empty."
         },
         EQUIP_320301_DESC = {
-          ContentEN = "<H>Katya</>'s [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by #1 in [Rapid Fire Mode], #2 in [Piercing Mode] and #3 in [Bombardment Mode]."
+          ContentEN = "<H>Katya</>'s Ultimate Skill Level +10. [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by #1 in [Rapid Fire Mode], #2 in [Piercing Mode] and #3 in [Bombardment Mode]. "
         },
         EQUIP_320302_DESC = {
-          ContentEN = "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds #1, it consumes #2 stacks of [Pyro Disruption] on its target, dealing one additional instance of #3 Pyro Overflow Damage to that target."
+          ContentEN = "<H>Katya</>'s Passive Skill Level +10. [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds #1, it consumes #2 stacks of [Pyro Disruption] on its target, dealing one additional instance of #3 Pyro Overflow Damage to that target."
         },
         EQUIP_PASSIVE_COMBOCRITCOMBO_DESC = {
           ContentEN = "When a Normal Attack deals damage, that hit gains #1 CRIT Chance if your Combo Points are at their maximum, and has a #3 chance to deal double damage if your HP is above #2."
@@ -13397,13 +13397,13 @@ Complete any Phoxhunter Commission
           ContentEN = "After you dodge, your Movement Speed increases by #1 for #2 seconds."
         },
         EQUIP_PASSIVE_FIRE_WEAKNESS_DESC = {
-          ContentEN = "When a Pyro character deals Skill DMG, they have a #1 chance to apply #2 Pyro Vulnerability to the target for #3 seconds."
+          ContentEN = "When a Pyro character deals Skill DMG, they have a #1 chance to apply #2 Pyro Weakness (increased Pyro DMG taken) to the target for #3s."
         },
         EQUIP_PASSIVE_HEAL_PENETRATION_DESC = {
           ContentEN = "When you heal a target, all their PEN stats increase by #1 for #2 seconds."
         },
         EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC = {
-          ContentEN = "After a Helix Leap, the Damage Dealt by your next Plunging Attack is increased by #1."
+          ContentEN = "After a Helix Leap, the Damage Dealt by your Plunging Attack is increased by #1 for #2s."
         },
         EQUIP_PASSIVE_LIGHT_DISORDER_DESC = {
           ContentEN = "When a Lumino character triggers Element Disruption, their Skill DMG increases by #1 for #2 seconds."
@@ -13424,7 +13424,7 @@ Complete any Phoxhunter Commission
           ContentEN = "When an Electro character deals Skill DMG, they have a #1 chance to deal that damage again."
         },
         EQUIP_PASSIVE_ULTIMATE_MORALE_DESC = {
-          ContentEN = "After you cast your Ultimate Skill, your allies gain #1 Morale for #2 seconds."
+          ContentEN = "After casting your Ultimate Skill, all other allies gain #1 Morale and #3 Skill Speed indefinitely."
         },
         EQUIP_PASSIVE_WATER_IGNORE_DEF_DESC = {
           ContentEN = "A Hydro character's Summons ignore #1 of the target's DEF when dealing damage."
@@ -14399,13 +14399,13 @@ Complete any Phoxhunter Commission
           ContentEN = "Complete \"Who's the Undercover?\" <H>5</> times"
         },
         Event_Des_101001 = {
-          ContentEN = "Log in for  for 7 days to claim rewards"
+          ContentEN = "Log in for 7 days to claim rewards"
         },
         Event_Des_101002 = {
           ContentEN = "Log in for 7 days to claim rewards"
         },
         Event_Des_101003 = {
-          ContentEN = "Log in for  for 7 days to claim rewards"
+          ContentEN = "Log in for 7 days to claim rewards"
         },
         Event_Des_101004 = {
           ContentEN = [[
@@ -15304,7 +15304,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
           ContentEN = "Defeat <H>Sibylle</> in the Nocturnal Labyrinth on <H>Extreme Ⅷ</> difficulty or higher"
         },
         Event_TargetDes_1020060505 = {
-          ContentEN = "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅸ</> difficulty or higher"
+          ContentEN = "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅷ</> difficulty or higher"
         },
         Event_TargetDes_1020060506 = {
           ContentEN = "Socket gems at <H>Level 4</> or above into <H>Blue</>-tier or higher Transcendence Gear a total of <H>10</> times"
@@ -16737,13 +16737,13 @@ The transferred [Electric Charge] retains its remaining duration, allowing the e
           ContentEN = "While in [Deadeye Domain], gain Invisibility if other allies are detectable by enemies. Hold the Combat Skill to automatically lock onto elite enemies. Hold the Combat Skill again or exit [Deadeye Domain] to cancel the lock.\nWhile in [Deadeye Domain], when Skill Speed exceeds #1, Skill DMG dealt gains an independent damage multiplier equal to [Skill Speed × #5]%."
         },
         GRADEUP_4103_03 = {
-          ContentEN = "[Surge Strike] Level +2; [Vortex Shot] Level +1."
+          ContentEN = "[Surge Strike] Level +2; [Electro Coordination] Level +1."
         },
         GRADEUP_4103_04 = {
           ContentEN = "While in [Deadeye Domain], gain a additional stack of [Steady Aim] every #2s. Each stack of [Steady Aim] additionally grants +#3 Morale."
         },
         GRADEUP_4103_05 = {
-          ContentEN = "[Electro Coordination] Level +2; [Vortex Shot] Level +1."
+          ContentEN = "[Vortex Shot] Level +2; [Electro Coordination] Level +1."
         },
         GRADEUP_4103_06 = {
           ContentEN = "Enemies within a radius of #6 can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by #4."
@@ -18785,7 +18785,7 @@ Current Guild Level Cap: Lv. 10]]
           ContentEN = "Are you sure you want to receive <H>%s</>?"
         },
         Kajia_Observe_enterstation = {
-          ContentEN = "Fence at the Entrance"
+          ContentEN = "Barrier at the Entrance"
         },
         Kajia_Observe_person = {
           ContentEN = "Two People Talking"
@@ -18938,7 +18938,7 @@ Current Guild Level Cap: Lv. 10]]
   },
   {
     MinKey = "MAINUIGUIDE_TITLE_DELIVERY",
-    MaxKey = "MAIN_UI_MATCH",
+    MaxKey = "MAIN_UI_GUIDEBOOK",
     Loader = function()
       return {
         MAINUIGUIDE_TITLE_DELIVERY = {ContentEN = "Teleport"},
@@ -19266,6 +19266,21 @@ Current Guild Level Cap: Lv. 10]]
         MAINUIGUIDE_TITLE_Saiqi_2 = {
           ContentEN = "Fluorescent Eclosion"
         },
+        MAINUIGUIDE_TITLE_SeasonAbyss = {
+          ContentEN = "Helix Labyrinth"
+        },
+        MAINUIGUIDE_TITLE_SeasonBagEquipment = {
+          ContentEN = "Inventory & Equipment"
+        },
+        MAINUIGUIDE_TITLE_SeasonBoss = {
+          ContentEN = "Nocturnal Labyrinth"
+        },
+        MAINUIGUIDE_TITLE_SeasonQuest = {
+          ContentEN = "Journey Quests"
+        },
+        MAINUIGUIDE_TITLE_SeasonTalent = {
+          ContentEN = "Transcendence Talents"
+        },
         MAINUIGUIDE_TITLE_ShanYe_1 = {
           ContentEN = "Dual-Shape Propeller"
         },
@@ -19441,22 +19456,22 @@ Current Guild Level Cap: Lv. 10]]
         MAIN_UI_GACHA = {ContentEN = "Myriad"},
         MAIN_UI_GAMEEVENT = {ContentEN = "Events"},
         MAIN_UI_GM = {ContentEN = "GM"},
-        MAIN_UI_GUIDEBOOK = {ContentEN = "Tutorials"},
+        MAIN_UI_GUIDEBOOK = {ContentEN = "Tutorials"}
+      }
+    end
+  },
+  {
+    MinKey = "MAIN_UI_GUILD",
+    MaxKey = "MESSAGE_LOADING_430",
+    Loader = function()
+      return {
         MAIN_UI_GUILD = {ContentEN = "Guild"},
         MAIN_UI_HARDBOSS = {
           ContentEN = "Nocturnal Echoes"
         },
         MAIN_UI_MAIL = {ContentEN = "Mailbox"},
         MAIN_UI_MAP = {ContentEN = "Map"},
-        MAIN_UI_MATCH = {ContentEN = "Match"}
-      }
-    end
-  },
-  {
-    MinKey = "MAIN_UI_MEMORY",
-    MaxKey = "MESSAGE_LOADING_435",
-    Loader = function()
-      return {
+        MAIN_UI_MATCH = {ContentEN = "Match"},
         MAIN_UI_MEMORY = {
           ContentEN = "Story Archive"
         },
@@ -20048,7 +20063,15 @@ Smash: Further weakens target's Stance.]]
         },
         MESSAGE_LOADING_430 = {
           ContentEN = "The personal train of Sibylle Mason, leader of the 13th Legion. Its exterior is solemn and imposing. Since the 13th Legion has no fixed base, this train can appear anywhere — hence the rumour among train enthusiasts: catching a glimpse of it brings good luck."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_LOADING_431",
+    MaxKey = "MESSAGE_TITLE_LOADING_441",
+    Loader = function()
+      return {
         MESSAGE_LOADING_431 = {
           ContentEN = "A valley outside Flodia Bloomfield Station, left unnamed by anyone. Only the roaring trains that race past each day bear witness to its existence."
         },
@@ -20063,15 +20086,7 @@ Smash: Further weakens target's Stance.]]
         },
         MESSAGE_LOADING_435 = {
           ContentEN = "The Greenwich Archaeological Society has branches across the continent, each with its own protected headquarters."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_LOADING_436",
-    MaxKey = "MESSAGE_TITLE_LOADING_46_PC",
-    Loader = function()
-      return {
+        },
         MESSAGE_LOADING_436 = {
           ContentEN = "A mountainous region in southern Flagson. Arcano, named after the mountain, once stood on a plateau high among its peaks."
         },
@@ -20578,7 +20593,15 @@ Smash: Further weakens target's Stance.]]
         MESSAGE_TITLE_LOADING_440 = {ContentEN = "???"},
         MESSAGE_TITLE_LOADING_441 = {
           ContentEN = "Pond of Slumber"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_TITLE_LOADING_442",
+    MaxKey = "MOD_NAME_1314",
+    Loader = function()
+      return {
         MESSAGE_TITLE_LOADING_442 = {
           ContentEN = "Lonza Fortress"
         },
@@ -20593,15 +20616,7 @@ Smash: Further weakens target's Stance.]]
         },
         MESSAGE_TITLE_LOADING_46_PC = {
           ContentEN = "The Pages of Time"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_TITLE_LOADING_47_PC",
-    MaxKey = "MOD_NAME_1322",
-    Loader = function()
-      return {
+        },
         MESSAGE_TITLE_LOADING_47_PC = {
           ContentEN = "You're on, detective"
         },
@@ -21158,7 +21173,15 @@ Smash: Further weakens target's Stance.]]
           ContentEN = "Intrepidity"
         },
         MOD_NAME_1313 = {ContentEN = "Duel"},
-        MOD_NAME_1314 = {ContentEN = "Trapped"},
+        MOD_NAME_1314 = {ContentEN = "Trapped"}
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_1315",
+    MaxKey = "MOD_NAME_3342",
+    Loader = function()
+      return {
         MOD_NAME_1315 = {ContentEN = "Surge"},
         MOD_NAME_1316 = {ContentEN = "Relentless"},
         MOD_NAME_1317 = {
@@ -21169,15 +21192,7 @@ Smash: Further weakens target's Stance.]]
         },
         MOD_NAME_1322 = {
           ContentEN = "Seawave·Wildfire"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_1323",
-    MaxKey = "MOD_NAME_3404",
-    Loader = function()
-      return {
+        },
         MOD_NAME_1323 = {
           ContentEN = "Inferno·Wildfire"
         },
@@ -21614,7 +21629,15 @@ Smash: Further weakens target's Stance.]]
         MOD_NAME_3331 = {ContentEN = "Hunt"},
         MOD_NAME_3332 = {ContentEN = "Carefree"},
         MOD_NAME_3341 = {ContentEN = "Frugality"},
-        MOD_NAME_3342 = {ContentEN = "Reversal"},
+        MOD_NAME_3342 = {ContentEN = "Reversal"}
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_3343",
+    MaxKey = "Mail_Title_10064",
+    Loader = function()
+      return {
         MOD_NAME_3343 = {ContentEN = "Decay"},
         MOD_NAME_3401 = {
           ContentEN = "Furious Blast"
@@ -21625,15 +21648,7 @@ Smash: Further weakens target's Stance.]]
         MOD_NAME_3403 = {ContentEN = "Converge"},
         MOD_NAME_3404 = {
           ContentEN = "Speed Boost"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_3405",
-    MaxKey = "Mail_Title_10069",
-    Loader = function()
-      return {
+        },
         MOD_NAME_3405 = {ContentEN = "Stall"},
         MOD_NAME_3411 = {ContentEN = "Coercion"},
         MOD_NAME_3501 = {
@@ -22228,7 +22243,15 @@ Your unclaimed prediction rewards from the yesterday's [Golden Journey: Geniemon
         },
         Mail_Title_10064 = {
           ContentEN = "Festive Thanks: The End Delayed by Three Days"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mail_Title_10065",
+    MaxKey = "Message_Guide_Dungeon_10_Pad",
+    Loader = function()
+      return {
         Mail_Title_10065 = {
           ContentEN = "Festive Thanks: Off We Go! Into the Unknown"
         },
@@ -22243,15 +22266,7 @@ Your unclaimed prediction rewards from the yesterday's [Golden Journey: Geniemon
         },
         Mail_Title_10069 = {
           ContentEN = "Refund Abuse Notice"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mail_Title_10071",
-    MaxKey = "Message_Guide_Dungeon_13_Pad",
-    Loader = function()
-      return {
+        },
         Mail_Title_10071 = {
           ContentEN = "Your account has been placed under disciplinary action"
         },
@@ -22644,10 +22659,10 @@ Each weapon can be assigned to only 1 Combat Partner.]]
           ContentEN = "Press to select <H>Armoury</> and enter the Armoury screen"
         },
         Message_Guide_ChangeColor_2 = {
-          ContentEN = "Select <H>Skin</>"
+          ContentEN = "Select <H>Cosmetics</>"
         },
         Message_Guide_ChangeColor_2_Pad = {
-          ContentEN = "Press to enter the <H>Skin</> screen"
+          ContentEN = "Press to enter the <H>Cosmetics</> screen"
         },
         Message_Guide_ChangeColor_3 = {
           ContentEN = "Select a <H>cosmetic</> slot to open the Cosmetics screen"
@@ -22834,7 +22849,15 @@ Each weapon can be assigned to only 1 Combat Partner.]]
         },
         Message_Guide_Dungeon_10_Pad = {
           ContentEN = "Press to customise your team setup by choosing a main character and Combat Partners for each challenge"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Dungeon_11",
+    MaxKey = "Message_Guide_Pet_07",
+    Loader = function()
+      return {
         Message_Guide_Dungeon_11 = {
           ContentEN = "Select here to open the Preset Team Setup page."
         },
@@ -22849,15 +22872,7 @@ Each weapon can be assigned to only 1 Combat Partner.]]
         },
         Message_Guide_Dungeon_13_Pad = {
           ContentEN = "Press to enter the <H>Commissions</> screen"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Dungeon_14",
-    MaxKey = "Message_Guide_Pet_11",
-    Loader = function()
-      return {
+        },
         Message_Guide_Dungeon_14 = {
           ContentEN = "Select here to set up your team"
         },
@@ -23440,7 +23455,15 @@ Each weapon can be assigned to only 1 Combat Partner.]]
         },
         Message_Guide_Pet_07 = {
           ContentEN = "Select here to open the <H>Geniemons</> page"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Pet_08",
+    MaxKey = "Minigame_Textmap_100304",
+    Loader = function()
+      return {
         Message_Guide_Pet_08 = {
           ContentEN = "Select here to check the Geniemon's abilities"
         },
@@ -23455,15 +23478,7 @@ Each weapon can be assigned to only 1 Combat Partner.]]
         },
         Message_Guide_Pet_11 = {
           ContentEN = "Press &Skill3& to activate Geniemon Support during combat."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Pet_11_PAD",
-    MaxKey = "Minigame_Textmap_100309",
-    Loader = function()
-      return {
+        },
         Message_Guide_Pet_11_PAD = {
           ContentEN = "Tap &GamepadUseSkill& + &Skill3& during combat to activate Geniemon Support."
         },
@@ -24046,7 +24061,15 @@ You may change your chosen racers during this phase, but submitted medals cannot
           ContentEN = "Deduction Complete"
         },
         Minigame_Textmap_100303 = {ContentEN = "New Clue"},
-        Minigame_Textmap_100304 = {ContentEN = "Deduce"},
+        Minigame_Textmap_100304 = {ContentEN = "Deduce"}
+      }
+    end
+  },
+  {
+    MinKey = "Minigame_Textmap_100305",
+    MaxKey = "ModFilter_Rarity3",
+    Loader = function()
+      return {
         Minigame_Textmap_100305 = {
           ContentEN = "Clue Acquired: "
         },
@@ -24059,15 +24082,7 @@ You may change your chosen racers during this phase, but submitted medals cannot
         Minigame_Textmap_100308 = {ContentEN = "Case File"},
         Minigame_Textmap_100309 = {
           ContentEN = "No Clues Available"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Minigame_Textmap_100310",
-    MaxKey = "ModFilter_SubTitle_Attr",
-    Loader = function()
-      return {
+        },
         Minigame_Textmap_100310 = {
           ContentEN = "Resolve mysteries to uncover new clues"
         },
@@ -24522,22 +24537,22 @@ You may change your chosen racers during this phase, but submitted medals cannot
         ModFilter_NotSlot9 = {ContentEN = "Standard"},
         ModFilter_Rarity1 = {ContentEN = "White "},
         ModFilter_Rarity2 = {ContentEN = "Green "},
-        ModFilter_Rarity3 = {ContentEN = "Blue "},
+        ModFilter_Rarity3 = {ContentEN = "Blue "}
+      }
+    end
+  },
+  {
+    MinKey = "ModFilter_Rarity4",
+    MaxKey = "Mon_Name_10001024",
+    Loader = function()
+      return {
         ModFilter_Rarity4 = {ContentEN = "Purple "},
         ModFilter_Rarity5 = {ContentEN = "Golden"},
         ModFilter_SelectAll = {ContentEN = "Select All"},
         ModFilter_SelectNone = {
           ContentEN = "No options selected"
         },
-        ModFilter_SubTitle_Attr = {ContentEN = "Attribute"}
-      }
-    end
-  },
-  {
-    MinKey = "ModFilter_SubTitle_IsLeveledUp",
-    MaxKey = "Mon_Name_10003301",
-    Loader = function()
-      return {
+        ModFilter_SubTitle_Attr = {ContentEN = "Attribute"},
         ModFilter_SubTitle_IsLeveledUp = {
           ContentEN = "Enhancement"
         },
@@ -24736,7 +24751,7 @@ They can leave Landmines behind to disrupt enemies while escaping hunt.]]
           ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a horn. At times, its tone is bright and stirring, evoking knights advancing across a battlefield; at others, it is gentle and serene, like the sweet dreams the Chanters weave for the people. These lyrical shifts in timbre paint an idealised vision of Elysium."
         },
         Mon_DesDetail_8007001 = {
-          ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a violin. Its lilting music once flowed beneath the monastery's pristine white dome, bringing comfort and peace to those tormented in their sleep. That music has now become a shrill nightmare, as if intent on piercing that hollow illusion."
+          ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a violin. Its lilting music once flowed beneath the convent's pristine white dome, bringing comfort and peace to those tormented in their sleep. That music has now become a shrill nightmare, as if intent on piercing that hollow illusion."
         },
         Mon_DesDetail_8500001 = {
           ContentEN = "The Chief of the Empire's 13th Legion. A formidable force with unknown motives and a relentless determination to reclaim Berenica. "
@@ -25135,7 +25150,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_10001024 = {
           ContentEN = "Guard of Yingtian – Phantom"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_10001301",
+    MaxKey = "Mon_Name_6016013",
+    Loader = function()
+      return {
         Mon_Name_10001301 = {
           ContentEN = "Guard of Yingtian – Thunderbolt, Corrosion & Wither"
         },
@@ -25150,15 +25173,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_10003301 = {
           ContentEN = "Sable Bi'an – Wither, Glimmer & Icehell"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_10004001",
-    MaxKey = "Mon_Name_6016019",
-    Loader = function()
-      return {
+        },
         Mon_Name_10004001 = {ContentEN = "Bi'an"},
         Mon_Name_10004301 = {
           ContentEN = "Bi'an – Wither, Glimmer & Icehell"
@@ -25733,7 +25748,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_6016013 = {
           ContentEN = "Blightcalyx Filthoid – Corrosion"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_6016015",
+    MaxKey = "Mon_Name_7013021",
+    Loader = function()
+      return {
         Mon_Name_6016015 = {
           ContentEN = "Blightcalyx Filthoid – Decay"
         },
@@ -25748,15 +25771,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_6016019 = {
           ContentEN = "Blightcalyx Filthoid – Icehell"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_6016021",
-    MaxKey = "Mon_Name_7013301",
-    Loader = function()
-      return {
+        },
         Mon_Name_6016021 = {
           ContentEN = "Blightcalyx Filthoid – Sacrifice"
         },
@@ -26339,7 +26354,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_7013021 = {
           ContentEN = "Expedition Private Ⅱ – Sacrifice"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_7013022",
+    MaxKey = "Mon_Name_8513011",
+    Loader = function()
+      return {
         Mon_Name_7013022 = {
           ContentEN = "Expedition Private Ⅱ – Thunderstorm"
         },
@@ -26354,15 +26377,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_7013301 = {
           ContentEN = "Expedition Private Ⅱ – Thunderstorm, Icehell & Guard"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_7014001",
-    MaxKey = "Mon_Name_8513016",
-    Loader = function()
-      return {
+        },
         Mon_Name_7014001 = {
           ContentEN = "Assault Private Ⅱ"
         },
@@ -26935,7 +26950,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_8513011 = {
           ContentEN = "Blessed Ascetic – Frostbite"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_8513012",
+    MaxKey = "Mon_Name_9511020",
+    Loader = function()
+      return {
         Mon_Name_8513012 = {
           ContentEN = "Blessed Ascetic – Blast"
         },
@@ -26950,15 +26973,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_8513016 = {
           ContentEN = "Blessed Ascetic – Wither"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_8513017",
-    MaxKey = "Mon_Name_9512001",
-    Loader = function()
-      return {
+        },
         Mon_Name_8513017 = {
           ContentEN = "Blessed Ascetic – Guard"
         },
@@ -27515,7 +27530,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         },
         Mon_Name_9511020 = {
           ContentEN = "Nutcracker – Glimmer"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_9511021",
+    MaxKey = "Name_200205",
+    Loader = function()
+      return {
         Mon_Name_9511021 = {
           ContentEN = "Nutcracker – Sacrifice"
         },
@@ -27528,15 +27551,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
         Mon_Name_9511024 = {
           ContentEN = "Nutcracker – Phantom"
         },
-        Mon_Name_9512001 = {ContentEN = "Eve"}
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_9801001",
-    MaxKey = "Name_200210",
-    Loader = function()
-      return {
+        Mon_Name_9512001 = {ContentEN = "Eve"},
         Mon_Name_9801001 = {ContentEN = "Snow Wolf"},
         Mon_Name_9802001 = {
           ContentEN = "Crimson Antler Stag"
@@ -28083,7 +28098,15 @@ What wish, you wonder, keeps them tethered to this world?]]
         },
         Name_200205 = {
           ContentEN = "Far Beyond the Sea"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Name_200206",
+    MaxKey = "PET_404_PASSIVE",
+    Loader = function()
+      return {
         Name_200206 = {
           ContentEN = "Inspiration Stealer"
         },
@@ -28098,15 +28121,7 @@ What wish, you wonder, keeps them tethered to this world?]]
         },
         Name_200210 = {
           ContentEN = "Dead Wood in the Sewers"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Name_200211",
-    MaxKey = "PET_406_SKILL",
-    Loader = function()
-      return {
+        },
         Name_200211 = {
           ContentEN = "The Unseen Horns"
         },
@@ -28671,7 +28686,15 @@ Pyro ATK +#1, Max HP +#2]]
           ContentEN = [[
 The main character and Combat Partners gain:
 Electro ATK +#1, Max HP +#2]]
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PET_404_SKILL",
+    MaxKey = "Pack_Name_16_CharPiece_25",
+    Loader = function()
+      return {
         PET_404_SKILL = {
           ContentEN = "Grants #2 Ultra Shield points to self and allies, and randomly applies one of the following effects for #1s: +#3 ATK, +#4 DEF, +#5 Skill Intensity, or +#6 Skill Duration."
         },
@@ -28690,15 +28713,7 @@ Lumino ATK +#1, Max HP +#2]]
         },
         PET_406_SKILL = {
           ContentEN = "Deals Lumino DMG equal to #1 of the main character's ATK to enemies within range, while decreasing their Damage Dealt by #2 for #3s."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PET_407_PASSIVE",
-    MaxKey = "Pack_Name_16_Gacha9",
-    Loader = function()
-      return {
+        },
         PET_407_PASSIVE = {
           ContentEN = "Auto-Pickup Range +#3m, EXP gained from defeated enemies +#2, and a #1 chance to drop bonus loot."
         },
@@ -28911,6 +28926,9 @@ Defeat 120 enemies: Damage dealt by summons +500%.]]
         Pack_Des_MainChar_General_5 = {
           ContentEN = "Contains Phoxhunter skins of Untamed theme."
         },
+        Pack_Des_MainChar_General_6 = {
+          ContentEN = "Contains The Pale Reaper skins of Starlit theme."
+        },
         Pack_Des_Mod_01 = {
           ContentEN = "Gives a White-tier Demon Wedge"
         },
@@ -29056,6 +29074,15 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
         },
         Pack_Desc_PopupPack1 = {
           ContentEN = "Already performed 60 Weaves in [Nocturne in White]"
+        },
+        Pack_Desc_PopupPack10 = {
+          ContentEN = "Already performed 60 Weaves in [Frightful Grins]"
+        },
+        Pack_Desc_PopupPack11 = {
+          ContentEN = "Already performed 120 Weaves in [Frightful Grins]"
+        },
+        Pack_Desc_PopupPack12 = {
+          ContentEN = "Already performed 180 Weaves in [Frightful Grins]"
         },
         Pack_Desc_PopupPack2 = {
           ContentEN = "Already performed 120 Weaves in [Nocturne in White]"
@@ -29302,7 +29329,15 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
         },
         Pack_Name_16_CharPiece_25 = {
           ContentEN = "Camilla's Thought Chest Ⅴ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_16_Gacha1",
+    MaxKey = "Pack_Name_Shop_Saiqi03",
+    Loader = function()
+      return {
         Pack_Name_16_Gacha1 = {
           ContentEN = "Bunny Myriad Accessory Chest Ⅰ"
         },
@@ -29329,15 +29364,7 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
         },
         Pack_Name_16_Gacha9 = {
           ContentEN = "Bunny Myriad Weekly Chest"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_17_CharPiece_01",
-    MaxKey = "Pack_Name_Shop_Start_05",
-    Loader = function()
-      return {
+        },
         Pack_Name_17_CharPiece_01 = {
           ContentEN = "Thought Chest: [Rhythm: Flamewrought]"
         },
@@ -29697,6 +29724,12 @@ The pack may contain:
         Pack_Name_MainChar_General_1 = {
           ContentEN = "Phoxhunter Skin Chest - Starlit"
         },
+        Pack_Name_MainChar_General_181 = {
+          ContentEN = "Phoxhunter Skin Chest - Starlit"
+        },
+        Pack_Name_MainChar_General_182 = {
+          ContentEN = "Pale Reaper Skin Selection – Starlit"
+        },
         Pack_Name_MainChar_General_2 = {
           ContentEN = "Phoxhunter Skin Chest – Dark Jade"
         },
@@ -29939,7 +29972,15 @@ The pack may contain:
         },
         Pack_Name_Shop_Saiqi03 = {
           ContentEN = "Psyche: Minuet Reverie"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_Shop_Shuimu01",
+    MaxKey = "PartyReward_Name_150301",
+    Loader = function()
+      return {
         Pack_Name_Shop_Shuimu01 = {
           ContentEN = "Veils and Whispers Bundle"
         },
@@ -29972,15 +30013,7 @@ The pack may contain:
         },
         Pack_Name_Shop_Start_05 = {
           ContentEN = "Starter Gift Chest Ⅴ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_Shop_Start_06",
-    MaxKey = "PartyReward_Name_210101",
-    Loader = function()
-      return {
+        },
         Pack_Name_Shop_Start_06 = {
           ContentEN = "Starter Gift Chest Ⅵ"
         },
@@ -30523,7 +30556,15 @@ The pack may contain:
         },
         PartyReward_Name_150301 = {
           ContentEN = "Recluse's Tassel"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyReward_Name_150302",
+    MaxKey = "PartyTopic_Name_150201",
+    Loader = function()
+      return {
         PartyReward_Name_150302 = {
           ContentEN = "Wanderer's Inner Arts"
         },
@@ -30556,15 +30597,7 @@ The pack may contain:
         },
         PartyReward_Name_210101 = {
           ContentEN = "Drink: Tangy Love"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyReward_Name_210102",
-    MaxKey = "PartyTopic_Name_180101",
-    Loader = function()
-      return {
+        },
         PartyReward_Name_210102 = {
           ContentEN = "Drink: The Lonely Jellyfish"
         },
@@ -31105,7 +31138,15 @@ The pack may contain:
         },
         PartyTopic_Name_150201 = {
           ContentEN = "Death is Gentle"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyTopic_Name_150202",
+    MaxKey = "Pet_Name_406",
+    Loader = function()
+      return {
         PartyTopic_Name_150202 = {
           ContentEN = "A Gleam Of Sunshine"
         },
@@ -31136,15 +31177,7 @@ The pack may contain:
         },
         PartyTopic_Name_180101 = {
           ContentEN = "The Wish for Magic"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyTopic_Name_180102",
-    MaxKey = "Pet_Name_4083",
-    Loader = function()
-      return {
+        },
         PartyTopic_Name_180102 = {
           ContentEN = "The Wish for Stars"
         },
@@ -31649,7 +31682,15 @@ The pack may contain:
         Pet_Name_4053 = {
           ContentEN = "Shiny Shroomie"
         },
-        Pet_Name_406 = {ContentEN = "Lumi"},
+        Pet_Name_406 = {ContentEN = "Lumi"}
+      }
+    end
+  },
+  {
+    MinKey = "Pet_Name_4061",
+    MaxKey = "PleaseInputChannelNumberRange",
+    Loader = function()
+      return {
         Pet_Name_4061 = {
           ContentEN = "Miraculous Lumi"
         },
@@ -31676,15 +31717,7 @@ The pack may contain:
         },
         Pet_Name_4083 = {
           ContentEN = "Shiny Pearabbit"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pet_Name_409",
-    MaxKey = "Positioning_Des_DPS",
-    Loader = function()
-      return {
+        },
         Pet_Name_409 = {
           ContentEN = "Mr Goodnight"
         },
@@ -31953,6 +31986,9 @@ The pack may contain:
         PhantomTalk_3202_Chest = {
           ContentEN = "Luck is another means of accumulating wealth. Go on — there's no shame in accepting it."
         },
+        PhantomTalk_3203_Chest = {
+          ContentEN = "Ooh, a treasure chest! Hehe, don't mind if I do~"
+        },
         PhantomTalk_3301_Chest = {
           ContentEN = "I smell treasure! Feels like a good haul today!"
         },
@@ -32208,7 +32244,15 @@ Area enemies item drop rates increased]]
         },
         PleaseInputChannelNumberRange = {
           ContentEN = "Please enter the channel %s~%d"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PleaseSearchFirst",
+    MaxKey = "QuestDesc_100303sp105",
+    Loader = function()
+      return {
         PleaseSearchFirst = {
           ContentEN = "Please search for a channel first"
         },
@@ -32244,15 +32288,7 @@ Area enemies item drop rates increased]]
         },
         Positioning_Des_DPS = {
           ContentEN = "Specialises in high damage output."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Positioning_Des_ES",
-    MaxKey = "QuestDesc_10030502",
-    Loader = function()
-      return {
+        },
         Positioning_Des_ES = {
           ContentEN = "Grants Shields or Ultra Shields to allies."
         },
@@ -32953,7 +32989,15 @@ You can earn EXP by:
         },
         QuestDesc_100303sp105 = {
           ContentEN = "No sooner have you handed the supplies to Margie than a new order arrives from Clive. Seems the 13th Legion is on the move — head out and report in."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestDesc_100303sp201",
+    MaxKey = "QuestName_10030112",
+    Loader = function()
+      return {
         QuestDesc_100303sp201 = {
           ContentEN = "Soldiers from the 13th Legion are stationed throughout the sewers, each patrolling their assigned section. The tunnels are thick with tension. Head to the area Clive designated for the Noctoyagers."
         },
@@ -32989,15 +33033,7 @@ You can earn EXP by:
         },
         QuestDesc_10030502 = {
           ContentEN = "No longer human. No thoughts. No will. Only the task remains: eliminate the target."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestDesc_10030503",
-    MaxKey = "QuestName_10030211",
-    Loader = function()
-      return {
+        },
         QuestDesc_10030503 = {
           ContentEN = "No longer human, you have neither thought nor choice. Proceed to the testing grounds. Eliminate the target."
         },
@@ -33555,7 +33591,15 @@ You can earn EXP by:
         },
         QuestName_10030112 = {
           ContentEN = "Head to Mist Aken"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestName_10030113",
+    MaxKey = "READ_DESC_2000069",
+    Loader = function()
+      return {
         QuestName_10030113 = {
           ContentEN = "Follow the cat"
         },
@@ -33591,15 +33635,7 @@ You can earn EXP by:
         },
         QuestName_10030211 = {
           ContentEN = "Leave the sewers"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_10030212",
-    MaxKey = "READ_DESC_2000082",
-    Loader = function()
-      return {
+        },
         QuestName_10030212 = {
           ContentEN = "Leave the sewers"
         },
@@ -34172,7 +34208,15 @@ Among its stories are "The Driverless Bus One Must Never Board After Ten" and "T
         },
         READ_DESC_2000069 = {
           ContentEN = "Rumours of the Forsakens' upper echelons — their credibility uncertain, but entertaining enough for a light read."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_DESC_2000070",
+    MaxKey = "READ_NAME_2000130",
+    Loader = function()
+      return {
         READ_DESC_2000070 = {
           ContentEN = "The following is drawn from the writings of Comnena, a scholar of Aethyrie. Her histories are notoriously abstruse, diverging in places from the official records of the Hyperborean Empire — and thus seldom seen beyond the shelves of collectors. Indeed, such tomes are more often purchased as ornament than for study; a single set may languish five years before leaving a bookseller's hand."
         },
@@ -34208,15 +34252,7 @@ Among its stories are "The Driverless Bus One Must Never Board After Ten" and "T
         },
         READ_DESC_2000082 = {
           ContentEN = "An unofficial overview of characters commonly used in Huaxu baby names in recent years, along with brief notes on their meanings. The sources are murky and the accuracy debatable — best approached as light reading, or simply for amusement."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_DESC_2000083",
-    MaxKey = "READ_NAME_20602",
-    Loader = function()
-      return {
+        },
         READ_DESC_2000083 = {
           ContentEN = "A contract dated to Year X of Dafeng, recording a loan taken by the merchant She Yuqing from Li Laoqian. The format is proper and the terms clearly stated — though one \"0\" in the multiplier has been written in a markedly smaller hand, small enough to elude even the sharpest eyes."
         },
@@ -34780,7 +34816,15 @@ It was originally set up so the Drifters could spar and hone their craft, but ov
         },
         READ_NAME_2000130 = {
           ContentEN = "A Nameless Soldier's Recording"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_NAME_2000131",
+    MaxKey = "READ_TEXT_20609",
+    Loader = function()
+      return {
         READ_NAME_2000131 = {
           ContentEN = "Rules of Arcano"
         },
@@ -34816,15 +34860,7 @@ It was originally set up so the Drifters could spar and hone their craft, but ov
         },
         READ_NAME_20602 = {
           ContentEN = "Purgatorio Island: Volume Ⅰ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_NAME_20603",
-    MaxKey = "READ_TEXT_20630",
-    Loader = function()
-      return {
+        },
         READ_NAME_20603 = {
           ContentEN = "Purgatorio Island: Volume Ⅱ"
         },
@@ -35823,7 +35859,15 @@ Sorry, babe, there's been a hiccup at home, so I can't take you to the inner cit
         },
         READ_TEXT_20609 = {
           ContentEN = "Hey there! Are you tired of struggling to make ends meet?\nSick of breaking your back every day for a pittance, only to be treated like dirt?\nDo you feel like, no matter how hard you try, you just can't catch a break?\nDon't beat yourself up — it's not your fault. What you're lacking isn't skill, but a stroke of luck! All you need is the right opportunity, and you could be the next bigshot!\nAnd guess what? It's your lucky day! Just last month, the chief engineer of our Legendary Mining Alliance unveiled a new mining marvel, ten years in the making! It is user-friendly, boasts an impressive battery life, and the cherry on top — it can automatically extract microscopic Phoxene particles — invisible to the naked eye — and turn them into solid Phoxene! With this revolutionary technology, we can breathe new life into the exhausted mines and bring Icelake's mining industry back from the brink!\n \nWe're on the lookout for partners right now! Opportunities like this come once in a lifetime!\nWant in? Solve the puzzle below for a chance to join our elite team!\n \n(Beneath the text is a simple map of the slums with a Phoxene symbol marking a spot — it appears to be near <H>a pile of old junk by the roadside rubbish bin</>.)"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_TEXT_20610",
+    MaxKey = "RESOURCE_DESC_12072",
+    Loader = function()
+      return {
         READ_TEXT_20610 = {
           ContentEN = [[
 Someone found my secret stash last time...
@@ -35873,15 +35917,7 @@ Temporary Supply Pick-up Point:
           ContentEN = [[
 Ughh... A few days ago, trying to show off in front of my friends, I climbed all the way up onto the head of the Bi'an statue <H>behind the Admonition Stele</>. Now I've come down with a cold and taken a nasty fall. Feels like punishment catching up with me...
 I've left all of this month's pocket money at <H>Lord Bi'an's feet</>. Really hope Lord Bi'an won't hold it against me...]]
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_TEXT_20631",
-    MaxKey = "RESOURCE_DESC_12084",
-    Loader = function()
-      return {
+        },
         READ_TEXT_20631 = {
           ContentEN = "...\n\n21 September\nI felt like trying my luck today, so I opened five Lucky Eggs. The first four were nothing special: a box of toothpicks, a rag, a packet of Skylily seeds, and some throat lozenges. But the last one actually turned out to be a packet of fine Mistwharf Green Tea!\n Lunocarp said my luck was pretty good... could I really be Lady Luck's favourite after all!?\n Might try a few more when I get the chance.\n\n...\n\n27 September\nOpened ten Lucky Eggs today. Got three sachets, a voucher for osmanthus cakes, two discount coupons that each take seven silver off a better theatre seat (and they don't even stack!), a wooden brush, a hundred grams of dried peafowl droppings — the note says it's medicinal, but it's honestly just disgusting, so I'll probably bury it in the field when I get home — plus a block of ink and a box of matches.\n Darn it... not a single rare item these past few days! If it weren't for how cute Lunocarp is, I really wouldn't bother opening another one.\n\n28 September\nLunocarp talked me into opening more than twenty Lucky Eggs today. She said I'd hit the guarantee and could get a \"super rare\" one. And what was inside? Two slips of paper, pet food, and some kid stuff!!!\nWhat a rip-off! Why doesn't Bi'an step in and do something about it!?\nI'm done. I'm never opening another Lucky Egg again!\n\nIn a minute I'm throwing the rubbish straight into the <H>lotus pond</> to feed the fish!"
         },
@@ -36506,7 +36542,15 @@ There is no turning back once the trigger is pulled, much like the commitment th
         },
         RESOURCE_DESC_12072 = {
           ContentEN = "Crafted with precision from the blueprint of Vernal Jade Halberd. As the component closest to the wielder, the essence of its design is to ensure optimal handling."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_12073",
+    MaxKey = "RESOURCE_DESC_221",
+    Loader = function()
+      return {
         RESOURCE_DESC_12073 = {
           ContentEN = "Crafted with precision from the blueprint of Vernal Jade Halberd. Whether the blade is curved or straight, light or heavy, its edge is honed exclusively for battle."
         },
@@ -36542,15 +36586,7 @@ There is no turning back once the trigger is pulled, much like the commitment th
         },
         RESOURCE_DESC_12084 = {
           ContentEN = "Crafted with precision from the blueprint of Aureate Yore. Whether the blade is curved or straight, light or heavy, its edge is honed exclusively for battle."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_12085",
-    MaxKey = "RESOURCE_DESC_3000002",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_12085 = {
           ContentEN = "Crafted with precision from the blueprint of Wandering Rose. As the part closest to the wielder, the essence of its design is to ensure optimal \"handiness.\""
         },
@@ -37141,7 +37177,15 @@ As your team, The Noctoyagers, rise to prominence among the Phoxhunters, more an
           ContentEN = [[
 A commemorative coin that gleams like starlight. Exchange it for various rewards.
 Dress to impress and shine like a star.]]
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_222",
+    MaxKey = "RESOURCE_DESC_49988",
+    Loader = function()
+      return {
         RESOURCE_DESC_222 = {
           ContentEN = "A commemorative keepsake from the theatre, inscribed with the legends and emotions of every stage. Can be exchanged for special rewards."
         },
@@ -37177,15 +37221,7 @@ Dress to impress and shine like a star.]]
         },
         RESOURCE_DESC_3000002 = {
           ContentEN = "A piece of worn clothing, hiding a palm-sized diary within its thin lining. The name \"Alice\" is legible on the cover, but most entries are lost to stains, with only recent scribbles faintly recognisable."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_3000003",
-    MaxKey = "RESOURCE_DESC_5003",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_3000003 = {
           ContentEN = "A worn adventure novel depicting the protagonist and his lean horse conquering a castle to find treasure."
         },
@@ -37778,7 +37814,15 @@ Fireworks are a salute to the heavens.]]
         },
         RESOURCE_DESC_49988 = {
           ContentEN = "A mechanical mount developed by Master Gongshang, lifelike enough to pass for a real Sable Bi'an. Ride it through Mistwharf, and you are sure to turn a few heads."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_49989",
+    MaxKey = "RESOURCE_FUNCTION_10019",
+    Loader = function()
+      return {
         RESOURCE_DESC_49989 = {
           ContentEN = "Pitch-black wings cleave the night, bearing a lone figure towards a far shore untouched by moonlight.\nFly Speed ＋50%. No Reputation Perk is required to pilot this mount."
         },
@@ -37816,15 +37860,7 @@ No Reputation Perk is required to pilot this mount.]]
         },
         RESOURCE_DESC_5003 = {
           ContentEN = "Used to open Deluxe Chests in the Nocturnal Labyrinth"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_5011010",
-    MaxKey = "RESOURCE_FUNCTION_110022",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_5011010 = {
           ContentEN = "A key commercial species across Atlasia, this fish can be found in every sea. It forms vast schools in the open ocean and migrates to coastal shallows with the turning of the seasons, year after year."
         },
@@ -38131,7 +38167,7 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
           ContentEN = "A Hydro character's Summons ignore part of the target's DEF when dealing damage."
         },
         RESOURCE_DESC_7001004 = {
-          ContentEN = "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Vulnerability to the target for a limited time."
+          ContentEN = "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Weakness (increased Pyro DMG taken) to the target for a limited time."
         },
         RESOURCE_DESC_7001005 = {
           ContentEN = "Anemo characters gain a Weapon DMG bonus equal to a percentage of their Overflow Intensity."
@@ -38480,7 +38516,7 @@ Can be used to enter Abyssal Commissions.]]
           ContentEN = "Spend 480 Phoxene Plumules to save 360"
         },
         RESOURCE_DESC_VOUCHER_6 = {
-          ContentEN = "Offers a discounted price on weapon skins from the Verdant Finale series."
+          ContentEN = "Spend 1280 Phoxene Plumules to save 300"
         },
         RESOURCE_DESC_WEAPONPIECE = {
           ContentEN = [[
@@ -38508,7 +38544,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_FUNCTION_10019 = {
           ContentEN = "Restores Sanity, can be equipped to your Tactical Backpack"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_FUNCTION_10020",
+    MaxKey = "RESOURCE_NAME_10022",
+    Loader = function()
+      return {
         RESOURCE_FUNCTION_10020 = {
           ContentEN = "Resupplies ammo, can be equipped to your Tactical Backpack"
         },
@@ -38538,15 +38582,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_FUNCTION_110022 = {
           ContentEN = "Use to obtain a random Purple-tier Phoenix Demon Wedge"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_FUNCTION_110023",
-    MaxKey = "RESOURCE_NAME_1003202",
-    Loader = function()
-      return {
+        },
         RESOURCE_FUNCTION_110023 = {
           ContentEN = "Use to obtain a random Blue-tier Ranged Weapon Demon Wedge"
         },
@@ -38774,7 +38810,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
           ContentEN = "Changes the colour of specific items"
         },
         RESOURCE_FUNCTION_EQUIP_PREVIEW = {
-          ContentEN = "Transcendence Gear"
+          ContentEN = "Random Transcendence Gear"
         },
         RESOURCE_FUNCTION_EXPLORE = {
           ContentEN = "Exploration Item"
@@ -39094,7 +39130,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_10022 = {
           ContentEN = "Obsidian Key"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_1002201",
+    MaxKey = "RESOURCE_NAME_12007",
+    Loader = function()
+      return {
         RESOURCE_NAME_1002201 = {
           ContentEN = "Thought: {nickname2} – Hydro"
         },
@@ -39130,15 +39174,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_1003202 = {
           ContentEN = "Thought: Camilla"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_1003203",
-    MaxKey = "RESOURCE_NAME_12019",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_1003203 = {
           ContentEN = "Thought: Katya"
         },
@@ -39694,7 +39730,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_12007 = {
           ContentEN = "Stellar Finality: Frame"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_12008",
+    MaxKey = "RESOURCE_NAME_15017",
+    Loader = function()
+      return {
         RESOURCE_NAME_12008 = {
           ContentEN = "Stellar Finality: Barrel"
         },
@@ -39730,15 +39774,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_12019 = {
           ContentEN = "Embla Inflorescence: Upper Limb"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_12020",
-    MaxKey = "RESOURCE_NAME_15029",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_12020 = {
           ContentEN = "Embla Inflorescence: Lower Limb"
         },
@@ -40302,7 +40338,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_15017 = {
           ContentEN = "Forging Insight: Sword"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_15018",
+    MaxKey = "RESOURCE_NAME_31004001",
+    Loader = function()
+      return {
         RESOURCE_NAME_15018 = {
           ContentEN = "Forging Insight: Greatsword"
         },
@@ -40338,15 +40382,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_15029 = {
           ContentEN = "Emblem of Corruption"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_15030",
-    MaxKey = "RESOURCE_NAME_31005005",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_15030 = {
           ContentEN = "Emblem of Rebellion"
         },
@@ -40864,7 +40900,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_31004001 = {
           ContentEN = "The Closed Door"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_31004002",
+    MaxKey = "RESOURCE_NAME_41040",
+    Loader = function()
+      return {
         RESOURCE_NAME_31004002 = {
           ContentEN = "The Iron Cage"
         },
@@ -40894,15 +40938,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_31005005 = {
           ContentEN = "The Lurkers"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_31005006",
-    MaxKey = "RESOURCE_NAME_41052",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_31005006 = {
           ContentEN = "Under Arbitrary Authority"
         },
@@ -41396,7 +41432,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_41040 = {
           ContentEN = "Throne Above All: Leaden Grey"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_41041",
+    MaxKey = "RESOURCE_NAME_5033041",
+    Loader = function()
+      return {
         RESOURCE_NAME_41041 = {
           ContentEN = "Throne Above All: Violet"
         },
@@ -41428,15 +41472,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_41052 = {
           ContentEN = "Resting Stance Ⅰ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_41053",
-    MaxKey = "RESOURCE_NAME_5034051",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_41053 = {
           ContentEN = "Resting Stance Ⅱ"
         },
@@ -41920,7 +41956,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         RESOURCE_NAME_5033040 = {ContentEN = "Red Beaver"},
         RESOURCE_NAME_5033041 = {
           ContentEN = "Red Beaver Variant"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_5033050",
+    MaxKey = "RESOURCE_TEXT_20020",
+    Loader = function()
+      return {
         RESOURCE_NAME_5033050 = {
           ContentEN = "Redwater Jewel"
         },
@@ -41956,15 +42000,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_5034051 = {
           ContentEN = "Unidentified Alchemical Substance Variant"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_5110100",
-    MaxKey = "RESOURCE_TEXT_20032",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_5110100 = {
           ContentEN = "Training Rod"
         },
@@ -42062,6 +42098,9 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_NAME_7001001 = {
           ContentEN = "Gem Fragment"
+        },
+        RESOURCE_NAME_7001002 = {
+          ContentEN = "Transcendence Gear"
         },
         RESOURCE_NAME_7001003 = {
           ContentEN = "Etched Ring of the Vortex"
@@ -42485,7 +42524,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_TEXT_20020 = {
           ContentEN = "\"No, Filbert! I know they smell good, but they'll give you ouchies in your tummy! Come on, let's go find some yummy berries and mushrooms for you, okay?\"\n\n— Truffle, Commissary of Elysium"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_20021",
+    MaxKey = "RESOURCE_TEXT_5034040",
+    Loader = function()
+      return {
         RESOURCE_TEXT_20021 = {
           ContentEN = "\"Under the argent moon's glow, we kneel to light the sacred candles,\nHailing the Weaver of Fate's thread.\nMay the sacred flame never be extinguished,\nAs its radiance endures eternal.\"\n\n— The Elysian Church Prayer"
         },
@@ -42524,15 +42571,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
         },
         RESOURCE_TEXT_20032 = {
           ContentEN = "\"Take me to see the glacial blues of the North,\nBeneath the grey canopy of sky,\nWhere a vast ocean of stern, metallic hues lies.\"\n\n— Lirico, the Wandering Bard, in \"Tales of the Misty Sea\""
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_20033",
-    MaxKey = "RESOURCE_TEXT_5210500",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_20033 = {
           ContentEN = "\"Child, do not revel in companionship nor weep at parting, for we are but fleeting moments in time.\"\n\n— Lady Nifle, Ferrywoman of the Misty Sea"
         },
@@ -43104,7 +43143,15 @@ Let go of the troubles beyond your reach.
         },
         RESOURCE_TEXT_5034040 = {
           ContentEN = "\"I am not alone, for the Great Nine are ever with me;\nI am not brave, yet their strength sustains me;\nAll souls may stray, but the Nine shall show us the way;\nMay this sword guard my body. May this sword guide my soul.\"\n\n— A praying Elysian soldier"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_5034050",
+    MaxKey = "RLBlessing_Desc_711",
+    Loader = function()
+      return {
         RESOURCE_TEXT_5034050 = {
           ContentEN = "\"Tools checked. Protective gear checked. Beginning recovery.\"\n\n— An alchemist preparing to recover the substance"
         },
@@ -43143,15 +43190,7 @@ Let go of the troubles beyond your reach.
         },
         RESOURCE_TEXT_5210500 = {
           ContentEN = "An angler never goes home empty-handed. That's a matter of faith, a point of pride for a master. Your keepnet may be empty, but your heart must never be. When your heart is full, the wind is a fish, the moon is a fish, and even the shadow of your rod can be a fish.\n\n— A master angler who found enlightenment through fishing"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_99",
-    MaxKey = "RLBlessing_Name_109",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_99 = {
           ContentEN = "\"Heaventrees, their branches aglow with crystalline fruit, once bathed the southern towers in silver light. From that radiance, humanity's earliest faiths took root. A millennium later, scholars in pursuit of the trees' secrets distilled from them a substance known as Phoxichor — the very essence of their light. Thus began Atlasia's age of Blue Gold and whirring gears. Once more, mankind stood at the cusp of transformation... The history of Atlasia is — and has always been — the history of Heaventrees.\"\n\n— Tachitus, Elysian Historian, Chronicles"
         },
@@ -43712,7 +43751,15 @@ Standing still for over <Highlight>2</>s increases Damage Dealt by <Highlight>$2
         },
         RLBlessing_Desc_711 = {
           ContentEN = "When taking damage, grants <Highlight>$1</> Ultra Shield points (once every <Highlight>$2</>s max)."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_Desc_712",
+    MaxKey = "RLBlessing_SimpleDesc_615",
+    Loader = function()
+      return {
         RLBlessing_Desc_712 = {
           ContentEN = "Your Damage Taken per hit will not exceed <Highlight>#1</> Max HP. After taking damage exceeding <Highlight>$2</> Max HP, restores <Highlight>$1</> Max HP per second for <Highlight>$3</>s."
         },
@@ -43751,15 +43798,7 @@ Standing still for over <Highlight>2</>s increases Damage Dealt by <Highlight>$2
         },
         RLBlessing_Name_109 = {
           ContentEN = "Surge Blade"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_Name_110",
-    MaxKey = "RLBlessing_SimpleDesc_713",
-    Loader = function()
-      return {
+        },
         RLBlessing_Name_110 = {
           ContentEN = "Endless Wildfire"
         },
@@ -44318,7 +44357,15 @@ Standing still for over <Highlight>2</>s increases Damage Dealt (until moving).]
         },
         RLBlessing_SimpleDesc_615 = {
           ContentEN = "Increases [Glimmerfly]'s Damage Dealt."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_SimpleDesc_701",
+    MaxKey = "RLTreasureGroup_Desc_102",
+    Loader = function()
+      return {
         RLBlessing_SimpleDesc_701 = {
           ContentEN = "Increases Skill Duration."
         },
@@ -44357,15 +44404,7 @@ Standing still for over <Highlight>2</>s increases Damage Dealt (until moving).]
         },
         RLBlessing_SimpleDesc_713 = {
           ContentEN = "Using an Ultimate consumes all DEF to boost Character ATK."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_SimpleDesc_714",
-    MaxKey = "RLTreasure_Desc_10105",
-    Loader = function()
-      return {
+        },
         RLBlessing_SimpleDesc_714 = {
           ContentEN = "Ignores the target's DEF by a certain amount when dealing Skill DMG. The effect intensifies at lower HP."
         },
@@ -44912,7 +44951,15 @@ Standing still for over <Highlight>2</>s increases Damage Dealt (until moving).]
           ContentEN = [[
 With all <Highlight>3</> [Covenant of the God of Abundance] Artefacts collected, your character gains <Highlight>10%</> DMG Increase for every <Highlight>100</> Embers held.
  If Embers are below <Highlight>200</>, reduces Damage Taken by <Highlight>30%</>.]]
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasureGroup_Desc_103",
+    MaxKey = "RLTreasure_Name_14201",
+    Loader = function()
+      return {
         RLTreasureGroup_Desc_103 = {
           ContentEN = "With all <Highlight>4</> [Four Elemental Seals] Artefacts collected, sets Trigger Probability to <Highlight>50%</> and Damage Multiplier to <Highlight>100%</>, and converts all damage to True Damage."
         },
@@ -44951,15 +44998,7 @@ With all <Highlight>3</> [Covenant of the God of Abundance] Artefacts collected,
         },
         RLTreasure_Desc_10105 = {
           ContentEN = "Trace Points +<Highlight>@1</>."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_Desc_10106",
-    MaxKey = "RLTreasure_SimpleDesc_10108",
-    Loader = function()
-      return {
+        },
         RLTreasure_Desc_10106 = {
           ContentEN = "Max Revives +<Highlight>#1</>."
         },
@@ -45558,7 +45597,15 @@ All her life, she's chosen the path of a quitter. She skipped the Sacred Tree Ac
         },
         RLTreasure_Name_14201 = {
           ContentEN = "Penitent Knight's Rusted Sword"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_Name_14202",
+    MaxKey = "RaceLottery_PlayerName_4043",
+    Loader = function()
+      return {
         RLTreasure_Name_14202 = {
           ContentEN = "Penitent Knight's Worn Rifle"
         },
@@ -45597,15 +45644,7 @@ All her life, she's chosen the path of a quitter. She skipped the Sacred Tree Ac
         },
         RLTreasure_SimpleDesc_10108 = {
           ContentEN = "Increases Skill DMG and decreases Melee Weapon DMG."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_SimpleDesc_10109",
-    MaxKey = "RaceLottery_PlayerName_4923",
-    Loader = function()
-      return {
+        },
         RLTreasure_SimpleDesc_10109 = {
           ContentEN = "Increases Skill DMG and decreases Ranged Weapon DMG."
         },
@@ -46154,7 +46193,15 @@ Restores Sanity after using a skill.
         RaceLottery_PlayerName_4033 = {ContentEN = "Pretty Pal"},
         RaceLottery_PlayerName_4043 = {
           ContentEN = "The Masked Howler"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RaceLottery_PlayerName_4053",
+    MaxKey = "RegionReputation_RecurringTask_23",
+    Loader = function()
+      return {
         RaceLottery_PlayerName_4053 = {
           ContentEN = "Shroomspiration"
         },
@@ -46193,15 +46240,7 @@ Restores Sanity after using a skill.
         },
         RaceLottery_PlayerName_4923 = {
           ContentEN = "Ball Lightning"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RaceLottery_PlayerName_4931",
-    MaxKey = "RegionReputation_Refresh",
-    Loader = function()
-      return {
+        },
         RaceLottery_PlayerName_4931 = {
           ContentEN = "Wait, I'm Racing Too?"
         },
@@ -46710,7 +46749,15 @@ When the character applies Element Disruption matching their own element, their 
         RegionReputation_RecurringTask_22 = {
           ContentEN = "Within 1 hour, obtain Demon Wedge: "
         },
-        RegionReputation_RecurringTask_23 = {ContentEN = "×10"},
+        RegionReputation_RecurringTask_23 = {ContentEN = "×10"}
+      }
+    end
+  },
+  {
+    MinKey = "RegionReputation_RecurringTask_24",
+    MaxKey = "RougeLike_Room329_Char01",
+    Loader = function()
+      return {
         RegionReputation_RecurringTask_24 = {ContentEN = "×20"},
         RegionReputation_RecurringTask_25 = {ContentEN = "×30"},
         RegionReputation_RecurringTask_26 = {
@@ -46743,15 +46790,7 @@ When the character applies Element Disruption matching their own element, their 
         RegionReputation_RecurringTask_35 = {
           ContentEN = "Complete <highlight>%s</> Expeditions"
         },
-        RegionReputation_Refresh = {ContentEN = "Refresh"}
-      }
-    end
-  },
-  {
-    MinKey = "RegionReputation_RefreshTime",
-    MaxKey = "RougeLike_RoomName_304",
-    Loader = function()
-      return {
+        RegionReputation_Refresh = {ContentEN = "Refresh"},
         RegionReputation_RefreshTime = {
           ContentEN = "Next Refresh: "
         },
@@ -47286,7 +47325,15 @@ Civil & Martial Tokens were issued to contestants as a way to record their score
         },
         RougeLike_Room329_Char01 = {
           ContentEN = "Bronze Mirror"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RougeLike_Room330_Char01",
+    MaxKey = "SKILL_110102_DESC",
+    Loader = function()
+      return {
         RougeLike_Room330_Char01 = {
           ContentEN = "Woman with the Harp"
         },
@@ -47323,15 +47370,7 @@ Civil & Martial Tokens were issued to contestants as a way to record their score
         },
         RougeLike_RoomName_304 = {
           ContentEN = "Lantern Exchange"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RougeLike_RoomName_305",
-    MaxKey = "SKILL_110204_DESC",
-    Loader = function()
-      return {
+        },
         RougeLike_RoomName_305 = {
           ContentEN = "Choir of Angels"
         },
@@ -47495,18 +47534,19 @@ Civil & Martial Tokens were issued to contestants as a way to record their score
           ContentEN = "The preferred backup weapon for this Combat Partner is currently unavailable. A different weapon will be used instead."
         },
         S01_110201_DESC = {
-          ContentEN = "While <H>Flora</> has more than {int}#1 stacks of [Reprise], she gains 1 stack of [Symphony] every #2 seconds. When [Symphony]'s Damage effect hits fewer than {int}#3 targets, she gains {int}#4 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes."
+          ContentEN = "<H>Flora</>'s Combat Skill Level +10. While she has more than {int}#1 stacks of [Reprise], she gains 1 stack of [Symphony] every #2 seconds. When [Symphony]'s Damage effect hits fewer than {int}#3 targets, she gains {int}#4 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes."
         },
         S01_1801_Skill01 = {
-          ContentEN = "<H>Fina's</> [\"On a Warm Afternoon\"] now consumes ammo equal to #1 of your ranged weapon's Max Ammo (up to {int}#6 rounds). It deals [Ammo Consumed×#2] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent #4 damage bonus that stacks up to {int}#5 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every #3 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again."
+          ContentEN = "<H>Fina</>'s Combat Skill Level +10. [\"On a Warm Afternoon\"] now consumes ammo equal to #1 of your ranged weapon's Max Ammo (up to {int}#6 rounds). It deals [Ammo Consumed×#2] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent #4 damage bonus that stacks up to {int}#5 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every #3 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again. "
         },
         S01_1801_Skill02 = {
-          ContentEN = "<H>Fina's</> [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides #3 additional damage of each of the four summons' respective elements. Each deals #2 damage of that element to enemies within the field once every #1 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects."
+          ContentEN = "<H>Fina</>'s Ultimate Skill Level +10. [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides #3 additional damage of each of the four summons' respective elements. Each deals #2 damage of that element to enemies within the field once every #1 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects. "
         },
         S01_4201_HeavyAttack01 = {
           ContentEN = [[
-<H>Yuming</>'s casting [Starlight Descent] or [Starstorm Descent] costs {int}#1 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].
-At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealing DMG and consumes all Combo Points.]]
+<H>Yuming</>'s Combat Skill Level +10. Casting [Starlight Descent] or [Starstorm Descent] costs {int}#1 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].
+At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealing DMG and consumes all Combo Points.
+]]
         },
         SCEREAD_NAME_1000001 = {ContentEN = "{空格}"},
         SCEREAD_NAME_1000002 = {ContentEN = "{空格}"},
@@ -47831,7 +47871,7 @@ When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of 
           ContentEN = "Zenith – Fluctuation"
         },
         SKILL_10699_03_DESC = {
-          ContentEN = "Dealing damage with a ranged weapon grants you <H>#1</> Calamity."
+          ContentEN = "When Ranged Weapon damage triggers a bonus effect, gains <H>#1</> Calamity."
         },
         SKILL_10699_03_Name = {
           ContentEN = "Unfathomed – Meditation"
@@ -47843,7 +47883,7 @@ When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of 
           ContentEN = "Zenith – Perception"
         },
         SKILL_10699_05_DESC = {
-          ContentEN = "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Beam Length also increases by <H>#1</>."
+          ContentEN = "[Tempered] gains additional effects: Its stack cap increases by 5. Standard Ranged Weapon Beam Length also increases by <H>#1</>."
         },
         SKILL_10699_05_Name = {
           ContentEN = "Unfathomed – Deadly Combat"
@@ -47851,9 +47891,9 @@ When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of 
         SKILL_10699_06_DESC = {
           ContentEN = [[
 Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.
-When [Tempered] reaches 5 stacks, the ATK of ranged weapons (excluding Consonance Weapons) increases by <H>#1</> of Unfathomed Zenith's ATK.
-When [Tempered] reaches 10 stacks, ranged weapon CRIT Damage increases by <H>#2</> of Unfathomed Zenith's CRIT Damage.
-When [Tempered] reaches 15 stacks, ranged weapon CRIT Chance increases by <H>#3</> of Unfathomed Zenith's CRIT Chance.]]
+When [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by <H>#1</> of Unfathomed Zenith's ATK.
+When [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by <H>#2</> of Unfathomed Zenith's CRIT Damage.
+When [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by <H>#3</> of Unfathomed Zenith's CRIT Chance.]]
         },
         SKILL_10699_06_Name = {
           ContentEN = "Zenith – Edge"
@@ -47900,7 +47940,15 @@ When [Tempered] reaches 15 stacks, ranged weapon CRIT Chance increases by <H>#3<
           ContentEN = [[
 Switches the melee weapon to [Ymir] and casts 1 Swordwave.
 When performing Normal Attack using [Ymir], unleashes Swordwaves in the attacking direction and constantly consumes Sanity, during which Benerica is immune to Hitstun when taking damage. Once Sanity drops to 0 or the skill is used again, [Ymir] is sheathed.]]
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_110102_NAME",
+    MaxKey = "SKILL_240104_DESC",
+    Loader = function()
+      return {
         SKILL_110102_NAME = {
           ContentEN = "Netherflames"
         },
@@ -47943,15 +47991,7 @@ When the target has 6 or more stacks of [Thorns], the caster's Melee Weapon Char
         },
         SKILL_110204_DESC = {
           ContentEN = "Each stack of [Symphony] or [Reprise] consumed restores {int}#1 Sanity."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_110204_NAME",
-    MaxKey = "SKILL_310103_NAME",
-    Loader = function()
-      return {
+        },
         SKILL_110204_NAME = {ContentEN = "Entranced"},
         SKILL_110301_DESC = {
           ContentEN = [[
@@ -48206,7 +48246,7 @@ Increases Weapon DMG for self and allies proficient in Swords or Assault Rifles.
           ContentEN = "CRIT Damage +<H>#1</>. Defeating a target with this weapon grants 1 stack of +<H>#2</> CRIT Chance for <H>#3</>s, up to <H>#4</> stacks. This effect is removed when switching weapons."
         },
         SKILL_20105_DESC = {
-          ContentEN = "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. Triggering this effect grants you and your teammates 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks."
+          ContentEN = "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. When Skill DMG triggers a bonus effect, you and your teammates gain 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. "
         },
         SKILL_20201_DESC = {
           ContentEN = "Skill Intensity +<H>#1</>."
@@ -48569,7 +48609,15 @@ A maximum of 18 [Tentacles] can exist at the same time.]]
         },
         SKILL_240104_DESC = {
           ContentEN = "Increases Skill Intensity based on the number of [Yunchi] on the field."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_240104_NAME",
+    MaxKey = "SKILL_DESC_1103Skill01Msp1",
+    Loader = function()
+      return {
         SKILL_240104_NAME = {
           ContentEN = "Brimful of Vitality"
         },
@@ -48619,15 +48667,7 @@ Cannot gain [Preload] stack during [Suppressing Fire].]]
         },
         SKILL_310103_NAME = {
           ContentEN = "Tactical Rapid Fire"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_310104_DESC",
-    MaxKey = "SKILL_DESC_1201Skill02Buff",
-    Loader = function()
-      return {
+        },
         SKILL_310104_DESC = {
           ContentEN = "Immediately removes [Laceration] and deals damage once the [Lacerated Wound] count reaches its maximum."
         },
@@ -49264,7 +49304,15 @@ Daphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack cons
         SKILL_DESC_1103Skill01Damage = {ContentEN = "Damage"},
         SKILL_DESC_1103Skill01Msp1 = {
           ContentEN = "[Immersion] Granted by [Recitativo]"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_1103Skill01Msp2",
+    MaxKey = "SKILL_DESC_4102Skill02_Range05",
+    Loader = function()
+      return {
         SKILL_DESC_1103Skill01Msp2 = {
           ContentEN = "[Immersion] Granted by [Aria]"
         },
@@ -49301,15 +49349,7 @@ Daphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack cons
         },
         SKILL_DESC_1201Skill02Buff = {
           ContentEN = "Additional DMG Multiplier"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_1201Skill02ComboCount",
-    MaxKey = "SKILL_DESC_4103Skill02_Button02",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_1201Skill02ComboCount = {
           ContentEN = "Combo Point Increase"
         },
@@ -49856,7 +49896,15 @@ per stack of [Poison of Love]]=]
         },
         SKILL_DESC_4102Skill02_Range05 = {
           ContentEN = "[Fortune's Clarity] DMG Radius"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_4102Skill02_Sp00",
+    MaxKey = "SKILL_DESC_Skill02_Range03",
+    Loader = function()
+      return {
         SKILL_DESC_4102Skill02_Sp00 = {
           ContentEN = "[Heaven-Earth Divination] Sanity Cost"
         },
@@ -49891,15 +49939,7 @@ per stack of [Poison of Love]]=]
           ContentEN = "[Arcshot] Sanity Cost per Shot Reduced per [Steady Aim] Stack"
         },
         SKILL_DESC_4103Skill02_Button01 = {ContentEN = "Shoot"},
-        SKILL_DESC_4103Skill02_Button02 = {ContentEN = "Exit Aim"}
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_4103Skill02_CostSp",
-    MaxKey = "SKILL_DESC_SlideAttackDemage",
-    Loader = function()
-      return {
+        SKILL_DESC_4103Skill02_Button02 = {ContentEN = "Exit Aim"},
         SKILL_DESC_4103Skill02_CostSp = {
           ContentEN = "[Arcshot] Sanity Cost per Shot"
         },
@@ -50404,7 +50444,15 @@ per stack of [Poison of Love]]=]
         },
         SKILL_DESC_Skill02_Range03 = {
           ContentEN = "[Stars Ashower] Homing Projectile AoE"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_SkillDmgUp",
+    MaxKey = "StarterQuest_Des_102001_8_4",
+    Loader = function()
+      return {
         SKILL_DESC_SkillDmgUp = {
           ContentEN = "Skill DMG Boost"
         },
@@ -50441,15 +50489,7 @@ per stack of [Poison of Love]]=]
         },
         SKILL_DESC_SlideAttackDemage = {
           ContentEN = "Sliding Attack DMG"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_SlowSustain",
-    MaxKey = "StoryDungeon03_Des",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_SlowSustain = {
           ContentEN = "Movement SPD Decrease Duration"
         },
@@ -50636,16 +50676,16 @@ per stack of [Poison of Love]]=]
         ScrollLock = {ContentEN = "ScrLk"},
         SearchChannel = {ContentEN = "Search"},
         SeasonBuff_EquipMaterial = {
-          ContentEN = "Increased Equipment Material and Iridescent Wedge Gains"
+          ContentEN = "Equipment Material & Iridescent Wedge Gains"
         },
         SeasonBuff_GemPiece = {
-          ContentEN = "Increased Gem Fragment Gains"
+          ContentEN = "Gem Fragment Gains"
         },
         SeasonBuff_SeasonCoin = {
-          ContentEN = "Increased Labyrinth Coin Gains"
+          ContentEN = "Labyrinth Coin Gains"
         },
         SeasonBuff_SeasonExp = {
-          ContentEN = "Increased Transcendence EXP Gains"
+          ContentEN = "Transcendence EXP Gains"
         },
         Semicolon = {ContentEN = "；"},
         Seven = {ContentEN = "7"},
@@ -50944,7 +50984,15 @@ per stack of [Poison of Love]]=]
         },
         StarterQuest_Des_102001_8_4 = {
           ContentEN = "Level up 4 characters to Lv. 50"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "StarterQuest_Des_102001_8_5",
+    MaxKey = "TARGET_DUNGEON_RESCUE_102",
+    Loader = function()
+      return {
         StarterQuest_Des_102001_8_5 = {
           ContentEN = "Enhance 4 weapons to Lv. 50"
         },
@@ -50979,15 +51027,7 @@ per stack of [Poison of Love]]=]
         StoryDungeon02_Title = {ContentEN = "Mistwharf"},
         StoryDungeon03_Des = {
           ContentEN = "Once laid waste by the Scourge of Zhuyin, the Gritblight Expanse became a name spoken with dread. Though Zhuyin has since returned, the Gritblight that scars this land cannot be fully undone. To dispel lingering fear among the populace, and to purge the Filthoids still roaming the area, the organisers have established the second arena upon this desolate ground."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "StoryDungeon03_Title",
-    MaxKey = "TARGET_DUNGEON_RougeLike_109_Sub",
-    Loader = function()
-      return {
+        },
         StoryDungeon03_Title = {
           ContentEN = "Gritblight Expanse"
         },
@@ -51454,7 +51494,15 @@ per stack of [Poison of Love]]=]
         },
         TARGET_DUNGEON_RESCUE_102 = {
           ContentEN = "Find the cell that's holding the target"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TARGET_DUNGEON_RESCUE_103",
+    MaxKey = "TERM_4201_Skill2Buff",
+    Loader = function()
+      return {
         TARGET_DUNGEON_RESCUE_103 = {
           ContentEN = "Escort the target to the Evacuation Point"
         },
@@ -51491,15 +51539,7 @@ per stack of [Poison of Love]]=]
           ContentEN = [[
 Optional: Make a trade with the Abyssal Merchant
 Optional: Get supplies from the Avian Spirit]]
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TARGET_DUNGEON_RougeLike_110",
-    MaxKey = "TERM_5301_Skill01",
-    Loader = function()
-      return {
+        },
         TARGET_DUNGEON_RougeLike_110 = {ContentEN = "Encounter"},
         TARGET_DUNGEON_RougeLike_111 = {
           ContentEN = "Interact with the campfire to see the flickering reflection"
@@ -52085,7 +52125,15 @@ When a new [Phantasm] is created, the existing [Phantasm] immediately deals Anem
         },
         TERM_4201_Skill2Buff = {
           ContentEN = "Thunderous Onslaught"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TERM_4201_Summon",
+    MaxKey = "TextMap_AnswerName_100301",
+    Loader = function()
+      return {
         TERM_4201_Summon = {
           ContentEN = "Xuanjiao Manifest"
         },
@@ -52116,15 +52164,7 @@ When a new [Phantasm] is created, the existing [Phantasm] immediately deals Anem
           ContentEN = "Relentless Hunt"
         },
         TERM_5102_Skill03 = {ContentEN = "Fang Spike"},
-        TERM_5301_Skill01 = {ContentEN = "Phototaxis"}
-      }
-    end
-  },
-  {
-    MinKey = "TERM_5301_Skill01Mark",
-    MaxKey = "TextMap_AnswerName_120704",
-    Loader = function()
-      return {
+        TERM_5301_Skill01 = {ContentEN = "Phototaxis"},
         TERM_5301_Skill01Mark = {
           ContentEN = "Powder Stigma"
         },
@@ -52625,7 +52665,15 @@ While she fits the profile of a child, it's clear the popcorn beneath Buck's win
         },
         TextMap_AnswerName_100301 = {
           ContentEN = "Assailant's Eerie Singing Voice"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TextMap_AnswerName_100302",
+    MaxKey = "TitleFrame_10048",
+    Loader = function()
+      return {
         TextMap_AnswerName_100302 = {
           ContentEN = "Stage‑curtain Scrap Found at the Scene"
         },
@@ -52664,15 +52712,7 @@ While she fits the profile of a child, it's clear the popcorn beneath Buck's win
         },
         TextMap_AnswerName_120704 = {
           ContentEN = "Rae knows something terrible happened to her older sister"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TextMap_AnswerName_120705",
-    MaxKey = "TitleFrame_10062",
-    Loader = function()
-      return {
+        },
         TextMap_AnswerName_120705 = {
           ContentEN = "Rae may know about the augmentation experiments"
         },
@@ -53212,7 +53252,15 @@ You can earn Trial EXP by:
         },
         TitleFrame_10048 = {
           ContentEN = "B-Rank Phoxhunter Ⅴ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TitleFrame_10049",
+    MaxKey = "Title_20054",
+    Loader = function()
+      return {
         TitleFrame_10049 = {
           ContentEN = "SSS-Rank Phoxhunter Ⅵ"
         },
@@ -53251,15 +53299,7 @@ You can earn Trial EXP by:
         },
         TitleFrame_10062 = {
           ContentEN = "S-Rank Phoxhunter Ⅷ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TitleFrame_10063",
-    MaxKey = "Title_20067",
-    Loader = function()
-      return {
+        },
         TitleFrame_10063 = {
           ContentEN = "A-Rank Phoxhunter Ⅷ"
         },
@@ -53540,7 +53580,15 @@ You can earn Trial EXP by:
         Title_20051 = {ContentEN = " Fool"},
         Title_20052 = {ContentEN = " Dog"},
         Title_20053 = {ContentEN = " Unicorn"},
-        Title_20054 = {ContentEN = " Butterfly"},
+        Title_20054 = {ContentEN = " Butterfly"}
+      }
+    end
+  },
+  {
+    MinKey = "Title_20055",
+    MaxKey = "Title_Talent_100140",
+    Loader = function()
+      return {
         Title_20055 = {
           ContentEN = " Nightingale"
         },
@@ -53559,15 +53607,7 @@ You can earn Trial EXP by:
         Title_20066 = {ContentEN = " Villain"},
         Title_20067 = {
           ContentEN = " King Hustle"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Title_20068",
-    MaxKey = "Title_Talent_100153",
-    Loader = function()
-      return {
+        },
         Title_20068 = {
           ContentEN = " Demon King"
         },
@@ -53942,7 +53982,15 @@ You can earn Trial EXP by:
         Title_Talent_100139 = {
           ContentEN = "Damage Dealt"
         },
-        Title_Talent_100140 = {ContentEN = "Weapon ATK"},
+        Title_Talent_100140 = {ContentEN = "Weapon ATK"}
+      }
+    end
+  },
+  {
+    MinKey = "Title_Talent_100141",
+    MaxKey = "UIGUIDE_TITLE_SIDEWAYSJUMP",
+    Loader = function()
+      return {
         Title_Talent_100141 = {
           ContentEN = "Weapon CRIT Damage"
         },
@@ -53975,15 +54023,7 @@ You can earn Trial EXP by:
         },
         Title_Talent_100153 = {
           ContentEN = "Weapon Trigger Probability"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Title_Talent_100154",
-    MaxKey = "UIGuide_Appearance_1",
-    Loader = function()
-      return {
+        },
         Title_Talent_100154 = {ContentEN = "ATK"},
         Title_Talent_100155 = {ContentEN = "DEF"},
         Title_Talent_100156 = {ContentEN = "Max HP"},
@@ -54410,7 +54450,15 @@ Tap the button to unleash Berenica's Ultimate Skill [Netherflames]. [Netherflame
         },
         UIGUIDE_TITLE_SIDEWAYSJUMP = {
           ContentEN = "Sideways Climb"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGUIDE_TITLE_SKILL2_01",
+    MaxKey = "UIGuide_Online_05_02",
+    Loader = function()
+      return {
         UIGUIDE_TITLE_SKILL2_01 = {
           ContentEN = "Character Ultimate Skill: Netherflames"
         },
@@ -54450,15 +54498,7 @@ If enemies are nearby, attacking the mark will have no effect.]]
         },
         UIGuide_Appearance_1 = {
           ContentEN = "Collecting cosmetics or applying colouring increases your Glamour Score."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Appearance_2",
-    MaxKey = "UIGuide_Phantom_2_2",
-    Loader = function()
-      return {
+        },
         UIGuide_Appearance_2 = {
           ContentEN = "Raising your Glamour Score unlocks rewards."
         },
@@ -55046,7 +55086,15 @@ Jishu Keys can be found in specific containers during the match. Each key can on
         },
         UIGuide_Online_05_02 = {
           ContentEN = "When a team member chooses to revive during a co-op commission, other players can assist by approaching them, speeding up the revival process."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Online_06_01",
+    MaxKey = "UIGuide_Title_TrainingGround_2",
+    Loader = function()
+      return {
         UIGuide_Online_06_01 = {
           ContentEN = "Teams formed prior to starting a public commission will remain intact after the commission ends, while players who joined halfway will leave the team after completion."
         },
@@ -55087,15 +55135,7 @@ The cap of Ultra Shield increases as the <H>Character Level</> rises.]]
         },
         UIGuide_Phantom_2_2 = {
           ContentEN = "During <h>Commissions</> or when challenging <H>Nocturnal Echoes</>, you <H>cannot dismiss</> your Combat Partner(s)."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Phantom_3_1",
-    MaxKey = "UIGuide_XiaoYao_3",
-    Loader = function()
-      return {
+        },
         UIGuide_Phantom_3_1 = {
           ContentEN = "During <H>world exploration</>, if a Combat Partner falls, they can be <H>resummoned</> by the corresponding Sigil."
         },
@@ -55194,6 +55234,70 @@ The Mechanical Puzzle Board consists of pivots and platforms.
         },
         UIGuide_Saiqi_2_Phone = {
           ContentEN = "Press the button for Psyche to enter [Flamboyance] state and gain the ability to fly. When in [Flamboyance] state, Psyche can only use skills and shoot. In [Flamboyance] state, [Chrysalis Dreamweave] is replaced with [Phototaxis]: Dashes forward and fires [Ethereal Powder] that auto-locks onto a random enemy, dealing Anemo Damage on hit."
+        },
+        UIGuide_SeasonAbyss_1 = {
+          ContentEN = [[
+Helix Labyrinth is divided into <H>Realm of Plenty</>, where you can obtain resources, and <H>Realm of Glory</>, where you compete for leaderboard rankings.
+Clearing either Realm unlocks higher Stages. The more time you have remaining, the more Stages you unlock, up to <H>Stage 250</>.]]
+        },
+        UIGuide_SeasonAbyss_2 = {
+          ContentEN = [[
+Complete challenges in Realm of Plenty to gain bonus item drops.
+Defeat enemies to earn points. Reach the required point total to unlock the next area.
+Once you accumulate enough points to fill the progress bar, a boss will appear. Defeat the boss to clear the current Stage.]]
+        },
+        UIGuide_SeasonAbyss_3 = {
+          ContentEN = [[
+Clear Realm of Glory to earn a leaderboard ranking.
+Solo challenges count toward both the Overall Ranking and the Character Group Ranking based on the character used. Multiplayer challenges count toward the Multiplayer Ranking.
+Players who rank in the top 1,000 on the Overall Ranking or the top 200 on any character group Ranking may also receive periodic rewards.]]
+        },
+        UIGuide_SeasonBag_1 = {
+          ContentEN = "Equipment and items obtained through the journey are stored in your Inventory."
+        },
+        UIGuide_SeasonBag_2 = {
+          ContentEN = "Inventory has limited capacity. Items exceeding the limit will be stored in your Temporary Inventory."
+        },
+        UIGuide_SeasonBoss_1 = {
+          ContentEN = "Click the difficulty button in the bottom-left corner to change the difficulty. The higher the difficulty, the stronger the boss and the better the chest rewards."
+        },
+        UIGuide_SeasonBoss_2 = {
+          ContentEN = [[
+The corresponding chest will appear after you defeat the boss.
+Use the corresponding key to unlock the chest and claim your rewards before the countdown ends.]]
+        },
+        UIGuide_SeasonEquipment_1 = {
+          ContentEN = "Select equipment to view its details."
+        },
+        UIGuide_SeasonEquipment_2 = {
+          ContentEN = "Upgrade equipment in Equipment Modification."
+        },
+        UIGuide_SeasonEquipment_4 = {
+          ContentEN = "Salvage: Disassemble items for materials or sell them for resources."
+        },
+        UIGuide_SeasonEquipment_5 = {
+          ContentEN = "Socket: Add sockets to the equipment placed here, socket gems or remove socketed gems."
+        },
+        UIGuide_SeasonEquipment_6 = {
+          ContentEN = "Masterworking: Increase an item's affix values."
+        },
+        UIGuide_SeasonEquipment_7 = {
+          ContentEN = "Enchanting: Replace one existing affix with a new one."
+        },
+        UIGuide_SeasonEquipment_8 = {
+          ContentEN = "Tempering: Add a new affix to equipment."
+        },
+        UIGuide_SeasonQuest_1 = {
+          ContentEN = "Complete key Journey quests and claim their rewards to unlock quests in the next phase."
+        },
+        UIGuide_SeasonQuest_2 = {
+          ContentEN = "Complete Journey quests to earn Journey Log, then use it to upgrade Journey Buffs and increase the amount of various items obtained."
+        },
+        UIGuide_SeasonTalent_1 = {
+          ContentEN = "Complete Commissions and challenges in Helix Labyrinth and Nocturnal Labyrinth to earn Transcendence EXP. Increase your Transcendence Level to obtain Talent Keys, unlock talents, and gain substantial stat bonuses."
+        },
+        UIGuide_SeasonTalent_2 = {
+          ContentEN = "After activating a High-Tier Node, use upgrade keys obtained from Helix Labyrinth to level it up. Reaching certain levels unlocks additional stat bonuses."
         },
         UIGuide_Shadow_1 = {
           ContentEN = "Use <H>Combat Partner Sigil</> to summon allies in battle. Drag Combat Partner Sigils into the Tactical Backpack to enable summoning."
@@ -55540,6 +55644,17 @@ Rain also marks the match entering a faster phase, so keep an eye on the remaini
           ContentEN = "Automatic Reset of Phoxynamo Wheels"
         },
         UIGuide_Title_Run = {ContentEN = "Sprint"},
+        UIGuide_Title_SeasonAbyss_2 = {
+          ContentEN = "Realm of Plenty"
+        },
+        UIGuide_Title_SeasonAbyss_3 = {
+          ContentEN = "Realm of Glory"
+        },
+        UIGuide_Title_SeasonBag = {ContentEN = "Inventory"},
+        UIGuide_Title_SeasonBoss_2 = {
+          ContentEN = "Chest Rewards"
+        },
+        UIGuide_Title_SeasonEquipment = {ContentEN = "Equipment"},
         UIGuide_Title_Shadow_1 = {
           ContentEN = "Combat Partners"
         },
@@ -55580,7 +55695,15 @@ Rain also marks the match entering a faster phase, so keep an eye on the remaini
         },
         UIGuide_Title_TrainingGround_2 = {
           ContentEN = "Pre-Set Supplies"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Title_TrainingGround_3",
+    MaxKey = "UI_Accessory_Desc_12004",
+    Loader = function()
+      return {
         UIGuide_Title_TrainingGround_3 = {
           ContentEN = "Character Quick-Switch"
         },
@@ -55700,15 +55823,7 @@ Rain also marks the match entering a faster phase, so keep an eye on the remaini
 Once exposed, Xiaoyao may flee and possess another nearby object.
 Follow its trail and catch it.
 If you do not catch it in time, you will lose the trail and the chase will end.]]
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_XiaoYao_4",
-    MaxKey = "UI_Accessory_Desc_20006",
-    Loader = function()
-      return {
+        },
         UIGuide_XiaoYao_4 = {
           ContentEN = "When Xiaoyao flees, it may leave behind Wishen's Paths, which let you travel quickly to other locations."
         },
@@ -56186,7 +56301,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
         },
         UI_Accessory_Desc_12004 = {
           ContentEN = "At the bend in the corridor, a ribbon flutters in the breeze."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Desc_12005",
+    MaxKey = "UI_Accessory_Name_00055",
+    Loader = function()
+      return {
         UI_Accessory_Desc_12005 = {
           ContentEN = "A gentle greeting carried on the morning light."
         },
@@ -56294,15 +56417,7 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
         },
         UI_Accessory_Desc_20006 = {
           ContentEN = "Poisonous fog, fire, smoke, sand and dust... This simple structure interprets that sustaining the possibility of survival is never easy."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Desc_20007",
-    MaxKey = "UI_Accessory_Name_10033",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Desc_20007 = {
           ContentEN = "Yearnings for the sky could not transcend earthly bounds. The outstretched wings speak volumes of the longing for freedom."
         },
@@ -56803,7 +56918,15 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_00055 = {
           ContentEN = "Wraithveil Principle: Opaque White"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_00056",
+    MaxKey = "UI_Accessory_Name_12022",
+    Loader = function()
+      return {
         UI_Accessory_Name_00056 = {
           ContentEN = "Wraithveil Principle: Gilt"
         },
@@ -56905,15 +57028,7 @@ Lynn's Headpiece
         UI_Accessory_Name_10032 = {
           ContentEN = "Ribbon Bowknot"
         },
-        UI_Accessory_Name_10033 = {ContentEN = "Axeident"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_10034",
-    MaxKey = "UI_Accessory_Name_13009",
-    Loader = function()
-      return {
+        UI_Accessory_Name_10033 = {ContentEN = "Axeident"},
         UI_Accessory_Name_10034 = {
           ContentEN = "Sleepy Capybara"
         },
@@ -57393,7 +57508,15 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_12022 = {
           ContentEN = "Puffy Puffer: Rust Red"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_12023",
+    MaxKey = "UI_Accessory_Name_20115",
+    Loader = function()
+      return {
         UI_Accessory_Name_12023 = {
           ContentEN = "Puffy Puffer: Celeste"
         },
@@ -57497,15 +57620,7 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_13009 = {
           ContentEN = "Snap Kitty Waistpiece: Opaque White"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_13010",
-    MaxKey = "UI_Accessory_Name_30018",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_13010 = {
           ContentEN = "Snap Kitty Waistpiece: Dark Jade"
         },
@@ -57993,7 +58108,15 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_20115 = {
           ContentEN = "Devilish Pulse: Gilt"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_20116",
+    MaxKey = "UI_Accessory_Name_50004",
+    Loader = function()
+      return {
         UI_Accessory_Name_20116 = {
           ContentEN = "Devilish Pulse: Opaque White"
         },
@@ -58095,15 +58218,7 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_30018 = {
           ContentEN = "Bunny Charm: Opaque White"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_30019",
-    MaxKey = "UI_Accessory_Name_70083",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_30019 = {
           ContentEN = "Frostar Snowman"
         },
@@ -58587,7 +58702,15 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_50004 = {
           ContentEN = "Argent Flare"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_60001",
+    MaxKey = "UI_Achievement_Des_104",
+    Loader = function()
+      return {
         UI_Accessory_Name_60001 = {
           ContentEN = "Eternal Stele"
         },
@@ -58695,15 +58818,7 @@ Lynn's Headpiece
         },
         UI_Accessory_Name_70083 = {
           ContentEN = "Wraithveil Embers: Violet"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_70084",
-    MaxKey = "UI_Achievement_Des_17002012",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_70084 = {
           ContentEN = "Florafall Silks: Violet"
         },
@@ -59179,7 +59294,15 @@ Lynn's Headpiece
         },
         UI_Achievement_Des_104 = {
           ContentEN = "Trial Rank reaches Lv. 40"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_105",
+    MaxKey = "UI_Achievement_Des_5025",
+    Loader = function()
+      return {
         UI_Achievement_Des_105 = {
           ContentEN = "Trial Rank reaches Lv. 50"
         },
@@ -59287,15 +59410,7 @@ Lynn's Headpiece
         },
         UI_Achievement_Des_17002012 = {
           ContentEN = "Go to Ripples of Talk at the Sanctuary and finish Sojourns of the Pages of Time: Lynn"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_17002013",
-    MaxKey = "UI_Achievement_Des_5063001",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_17002013 = {
           ContentEN = "Go to Ripples of Talk at the Sanctuary and finish Sojourns of the Pages of Time: Hilda"
         },
@@ -59787,7 +59902,15 @@ Lynn's Headpiece
         },
         UI_Achievement_Des_5025 = {
           ContentEN = "Secure victory in solo-mode [Commission: Escort] on the highest difficulty <H>without summoning any Combat Partners</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_5026",
+    MaxKey = "UI_Achievement_Des_9406",
+    Loader = function()
+      return {
         UI_Achievement_Des_5026 = {
           ContentEN = "Secure victory in solo-mode [Commission: Relocation] on the highest difficulty <H>without summoning any Combat Partners</>"
         },
@@ -59895,15 +60018,7 @@ Lynn's Headpiece
         },
         UI_Achievement_Des_5063001 = {
           ContentEN = "In Solo mode, secure victory within <highlight>420</>s in [Commission: Termination] on the highest difficulty"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_5063002",
-    MaxKey = "UI_Achievement_Name_101001",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_5063002 = {
           ContentEN = "In Solo mode, secure victory within <highlight>300</>s in [Commission: Termination] on the highest difficulty"
         },
@@ -60395,7 +60510,15 @@ Lynn's Headpiece
         },
         UI_Achievement_Des_9406 = {
           ContentEN = "Dealt <highlight>#1</> points of damage in one action with any skill in \"Mystic Maze\""
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_9411",
+    MaxKey = "UI_Achievement_Name_17003020",
+    Loader = function()
+      return {
         UI_Achievement_Des_9411 = {
           ContentEN = "Deal <highlight>#1</> points of Lumino Damage in one action in \"Mystic Maze\""
         },
@@ -60499,15 +60622,7 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_101001 = {
           ContentEN = "Crusader of Light Ⅰ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_10100101",
-    MaxKey = "UI_Achievement_Name_200601",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_10100101 = {
           ContentEN = "Through Water, Grass, and the Isle"
         },
@@ -60999,7 +61114,15 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_17003020 = {
           ContentEN = "A Little Get-Together: Yuming"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_17003021",
+    MaxKey = "UI_Achievement_Name_500201",
+    Loader = function()
+      return {
         UI_Achievement_Name_17003021 = {
           ContentEN = "A Little Get-Together: Randy"
         },
@@ -61107,15 +61230,7 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_200601 = {
           ContentEN = "Just Another Foe Ⅰ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_200602",
-    MaxKey = "UI_Achievement_Name_5013401",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_200602 = {
           ContentEN = "Just Another Foe Ⅱ"
         },
@@ -61607,7 +61722,15 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_500201 = {
           ContentEN = "Nocturnal Finale: Crystalophile Ⅰ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_500202",
+    MaxKey = "UI_Achievement_Name_7013901",
+    Loader = function()
+      return {
         UI_Achievement_Name_500202 = {
           ContentEN = "Nocturnal Finale: Crystalophile Ⅱ"
         },
@@ -61711,15 +61834,7 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_5013401 = {
           ContentEN = "Crazy Coralstone"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_501401",
-    MaxKey = "UI_Achievement_Name_910001",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_501401 = {
           ContentEN = "Nocturnal Finale · Solo: The Warden of the Inferno"
         },
@@ -62205,7 +62320,15 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_7013901 = {
           ContentEN = "To What Greeting?"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_7014001",
+    MaxKey = "UI_AppearanceScore_ImportLack",
+    Loader = function()
+      return {
         UI_Achievement_Name_7014001 = {
           ContentEN = "For Liberty"
         },
@@ -62307,15 +62430,7 @@ Lynn's Headpiece
         },
         UI_Achievement_Name_910001 = {
           ContentEN = "Let There Be Light"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_910101",
-    MaxKey = "UI_Archive_CollectionClaimAll",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_910101 = {
           ContentEN = "Glory for the Lone Wanderer Ⅰ"
         },
@@ -62725,7 +62840,15 @@ Lynn's Headpiece
         },
         UI_AppearanceScore_ImportLack = {
           ContentEN = "You do not own the following cosmetics. Import cannot proceed."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AppearanceScore_Nickname",
+    MaxKey = "UI_AsyncCombat_ClaimRewardTip",
+    Loader = function()
+      return {
         UI_AppearanceScore_Nickname = {ContentEN = "Nickname"},
         UI_AppearanceScore_NoRanktoast = {
           ContentEN = "No rankings available"
@@ -62811,15 +62934,7 @@ Lynn's Headpiece
           ContentEN = "Collection Progress"
         },
         UI_Archive_CollectionClaim = {ContentEN = "Claim"},
-        UI_Archive_CollectionClaimAll = {ContentEN = "Claim All"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Archive_CollectionInProgress",
-    MaxKey = "UI_AsyncCombat_Hall",
-    Loader = function()
-      return {
+        UI_Archive_CollectionClaimAll = {ContentEN = "Claim All"},
         UI_Archive_CollectionInProgress = {
           ContentEN = "In Progress"
         },
@@ -63217,7 +63332,15 @@ Lynn's Headpiece
         UI_AsyncCombat_ClaimAll = {ContentEN = "Claim All"},
         UI_AsyncCombat_ClaimRewardTip = {
           ContentEN = "Please claim your rewards from the Events screen"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AsyncCombat_ClearRewardTip",
+    MaxKey = "UI_AutoChess_ExtraBuffDesc_24",
+    Loader = function()
+      return {
         UI_AsyncCombat_ClearRewardTip = {
           ContentEN = "Clear the stage to receive rewards{空格}"
         },
@@ -63307,15 +63430,7 @@ Lynn's Headpiece
         UI_AsyncCombat_GuildMembersOnly = {ContentEN = "Guild Only"},
         UI_AsyncCombat_Hall = {
           ContentEN = "Stage Lobby"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AsyncCombat_Host",
-    MaxKey = "UI_AutoChess_ExtraBuffDesc_57",
-    Loader = function()
-      return {
+        },
         UI_AsyncCombat_Host = {ContentEN = "Lead"},
         UI_AsyncCombat_HostBonus = {
           ContentEN = "Lead Reward: "
@@ -63735,7 +63850,15 @@ Lynn's Headpiece
         },
         UI_AutoChess_ExtraBuffDesc_24 = {
           ContentEN = "<Title>Buff Effect:</> Grants Primander Ability – Glimmer. Apply [Glimmer] to self at intervals. Upon taking damage while the state is active, end the state and trigger an explosion, dealing damage to enemies within range."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AutoChess_ExtraBuffDesc_25",
+    MaxKey = "UI_BPTitle_100002",
+    Loader = function()
+      return {
         UI_AutoChess_ExtraBuffDesc_25 = {
           ContentEN = "<Title>Buff Effect:</> Grants Primander Ability – Sacrifice. When defeated, trigger an explosion, dealing damage to enemies within range."
         },
@@ -63843,15 +63966,7 @@ Lynn's Headpiece
         },
         UI_AutoChess_ExtraBuffDesc_57 = {
           ContentEN = "Anemo Mechapuppet"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AutoChess_ExtraBuffDesc_58",
-    MaxKey = "UI_Background_SocialList",
-    Loader = function()
-      return {
+        },
         UI_AutoChess_ExtraBuffDesc_58 = {
           ContentEN = "Electro Mechapuppet"
         },
@@ -64259,7 +64374,15 @@ Lynn's Headpiece
         },
         UI_BPTitle_100002 = {
           ContentEN = "Bard's Tome: Starlit Hymn Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_BPTitle_100003",
+    MaxKey = "UI_BattlePass_PetSelectionTab",
+    Loader = function()
+      return {
         UI_BPTitle_100003 = {
           ContentEN = "Bard's Tome: Haze of Lingering Strings (Ⅰ)"
         },
@@ -64355,15 +64478,7 @@ Lynn's Headpiece
         },
         UI_Background_SocialList = {
           ContentEN = "Friends Background"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Background_SysMenu",
-    MaxKey = "UI_BreakItemTriggerMis",
-    Loader = function()
-      return {
+        },
         UI_Background_SysMenu = {
           ContentEN = "Menu Background"
         },
@@ -64548,6 +64663,12 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]]
         UI_Banner_Get_17_2 = {
           ContentEN = "Source: Fading Echoes Adrift"
         },
+        UI_Banner_Get_18_1 = {
+          ContentEN = "Source: A Star for the Moon"
+        },
+        UI_Banner_Get_18_2 = {
+          ContentEN = "Source: Resonant Orisons"
+        },
         UI_Banner_MonthlyCard = {
           ContentEN = "Monthly Order"
         },
@@ -64587,6 +64708,9 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]]
         UI_Banner_SubMachinegun = {
           ContentEN = "Assault Rifle Skin"
         },
+        UI_Banner_SubPistol = {
+          ContentEN = "Pistol Skin"
+        },
         UI_Banner_SubSword = {ContentEN = "Sword Skin"},
         UI_Banner_SubSwordwhip = {
           ContentEN = "Whipblade Skin"
@@ -64594,6 +64718,7 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]]
         UI_Banner_SwitchWeapon = {
           ContentEN = "Switch Weapon"
         },
+        UI_Banner_Tab_HotSale = {ContentEN = "Popular"},
         UI_Banner_Tab_New = {
           ContentEN = "Limited-Time New Arrival"
         },
@@ -64617,6 +64742,9 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]]
         },
         UI_Banner_Tab_ReGacha = {
           ContentEN = "Event-Exclusive Myriad Rerun"
+        },
+        UI_Banner_Tab_ReNew = {
+          ContentEN = "Limited-Time Rerun"
         },
         UI_Banner_Tab_Sale111 = {
           ContentEN = "Limited-Time Offer: 92% Off"
@@ -64760,7 +64888,15 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]]
         },
         UI_BattlePass_PetSelectionTab = {
           ContentEN = "Binding Bounty"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_BattlePass_PlatinumRank",
+    MaxKey = "UI_CHAR_DATA_TEXT_15030401",
+    Loader = function()
+      return {
         UI_BattlePass_PlatinumRank = {
           ContentEN = "Collector's Edition"
         },
@@ -64855,15 +64991,7 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]]
         UI_BreakItemTriggerFail = {
           ContentEN = "Not Triggered"
         },
-        UI_BreakItemTriggerMis = {ContentEN = "Immune"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_BreakItemTriggerSuc",
-    MaxKey = "UI_CHAR_DATA_TEXT_18010403",
-    Loader = function()
-      return {
+        UI_BreakItemTriggerMis = {ContentEN = "Immune"},
         UI_BreakItemTriggerSuc = {ContentEN = "Triggered"},
         UI_Btn_Armory_PetCancelStared = {ContentEN = "Unpin"},
         UI_Btn_Armory_PetReName = {
@@ -65371,7 +65499,15 @@ And when your thoughts are troubled, she simply offers a quiet smile, watching y
         },
         UI_CHAR_DATA_TEXT_15030401 = {
           ContentEN = "Kezhou had a father. That was unusual.\nBy \"unusual\", it wasn't that Kezhou had popped out of a rock like some monkey in the legend, nor that he was a demon lord slipping free of an ancient seal. It simply meant that, in the memories he carried, his father actually existed.\nAnd that in itself was a rarity among Drifters, whose stories usually start with dead parents, a fall from a cliff, and years of secluded training in some peerless martial art they somehow \"accidentally mastered\".\nIn Kezhou's earliest memories, his father was much like any gentle, bookish fellow — patiently teaching him to read and write, day after day. Their household differed little from those of ordinary families across Huaxu. With a bit of luck, such a man might even have become a minor officer someday.\n \nThat impression was shattered after one particular lesson.\n\"That bright one in the sky is the sun. Its character is written like this: Ri. At night, the dimmer one comes out — that's the moon.\"\n\"I'm not stupid, Dad. You've told me that loads of times. Of course I know what the sun and moon are. And I know the sun's a giant ball of fire, and there's a moon rabbit grinding up herbs up there!\"\n\"All right, all right, my boy really is sharp. You know the sun and the moon are the most important things in the world. But there's one more thing — you can't see it, you can't touch it, and it's almost as important as the sun and moon. If you can tell me what it is, I'll give you a piece of osmanthus cake before bed.\"\n\"I want the cake first! I'll answer afterwards!\"\n\"It's wrong to expect something for nothing. Answer it correctly, and you'll have your cake.\"\n\"Fine, I'll answer. It's the wind — Dafeng. You can't see it or touch it, but we all have to live by the Nine Chapters of Dafeng.\"\n\"That's right. Now, if you want a second piece of osmanthus cake, let's recite the Nine Chapters a few more times today and try to remember at least half, shall we?\"\n\"No way. Dad, I don't think you're raising a son — you're training a mill donkey. Wave a carrot in front of its nose and it'll walk in circles for you. Sure, I like osmanthus cake now, so I'll play along. But what about when I get sick of cake, start yelling that I don't want to read anymore and want to learn martial arts instead? I'd like to see how you handle that.\"\n\"Ha! Don't you worry, my boy. Your old man has more tricks up his sleeve than you know.\"\n \nWith that, Kezhou watched his father head out to the woodshed and pull a sword from behind the stack of firewood, gripping it as if it were the most natural thing in the world. Before Kezhou could even ask why such an item existed in their house, a flash of silver swept before his eyes. His father burst into motion, brandishing the sword with movements as smooth as flowing water, each sweep stirring up a faint breeze. The display was so unexpectedly graceful that Kezhou could only stare, slack-jawed, before finally blurting out:\n\"I'm eight already. Eight years! How did you never tell me you could do that?\"\n\"There's a great deal you don't know about me.\" His father beamed, clearly delighted by his son's astonishment. \"Once you've learnt the Nine Chapters of Dafeng by heart, I'll teach you a move or two.\"\nBut that plan collapsed the very next day. Kezhou returned to being the same unruly boy as always — nodding off over his books and bursting with energy the moment it was time to play. The promise of learning swordplay from his father had already slipped far into the back of his mind.\n \nIt was not until many years later, after Kezhou had mastered all manner of swordplay himself and tried to trace his father's style to some school, that he realised the truth: those wild, flailing poses had been riddled with flaws and belonged to no school at all — most likely nothing more than a trick to coax his son into studying.\nBut something didn't add up. If his old man had truly known nothing of swordplay and had only been flapping about, how had he swung that sword so easily?\nSo Kezhou returned to Jiaolan Village for the first time in a long while. After losing his father, and then his mother years later, this was the first time he had returned to the place he once called home. He went straight to the woodshed, which now felt low and cramped to someone who had grown so much taller. After searching for a while, he finally found the sword.\nIt was far lighter than he remembered, giving off a faint rattle in his hand. The bright, metallic blade he recalled had been nothing more than a layer of silver foil, now dulled and peeling with age. Beneath the split foil lay a blade made of peach wood.\nKezhou could only let out a silent laugh. For a time, he had genuinely suspected that his father might be some hidden swordmaster living under an assumed name, and had even regretted not begging for instruction while the man still lived. It had never occurred to him that the entire display had been an act.\nPerhaps, in secret, his father had envied the Drifters and their unbound lives, and had made this wooden sword for himself to swing when no one was watching. Or perhaps it had simply been the toy he once played with as a child.\nWhatever the truth, Kezhou would never know. What he did understand was that his father had been completely ordinary — not a fighter or a hero, just a man who nagged his son to study and still found the courage to step in when others needed help.\n \nKezhou stepped out of the woodshed. The moonlight outside was clear and bright, washing the courtyard in a pale, familiar glow. As he looked up at that distant disc, memories of his childhood rose unbidden again. He could no longer recall whether the moon back then had been waxing or waning — only that it had been a half-moon, and that his father's face in its light had been hazy, soft around the edges, growing ever fainter in his memory as the years slipped by."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_15030402",
+    MaxKey = "UI_CHAR_DATA_TEXT_32010304",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_15030402 = {
           ContentEN = "Yan Shanting was drunk again. Ever since he had passed fifty, that had become his usual state.\n\"Youngsters these days — their talent just isn't what it used to be. Each lot is worse than the last!\" He thought darkly, punctuating the thought with a burp reeking of fiery liquor. He knew full well it had been this way for a long time.\nTo most people in Huaxu, Drifters were little more than a noisy rabble of hotheaded youths and stubborn old men too ossified to straighten out — hardly a path anyone would call respectable. Youngsters with any real gift for martial arts were rare indeed. As a result, Drifters these days were no longer constantly on the brink of trading blows with each other. Far more often, they were busy flattering one another, keeping things amiable within their own ranks. Because of that, Yan Shanting often had no choice but to attend one master's celebratory feast or another, held in honour of whatever new disciple they had just taken in. There he would smile, drink, and make a fine show of courtesy, so that the bright-eyed novices would feel honoured — convinced they had chosen the right shifu and that the life of a Drifter was a respectable road after all. As for the disciple's aptitude... securing one at all was fortune enough — few had the luxury of being choosy.\nSo although Yan Shanting's own disciple kept urging him to drink less for the sake of his health, there was no persuading him. Ever since he had made a name for himself among the Drifters and earned the nickname \"Master of Thousand Peaks\", his old friends and rivals alike seemed to reach a silent agreement: they all became unfailingly courteous. Sparring matches turned into polite exchanges, and with compliments ringing in his ears, he would sit through yet another feast and stagger away thoroughly drunk.\n\"Flowers bloom and fall, year after year. Young blades set out into the world and grow old on its roads. When I grow truly old, what face this martial world will be wearing by then?\"\n \nMaybe it was the greasy roast goose from today's feast, or the sliced fish that hadn't been cooked quite long enough to lose its smell. Either way, Yan Shanting had barely finished his wistful remark when his stomach lurched — a hot, sour tide rising in his throat — and he promptly emptied the whole feast onto a heap of dead leaves along the mountain path.\nFor all his famed agility and effortless elegance in the martial world, Yan Shanting was no different from a farmhand when it came to throwing up — hardly a refined sight, and certainly not a pleasant smell. Before he had even finished retching, a figure burst out of the heap of leaves, flipped once in mid-air, shook the filth from their clothes, and brought a sword flashing down.\nYan Shanting jolted in shock, but with his stomach still heaving he had no strength to fight and could only stumble aside. Even so, the sword's edge grazed his sleeve and sliced a strip from his robe.\nHis black-clad disciple gasped and leapt between them, spear in hand, setting the shaft crosswise before his shifu.\n\"Who are you? Why were you hiding in there to ambush my shifu?\" he snapped.\nThe figure from the leaves sounded utterly unconcerned. \"I'm not fighting you — you didn't do anything to me. That old fellow threw up on me. I'm fighting him.\"\nThe disciple frowned, taking a closer look. The intruder was a boy of twelve or thirteen — about the same age as himself — hair a tangled mess, clothes filthy, clearly used to living rough and with no manners to speak of. So he snapped again, \"Don't you disrespect my shifu!\"\n \nBy now Yan Shanting had finally caught his breath. He held his disciple back and said to the boy, \"I dirtied your clothes. That was my fault. I apologise.\"\nThe boy showed no hesitation at all. \"So you do know your manners. Good. Now then — for your apology, what are you going to give me to make up for it?\"\nSmiling, Yan Shanting replied, \"You've got some skill yourself. How about I teach you a few sword moves?\"\nThe boy remained unimpressed. \"Your skills aren't that great. I cut your clothes to shreds without even trying. I don't want to learn from you.\"\nYan Shanting was left speechless. His disciple, however, had heard enough. Spinning his spear in a sharp flourish, he drove off the ground and shot forward like a streak of black-violet lightning.\nThe boy laughed and stepped back without the slightest hurry. The spear tip came close enough to punch a hole clean through him — only to miss by a hair as he knocked it aside with his sword, leaving the disciple's middle completely open. Even so, the disciple didn't panic. He flowed with the momentum, sweeping the spear's shaft up to guard himself. The boy's blade crashed against it in a spray of sparks — and the strike slid harmlessly aside.\nHe hadn't expected it to be a feint. As he gave ground, the boy had already backed against a rock wall. In one smooth motion he ran up the stone and vaulted clean over the black-clad disciple, sword driving straight for Yan Shanting.\nAdmiration flickered in Yan Shanting's eyes, but he dared not be careless. He drew his own sword and sprang forward to meet the thrust head-on — the only correct way to counter that technique. Step left, right, or back, and the follow-up would skewer him. That was why the move was called the Chain of Three Perils.\nSeeing Yan Shanting counter so cleanly, the boy gave a small sound of surprise, pulled his blade back in mid-air, and dropped to the ground in a steady landing.\n \nYan Shanting asked, \"Not bad at all, boy. Who's your shifu?\"\nThe boy sounded impatient. \"I just copied the monkeys in the hills. If you really must know, then the monkey king with the reddest bottom up there is my shifu.\"\nYan Shanting was speechless once more, while his disciple Yuming looked ready to give this impudent brat another lesson.\nYan Shanting, however, took no offence. He simply put his easy smile back on. \"You're a sharp one, lad. How about becoming my disciple?\"\n\"No. I told you — your skills just aren't that good.\" With that, Kezhou scooped up his sword and turned to leave.\nYan Shanting remained perfectly calm. \"We just fought to a draw, didn't we? How about a wager? A few more rounds — as many as you like. If you can land a hit on me, I'll even let you be my shifu.\"\nAt that, Kezhou finally turned back, eyeing the grinning old man with open suspicion — then agreed to the wager.\nLater, looking back, Kezhou would feel he had been thoroughly tricked by Yan Shanting that day. But at the time, he had no inkling of what the future held."
         },
@@ -65570,15 +65706,7 @@ The truth, however, remained shrouded in mystery. All that was known was that wi
         },
         UI_CHAR_DATA_TEXT_18010403 = {
           ContentEN = "\"I've finalised arrangements with the 6th Legion. I'll have someone take her there next week. Since she serves no purpose at home, perhaps in the Legion, she might get a chance to stand out and earn a few medals for us.\"\n\"What are you saying, Morris? She's only thirteen! How could you consider sending her to the army? She's a sickly child — she could die there!\"\n\"It's fine. The Legion is interested in her magic. A stint in the army might just toughen her up. And you'll have one less thing to worry about, so you can focus on taking care of our children.\"\n\"But...!\"\nTheir heated dispute reverberated through the parlour. Upstairs, hidden around a corner of the hallway, Fina clutched her white bird plush, her heart pounding as she eavesdropped, bewildered and scared.\nWhen Fina first discovered her magical powers, she had excitedly raced down from the attic to hug her mother and share the wonderful news. But her mother didn't seem pleased — her face was etched with worry, and she sternly warned Fina to keep her abilities hidden from others.\nFina figured it must be because she wasn't strong enough yet, and that her mother was worried for her safety. So, whenever she had the chance, she would secretly practice her magic in her room. With no textbooks or teachers, she turned to her storybooks for guidance, imagining the fairies as her mentors. Gradually, she learned to weave the fantastical \"friends\" from the fairy tales into reality.\nOne afternoon, while her mother and stepfather were away, Fina saw her little brother crying in the garden, with no servants around to comfort him. \"He must be very lonely and scared right now,\" Fina thought. After a moment's hesitation, she gathered her courage, walked over, and gently took his tiny hand in hers.\n\"Shh,\" Fina whispered, blowing gently on the back of his hand. \"It's okay. I have a little surprise for you, here—\"\nAs Fina opened her hand, several butterflies fluttered out from her palms, dancing gracefully around the garden, which had turned stark in the winter. The little boy, intrigued, clumsily chased the beautiful creatures, his tears turning to laughter. Magic could indeed bring happiness, Fina mused, watching her brother's cheerful face, unaware of the servant's cold gaze from the shadows.\nFina couldn't understand why the servant would report her magic abilities to her stepfather, just as she couldn't fathom why an organisation called the \"Legion\" would forcibly take gifted Charon children from their families.\nAmidst the loud arguments and the sound of shattering glass in the parlour, Fina realised one thing: magic — the powers that she had been granted to protect her mother — had led to their impending separation.\n\"Why did things have to turn out this way?\" she asked Mr White Bird.\nMr White Bird did not respond, gazing at Fina with his round, black eyes.\n\"If you could fly, would you take Mommy and me away from this house of pain?\"\nMr White Bird remained silent, his fluffy wings tenderly enveloping Fina.\nDeep into the night, Fina was roused from sleep by her mother. She didn't say a word, and only the aggressive pattering of rain against the attic window filled the silence. Bleary-eyed and confused, Fina noticed her mother was dressed in a dark, flowing cloak.\n\"Mommy, what's wrong?\" she murmured, \"Are we going somewhere?\"\n\"Yes, sweetie. I'm taking you to a new home,\" her mother replied softly, pulling her up and slipping a coat over her shoulders. \"It'll be like the cosy little cottage from your favourite storybooks.\"\n\"Is Mr White Bird coming with us?\" Fina asked.\nHer mother paused, a hint of sadness crossing her features. \"We need to travel light. I'm sorry, honey...\"\nRealisation dawned on Fina — this was not an ordinary outing, but an escape. \n\"Then let's leave Mr White Bird here to keep my brother and sister company,\" she proposed, securing the scarf her mother handed her. \"As long as I'm with Mommy, that's all that matters.\"\n\"My sweet baby,\" her mother whispered, tenderly stroking her child's hair. \"Once we're settled, Mommy will work hard to bring you more friends — not just Mr White Bird, but also puppies, ponies, butterflies... all the friends you like.\"\nFina nodded, then approached the door. Suddenly, she turned back, carefully tucking the plush under its blanket, making sure it wouldn't catch a chill.\n\"Goodbye, Mr White Bird,\" she whispered to the plush tenderly. \"Don't worry, I'll be with my Mommy. Take good care of yourself.\"\nFor a moment, she thought she saw Mr White Bird wink at her, his wings giving a soft flutter as if bidding her a safe journey, \"Chirp chirp, little nightingale, God-speed.\"\nTip-toeing after her mother, Fina silently descended the spiral staircase. One last time, she looked up at the crystal chandelier. In the gloom, it shimmered with a faint golden light, as if countless eyes were watching over her.\nAs they opened the door, a bolt of lightning split the sky, and the cold rain greeted them harshly. Fina couldn't help but shrink back. Her mother unfurled an umbrella, creating a small oasis of calm amid the storm. \"Let's go, Fina.\"\nThis call cleared all the fear and worries in Fina's mind. Clutching her mother's hand, Fina braved the rain."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_18010404",
-    MaxKey = "UI_CHAR_DATA_TEXT_32030403",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_18010404 = {
           ContentEN = "\"Fina, I'm home—\"\nAs night fell, with the wind howling and snow swirling outside, Outsider pushed open the wooden door adorned with a small bird motif, carrying a bag of discounted groceries he had carefully picked out from a street vendor.\nThis small, humble house was Fina's new home.\nIn this simple dwelling, there were no beautiful dresses, fine china, or glittering gold... Yet it was a place where she no longer had to worry about stumbling over the hem of her long dress while trying to curtsey, endure cold leftovers served on elegant plates, or fear a thrashing from an exquisite gold cane. Instead, there were kirtles carefully sewn from rough linen, warm soup served in chipped wooden bowls, and a lovely nightlight made from scrap glass.\nAs the snow melted into droplets on his coat, Outsider haphazardly wiped them off with a towel and moved to the stove to start preparing dinner. Soon, the enticing aroma of cooking filled the air. Fina closed the half-finished picture book she was drawing in, carefully placing it on her lap to make room for the warm soup Outsider brought over.\nIt was just an ordinary evening — until a harsh knock rattled the old wooden door. Standing outside was a well-dressed gentleman, clutching a familiar gold cane. Upon seeing the cane, Fina's utensils clattered to the floor, along with the picture book and pencils in her lap.\n\"Mr Outsider, I presume?\" The gentleman removed his hat with a polite nod. \"I am Morris Glenville. Thank you for taking care of Serafina, my runaway daughter. I've come to take her home.\"\n\nOutsider turned to see Fina shrinking into a corner, her small form curled up in fear. Her eyes, wide with terror, brimmed with tears. No words needed; Outsider understood what he had to do.\nHe stepped forward, shielding Fina with his body. \"Please leave. She is my sister, not your daughter.\"\n\"Perhaps there's been some misunderstanding, sir,\" Morris replied with a chilling smile, his eyes growing colder. \"Her status isn't for someone of your kind to determine.\" He produced a pistol from his coat, aiming it steadily at Outsider. \"You may have heard of me — I have little patience for pointless negotiations. Rest assured, I mean no harm if you understand your place. In fact, I'm even prepared to offer you a generous reward for your troubles in caring for my daughter these days.\"\nHe then turned to Fina, still cowering in the corner. \"Come now, my dear. Be a good girl — just give Daddy the box your mommy gave you and come home.\"\nNeither Outsider nor Fina responded. Morris's patience began to wear thin. He pressed the gun to Outsider's forehead, raising his voice. \"Don't test my patience. I'm going to count to ten. If you don't cooperate, I'll have to resort to less civil means.\"\n\n\"Ten.\"\nFina's gaze fixed on the pistol. She remembered that stormy night two weeks ago — the very same gun had taken her mother's life. The bullet had been meant for her, but her mother had shielded her from it. She fell to the ground, blood gushing from the wound like a crimson blossom in the rain.\nShe kept saying, \"Run, Fina. Don't look back.\"\n\n\"Nine.\"\nFina looked to Outsider. His hand was hidden behind him, discreetly reaching for the hilt of a dagger, yet trembling slightly. Even Fina, who had rarely left home, had heard from the servants what fate awaited a Charon who dared to harm a Sola.\n\"Eight.\"\nFina's mind raced back to that rainy night. She had run with all her might, her stepfather and the servants' footsteps closing in behind her. She had called forth Mr White Bird from her fairy tales, who briefly slowed them down. But just when she gasped for breath, relieved at her escape, her foot slipped, and she tumbled into the icy torrent.\nIn the darkness, she felt the cold water pulling her deeper into an abyss darker than the stormy night. She struggled desperately, grasping at splintered planks that could barely keep her afloat; she also felt rotting vegetables and sharp, slimy fish bones. Eventually, she lost the strength to hold on, letting the current drag her to an unknown fate.\n\n\"Seven.\"\nFina remembered that rainy night. As the water engulfed her, Fina thought to herself, \"Maybe I'm going to join Mommy and Daddy in another world.\" She felt her consciousness, her memories, and her very essence ebbing away. \"Mommy,\" she murmured weakly, \"Mommy.\"\nPerhaps her cry reached the heavens — she thought she heard footsteps halt beside her. Then she felt gentle arms pull her from the cold darkness. It must be Mommy, she thought, and she finally drifted off to sleep.\n\n\"Six.\"\nFina recalled waking in an unfamiliar room. The room was tiny, smaller even than the attic she used to live in; the bed was hard, harder than any servant's bed. But a beam of sunlight had found its way through a crack in the roof. Dust motes danced merrily in the rays before settling on the back of a stranger, yet she wasn't afraid. The image reminded her of her mother — when she was very little and still had a \"home,\" she would always wake up to see her mother's silhouette in the morning light.\n\"Mommy,\" she whispered hoarsely to the figure. \"Mommy...\"\n\n\"Five.\"\nFina remembered the day she called Outsider \"Mommy.\" He had crossed his arms, utterly baffled. \"Don't you mean 'Daddy'...? No, wait, I'm not that old... 'Brother' would be the right title.\"\nBut her mind was in a fog, and she couldn't bring herself to figure out the situation. \"Mommy,\" she kept muttering. Outsider eventually shrugged, resigned. \"Alright, whatever you like.\"\n\n\"Four.\"\nFina's hand discreetly fumbled around her. Since she was severely wounded from falling into the sewer, her faint magic powers hadn't recovered. She groped desperately for anything that might help.\nSuddenly, her fingers brushed against something cold and hard — it was a gun. Outsider's gun.\n\n\"Three.\"\nFina remembered how Outsider was clueless about caring for a child when she first arrived. She missed her mother a lot and was always tearful. Failing to comfort her, Outsider frustratedly raked his hands through his hair. Then, a spark of inspiration struck — he rummaged and retrieved a gun from the cabinet, carefully removing the bullets before handing it to her. \"Here, take this. When I was a kid, this was my favourite toy.\"\nHowever, the sight of the gun — the same kind of metal that had taken her mother's life — only intensified Fina's sobbing.\n\n\"Two.\"\nFina remembered how Outsider fell silent when she tossed the gun away. But eventually, he still picked it up and placed it back in her hands. With a mix of seriousness and tenderness, he told Fina—\n\"Don't fear this thing,\" he instructed softly. \"I'll teach you how to master it. Though it's dangerous, it's the only thing you can rely on to protect yourself and the people you care about.\"\n\n\"One.\"\nFina remembered her little birthday celebration. That day, she wrapped her mother in the wings of her Mr White Bird plush. \n\"Fina will protect Mommy.\"\n\n\"Zero.\"\nThe plush bird's feathers fell like snow, clouding her vision.\n\n\"Bang—\"\nThe gunshot echoed.\nMorris Glenville staggered backwards, his frame hitting the ground with a heavy thud. Disbelief etched his features as he collapsed, a dagger piercing his heart and a bullet hole in his chest.\nThe gun tumbled from Fina's hand, the smoke from the muzzle curling up into the air. She looked towards Outsider, her sweet smile tinged with sadness. \"Outsider, now we're both 'bad sorcerers,' aren't we?\""
         },
@@ -66394,7 +66522,15 @@ But in fact, Hellfire sleeps on the ground because she cannot sleep in her bed a
         },
         UI_CHAR_DATA_TEXT_32010304 = {
           ContentEN = "Any liquid that comes into contact with Hellfire's skin instantly vaporizes under her intense heat — except for her tears. They are the only thing that can briefly cool her burning flesh, leaving cold trails across her face, like acid etching into bone. After enduring such excruciating pain, Hellfire vowed never to shed tears again."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_32010305",
+    MaxKey = "UI_CHAR_DATA_TEXT_51020304",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_32010305 = {
           ContentEN = [[
 Hellfire keeps a childhood portrait locked away. In it, she hadn't yet awakened to become the "monster" others would later see her as. She looks like any other child, standing proudly before a statue of her ancestor, with her parents seated behind her. They appear as an ordinary Charon family, with unremarkable features and simple clothes, the kind who easily blend into a crowd. What stands out to Hellfire is the subtle, nearly imperceptible smile on her stern young face.
@@ -66569,15 +66705,7 @@ But how could that be? The illustrious Aeolipile of Hyperborea, a driving force 
         },
         UI_CHAR_DATA_TEXT_32030403 = {
           ContentEN = "One winter was enough to turn a person into a beast. Katya had seen that for herself. But how long did it take for a beast to become human again? She did not know. Ever since meeting that Charon engineer, though, she had never stopped trying.\nThe first time, she drew up a meticulous plan. Huddled at \"home\", she pored over <I>Introduction to Mechanical Engineering</> until the pages nearly came loose. She was going to build the greatest machines in the world: machines that could produce an endless supply of food and Phoxichor, and blow anyone who bullied her sky-high...\n\"Run! The cops are coming!\" one of the other street children warned her. Jolted out of her daydreams, Katya dropped the book and ran. She ended up behind the Security Bureau's high walls, feigning remorse. When she was finally released and went \"home\", she found her treasured book torn in two. Who had done it? She had no idea. It could have been anyone. They all mocked her, calling her a stupid duck that dreamed of becoming a swan. Once, she had shrugged it off. Now she understood: skill was useless. She needed more.\nThe second time, at sixteen, Katya applied to the Hyperborean Imperial Military College. She put on her cleanest clothes and drew herself up straight, copying the young ladies' graceful bearing. The day was brilliantly clear. For one brief moment in that dazzling sunlight, she could almost believe she was someone respectable.\n\"You there, the pink-haired Charon. Get the hell out of that line.\"\n\"But sir!\" she protested. \"Charons are allowed to serve the Empire too—\"\n\"Serve? You? Three years ago you stole my money and dumped stove ash over my head, you little gutter rat. Or have you forgotten?\"\nThe illusion of respectability did not last. The burly soldier seized her by the hair, pinned her to the ground and beat her savagely. Her clean clothes were soon filthy. \"Lowborn scum!\" \"Criminal!\" The insults came from every side, while someone stood nearby reading out her criminal record: fraud, theft, extortion... Katya could no longer remember how she had got away. Only how she had stripped off her clothes and washed them, over and over. The dirt and blood had worked into the fabric. They would not wash out, any more than she could wash away her criminal record. At last, she understood: clean clothes were not enough. She needed more.\nThe third time, at seventeen, Katya finally learned the trick. She spent every coin she had saved from years of theft and fraud on a black-market Laurelled Charon badge, and forged a travel permit. Whether it was the quality of the forgeries or Katya's skill as a con artist, she somehow got past the Aeolipile's checks. She then stood out in its selection tests. \"Madam,\" people called as she walked through the streets. Wherever she went, she was met with smiles and flattery. Becoming human had taken so long, season after season, year after year. And yet it could happen so quickly. All it took was the right disguise, and the world changed overnight. Katya revelled in it. She meant to stay on top, with everyone else looking up at her. So when her supervisor at the Aeolipile, a fellow Charon engineer named Clara Brent, advised her to concentrate on her craft, Katya scoffed.\n\"All that 'skill' you keep talking about means nothing next to status.\" Katya toyed disdainfully with a silver coin. \"Admit it. You'd never have let me in if I weren't a Laurelled Charon.\"\n\"I would have. You did exceptionally well in the tests.\" Clara looked at her, quite serious. \"And I've known all along that you're not a Laurelled Charon.\"\n\"Don't you remember?\" She smiled gently. \"We've met before. I gave you a book: <I>Introduction to Mechanical Engineering</>.\""
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_32030404",
-    MaxKey = "UI_CHAR_DATA_TEXT_54010402",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_32030404 = {
           ContentEN = "At the Aeolipile, Katya had two favourite subjects of study: machinery and her supervisor, Clara Brent. Clara had shared everything she knew with her. Katya turned to the blank pages at the back of her teacher's notebook and began a new section: \"Observations on the Old Lady\".\n\"3 June. They docked the old lady a third of her pay because she forgot to make a toy model for that bigwig's nephew.\"\n\"14 August. The new promotions list is out. No sign of the old lady. That waste of space Leo made it, though.\"\n\"21 November. Asked the old lady when we'd get more fuel for the boiler. She said a few days. As if I can't tell they're shortchanging our lab. Still putting on a brave face for me.\"\n\"26 November. The boiler finally has enough fuel. Experiments have resumed... Saw her IOU. She's actually borrowed money to plug the hole in our budget? Must have burnt out her brain along with the boiler...\"\nKatya knew Clara would read what she had written. That was the point. One day in December, she found a note from Clara in the notebook: Come and see me in my office.\nWhen Katya arrived, Clara was sitting at her desk with a large blueprint spread before her. Katya had seen an early version in the notebook: an exoskeleton for mining ore. She sat down opposite Clara, unsure what this was about.\n\"Katya, I don't think your mind has been on your work lately,\" Clara said. \"You're getting too close to those officials. You go to tea parties and salons several times a week, but the new Phoxichor engine you're responsible for still isn't coming along as it should.\"\n\"And you think burying myself in the lab like you do will get me anywhere?\" Katya said. \"Wake up. How many times have those bigwigs stood in your way? How much of your work have they stolen? Don't you—\"\n\"Katya, invention has never been about personal fame or fortune. Our job is to use machines to free people from drudgery.\"\n\"This is my new exoskeleton for mining Phoxene. Look: these three supports spread the load. Together with the shock absorber here, they can do a great deal to protect the operator. Once these devices are in use, miners won't have to bear the full physical strain of the work. The Empire's mines will be far more efficient, too.\"\n\"If we keep inventing things like this, one day no one will have to worry about food or clothing.\"\nIt was an ordinary afternoon. Outside the window, the wind stirred the Empire's flags. As Clara spoke in her calm, unhurried voice, Katya's attention wandered. Beyond the window, a train swept through the mountains. It ran on the latest Phoxichor engine, its passengers talking and laughing as it sped towards a far-off destination: the future.\nCould that future really exist? Could machines alone change so much?\n\"What are you thinking about?\" Clara gave her arm a gentle pinch. \"I'll give you a copy of the plans. When you have time, take a look and see what we could improve.\"\nKatya came back to herself and gathered up the plans. \"Got it, old lady.\"\nShe did not believe for a moment that the bright future Clara described could ever become reality. People were bad. Some were less bad than others, that was all. And yet... she could not forget Clara's eyes. She had never seen hope shine like that in anyone's eyes.\nThen why not try? Maybe things could get better. Even if... even if it came to nothing, the world was rotten already. How much worse could it get?"
         },
@@ -67184,7 +67312,15 @@ Over the past ten years, Outsider visited many places, but he never pulled these
         },
         UI_CHAR_DATA_TEXT_51020304 = {
           ContentEN = "Three images appear in Outsider's memory, time and again.\nThe first image is a golden morning,\nan ivory bedroom with bright daylight,\na soft kiss given to a newborn baby,\nHer name is ▇▇.\n\nThe second fragment emerges from a vermilion twilight.\nRivers split the wilderness like the bones of a corpse,\na large palm holds a little hand.\nHer name is ▇▇.\n\nThe third image is a dark night.\nHeavy rain splatters on a broken window,\na pale girl calls to him, breathing heavily. \nHer name is ▇▇.\n\nIn his deep sea of consciousness, the images blur.\n\nThe first one turns into ▇▇ running in ▇▇.\nShe is murmuring ▇▇.\n▇▇ is flying towards ▇▇.\n\nThe second one is ▇▇ on ▇▇.\nThe wind blowing over ▇▇ ▇▇.\n▇▇ ▇▇ in the soil is broken down by ▇▇.\n\n...He can't think about it anymore."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_51020401",
+    MaxKey = "UI_CHAR_SUBTITLE_4301",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_51020401 = {
           ContentEN = "Outsider used to be a poor cook. He neither had time nor skills for cooking, so he just caught some insects randomly in the wild whenever he was hungry. But later on, Fina grumbled about this and so he decided to cook food that was both tasty and nutritious. But cooking was a real headache for him, and he found it even harder than learning how to fight. After breaking countless knives and pans, and flipping through a faded thin cookbook filled with densely packed notes on every page, Outsider finally made cooking an instinctual skill akin to fighting. However, the downside is that his expression while cooking tends to be solemn and fierce, as if he is battling an indomitable Filthoid."
         },
@@ -67319,15 +67455,7 @@ Instead, she rejoiced in having met you and in having lived a life that was trul
         },
         UI_CHAR_DATA_TEXT_54010402 = {
           ContentEN = "The Royal Alchemy Academy stood atop the highest of Dismania's seven hills. From the tower at its summit, the Whisper River stretched out below like a drawn horizon, dividing the city in two — the old town of white brick on one side, the new town of black iron on the other. And the people looked so small, like ants scurrying with grains of rice. This was the daily view of the Academy's alchemists — and for many, it became their view of the world: that great alchemists were the architects of a prosperous nation, and thus its rightful overseers.\n \nMeanwhile, in the grand hall of the Spathatoi, Sibylle Mason looked down on the assembled alchemists. It was the entrance ceremony of Azoth College — the Academy's subordinate school — and time for the customary speeches from the new intake. Sibylle stifled a yawn. To her, the hall was no different from a ballroom, and these speeches — whether stiff or flamboyant — were just another kind of social currency. She didn't need to listen to know what they'd say. The safest speech was a pledge of loyalty to Hyperborea: a vow to sacrifice all for the Emperor's glory. The fashionable choice was to pose as an eccentric researcher, rhapsodising about their love for the \"mysteries of life\" — usually Filthoids, Charons, and other magical beings. The more outlandish the tone, the more peculiar the manner, the better. The more they resembled lunatics, the louder the applause.\n \nThe final student's florid speech came to an end, and the hall broke into applause. Sibylle caught only part of the next name — some Daphne Theo-something — before a thin girl stepped onto the stage. Among students dressed to make themselves look as bizarre as possible, the girl in a plain white blouse and black skirt was almost invisible.\n She began to speak. Her voice sounded younger than the others'. And suddenly, Sibylle remembered where she'd heard the name before — from Madame Flamel, who was her mentor. She had once pointed to an essay and said to Sibylle: This girl, Daphne Theodore, is bright — as clever as you were once. Only fifteen, but certain to become a fine alchemist one day.\n \nBut what use was brilliance? Hyperborea's Alchemy Academy had never lacked for geniuses. Still bored, Sibylle turned another page of her book. The new student speeches were drawing to a close. The girl was already delivering her final words:\n \n\"So, let me end with my true ideal: Alchemy is the study that brings happiness to humankind. That is why I stand here today.\"\n \nA smattering of applause followed — laced with soft laughter and scattered jeers. Sibylle closed her book. She understood the age they lived in — one growing steadily more vulgar, where people had learned to sneer at ideals and dreams. And here, in a hall where madness and cold-bloodedness were the fashion, Daphne's words were nothing short of a declaration: That she was a relic of the past. Or a naive child, blind to how the world truly worked.\n \nThe freshmen laughed — but their smiles soon froze. From the dais came the sharp sound of applause. It was Sibylle Mason, senior officer of the Legion and honorary dean of the Academy. The Laurelled Charon they scorned for her blood, yet still bowed to in fear. And so, begrudgingly, they followed her lead and clapped along.\n \nOn the stage, Daphne turned her face toward Sibylle. A shaft of light caught her — and for a moment, Sibylle could see only a silhouette, haloed in brightness. What expression lay behind it? A smile? Bewilderment? Gratitude? Or the same calm resolve she had shown in her words?\n \nAt the time, Sibylle paid it no mind. What stirred in her was only a trace of cruel amusement. It had been a long time since the Spathatoi had seen one who still carried such outdated, guileless ideals. And all Sibylle wished to know was this: Once the Academy's gilding was stripped away — when all that remained was bare flesh and bone — how long would the \"ideal\" of this girl, Daphne Theodore, endure?"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_54010403",
-    MaxKey = "UI_CMName_Name_ZhongRen",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_54010403 = {
           ContentEN = "Daphne handed over her rucksack without a word, submitted to the soldier's search, and passed through two heavy doors. It was said the doors were forged with powerful magnets, designed to expose any concealed blade or firearm — a safeguard against assassination for the Legion's high command. Yet upon crossing the final threshold, Daphne found herself faintly taken aback: beyond all that elaborate security, Sibylle Mason's private residence was stark to the point of austerity. The walls were coarse and grey, stripped of paintings or adornment. A broad dining table and a scattering of hard-backed chairs were all that furnished the space — angular, unembellished, as bare and functional as barrack stock, crafted for nothing but to bear the weight of a body.\n \n\"You've come, Daphne.\" Sibylle's voice reached her, muffled through the corridor. \"I'm in the kitchen. Come in.\"\n \nDaphne responded softly and made her way towards the sound. Her steps were cautious — she had no idea why a senior Legion officer, who had once studied above her at the Alchemy Academy, had summoned her to a private home.\n \nThe kitchen, like the parlour, was framed in bare grey walls. The only trace of colour lay in the vivid red of a pomegranate resting in the violet-haired woman's palm. The tip of her knife traced the fruit's smooth, taut skin.\n \n\"You're fifteen minutes early. I wasn't yet prepared to receive you.\" Sibylle's blade slipped through the rind, revealing the glistening cluster of translucent seeds. \"I dislike hiring servants. Everything here is done by my own hand.\"\n \n\"I'm sorry to trouble you.\" Daphne clasped her hands, uneasy. \"Perhaps... perhaps you'd like me to hel—\"\n \nRing—ring.\nThe telephone rang, abruptly cutting her short.\n \n\"Daphne.\" Sibylle began dropping the seeds into a white porcelain dish. \"Pick it up. Hold the receiver for me.\" She showed no sign of concern over her guest's presence.\n \nDaphne complied, gently raising the earpiece to Sibylle's ear. A young man's voice came through — clear enough for them both to hear.\n \n\"Chief Sibylle, it's about the two Forsakens spies. They've been under torture for four days now, but still refuse to name their accomplices. I believe they're reaching their limit.\"\n \n\"For many, the body's pain means little. You are still green. Do not strike what is hardest in them — strike what is softest.\"\n \nThe pomegranate seeds landed in the dish with soft, brittle clinks. Sibylle didn't lift her gaze. \"As I recall, those two are brothers.\"\n \n\"We've already threatened them with each other's lives, but neither gave in. It appears they made a pact — resolved to die from the start.\"\n \n\"No. You still haven't grasped what I meant by 'the softest part.'\"\n \nShe tipped the pale seeds into a fine copper sieve resting over a glass jug. With a steady, unrelenting grip, she began to press — knuckles whitening as juice seeped crimson through the mesh in a slow, thin stream.\n \n\"Do not threaten them with death. Tempt them with hope. Say this: the one who speaks will die — but his brother will live.\"\n \nA crisp \"Yes, ma'am\" crackled down the line, and the call ended. In the sieve, the seeds had turned pale and shrivelled. Sibylle poured the half-jug of juice into two glasses. Daphne's hand, still holding the receiver, remained suspended mid-air. A fine film of sweat gathered on her brow. Without a glance back, Sibylle turned and walked ahead. Daphne followed in silence, a few steps behind.\n \n\"Daphne. You wish to know the brothers' fate, do you not?\" Sibylle held out a glass of pomegranate juice. \"Then stay — and witness their end.\"\n \nDaphne faltered, then gave a small nod, biting her lower lip. She feigned calm as she swirled the glass, eyes fixed on the red within. Pomegranates had once been dear to her; as a child, she would walk the orchards hand in hand with her parents. But now, in that same familiar crimson, she felt only a creeping dread.\n \nThe minute hand had turned a full circuit and a half when the telephone rang again. It was the same young man's voice. \"The elder brother has confessed his contact. We're already moving to make the arrest. As promised, we released the younger — even returned his sidearm.\"\n \nDaphne exhaled in quiet relief, only for her smile to falter at the next words. \"The younger couldn't bear the thought that his brother had traded such precious secrets for his life. Once free, he raised the pistol to his own head and pulled the trigger.\"\n \n\"Ah, such a pity... a will of iron, in one so young.\" The words were spoken — but not a trace of pity coloured her voice. Her gaze lingered on Daphne, lips curved in a subtle, unreadable smile.\n \n\"You knew this would happen. That's why you're not surprised. You brought me here today so I'd hear it with my own ears.\" Daphne's lips were dry; her voice wavered despite her effort to steady it. \"It was... Dean Silas who asked you to persuade me — to tell me how I should serve the Empire. Wasn't it?\"\n \n\"Silas's grievances don't concern me,\" Sibylle said flatly. \"Daphne, I brought you here for one reason: to show you what it takes to survive — whether in the Legion or the Academy. Empathy must be kept in measure. Sharp enough to sense weakness... never so unchecked that it renders you useless.\"\n \n\"Excess empathy won't just make you useless, Daphne — it will drag you into your own misfortune.\"\n \nDaphne could scarcely recall how she had managed to feign thanks for Sibylle's lesson, nor how she had all but fled that stark house of grey and white. What lingered was the memory of two glasses of pomegranate juice: Sibylle's, drained in a single draught, and her own, left untouched. Sometimes, she dreamt of that glass — of the liquid within it: the colour of the pomegranate, the colour of life itself. In her dreams, it spilled over the rim, more and more, until it rose into a crimson river that closed over her... and swallowed her whole."
         },
@@ -67690,7 +67818,15 @@ Complete Quest: Requiem for the Nameless]]
         },
         UI_CHAR_SUBTITLE_4301 = {
           ContentEN = "The Jackdaw"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_SUBTITLE_5101",
+    MaxKey = "UI_CMNpc_Name_Gong",
+    Loader = function()
+      return {
         UI_CHAR_SUBTITLE_5101 = {
           ContentEN = "Chop-Chop, Commissaries!"
         },
@@ -67795,15 +67931,7 @@ Complete Quest: Requiem for the Nameless]]
         UI_CMName_Name_ZhongNianNan = {
           ContentEN = "Middle-aged Man"
         },
-        UI_CMName_Name_ZhongRen = {ContentEN = "Crowd"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMName_Name_ZhuYing",
-    MaxKey = "UI_CMNpc_Name_KeLuoGe",
-    Loader = function()
-      return {
+        UI_CMName_Name_ZhongRen = {ContentEN = "Crowd"},
         UI_CMName_Name_ZhuYing = {ContentEN = "Zhuyin"},
         UI_CMNpc_CheckStele = {
           ContentEN = "Examine the Stele"
@@ -68106,7 +68234,15 @@ Complete Quest: Requiem for the Nameless]]
         UI_CMNpc_Name_Glace = {ContentEN = "Grace"},
         UI_CMNpc_Name_Gong = {
           ContentEN = "Master Gong"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Name_GuiFu200401",
+    MaxKey = "UI_CMNpc_Yanjindu_Name_WuYe",
+    Loader = function()
+      return {
         UI_CMNpc_Name_GuiFu200401 = {
           ContentEN = "Beautiful Noblewoman"
         },
@@ -68193,15 +68329,7 @@ Complete Quest: Requiem for the Nameless]]
         },
         UI_CMNpc_Name_Kaiselin = {ContentEN = "Catherine"},
         UI_CMNpc_Name_Kate = {ContentEN = "Carter"},
-        UI_CMNpc_Name_KeLuoGe = {ContentEN = "Kroger"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMNpc_Name_Kelao",
-    MaxKey = "UI_COMMONPOP_TEXT_100016",
-    Loader = function()
-      return {
+        UI_CMNpc_Name_KeLuoGe = {ContentEN = "Kroger"},
         UI_CMNpc_Name_Kelao = {ContentEN = "Claudia"},
         UI_CMNpc_Name_Keni = {ContentEN = "Coney"},
         UI_CMNpc_Name_Kenong = {ContentEN = "Conon"},
@@ -68482,7 +68610,15 @@ Complete Quest: Requiem for the Nameless]]
         },
         UI_CMNpc_Yanjindu_Name_SaMi = {ContentEN = "Sammy"},
         UI_CMNpc_Yanjindu_Name_WangNan = {ContentEN = "Wang Nan"},
-        UI_CMNpc_Yanjindu_Name_WuYe = {ContentEN = "Wu Ye"},
+        UI_CMNpc_Yanjindu_Name_WuYe = {ContentEN = "Wu Ye"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Yanjindu_Name_XiaoYun",
+    MaxKey = "UI_CONFIRM_90206",
+    Loader = function()
+      return {
         UI_CMNpc_Yanjindu_Name_XiaoYun = {ContentEN = "Xiaoyun"},
         UI_CMNpc_Yanjindu_Name_Yang = {
           ContentEN = "Yang's Father"
@@ -68589,15 +68725,7 @@ Complete Quest: Requiem for the Nameless]]
         },
         UI_COMMONPOP_TEXT_100016 = {
           ContentEN = "Product no longer available. Please return to the shop."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_COMMONPOP_TEXT_100018",
-    MaxKey = "UI_CTL_CloseTips",
-    Loader = function()
-      return {
+        },
         UI_COMMONPOP_TEXT_100018 = {
           ContentEN = "Are you sure you want to spend %s ×%d to speed up the forging?"
         },
@@ -69044,7 +69172,15 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
         },
         UI_CONFIRM_90206 = {
           ContentEN = "Scattered Abyssoid"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CONFIRM_BREAKCODE",
+    MaxKey = "UI_CameraSystem_TimePauseOn",
+    Loader = function()
+      return {
         UI_CONFIRM_BREAKCODE = {
           ContentEN = "Decipher the Device"
         },
@@ -69141,15 +69277,7 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
         },
         UI_CTL_CloseTips = {
           ContentEN = "Hide Prompt"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CTL_Commentary",
-    MaxKey = "UI_CharArchive_MainProgress",
-    Loader = function()
-      return {
+        },
         UI_CTL_Commentary = {
           ContentEN = "Show/Hide Commentary"
         },
@@ -69482,7 +69610,15 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
         },
         UI_CameraSystem_TimePauseOn = {
           ContentEN = "Time Stop enabled"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CameraSystem_Toast_InUse_UnableRotate",
+    MaxKey = "UI_Chat_Imagine65",
+    Loader = function()
+      return {
         UI_CameraSystem_Toast_InUse_UnableRotate = {
           ContentEN = "In use by multiple players, rotation unavailable"
         },
@@ -69573,15 +69709,7 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
         UI_ChapterNumber_W0 = {ContentEN = "Hyperborea"},
         UI_CharArchive_MainProgress = {
           ContentEN = "Characters Owned:"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CharArchive_SubProgress",
-    MaxKey = "UI_Chat_InDungeon",
-    Loader = function()
-      return {
+        },
         UI_CharArchive_SubProgress = {
           ContentEN = "%s Characters Owned:"
         },
@@ -69848,7 +69976,15 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
         UI_Chat_Imagine64 = {ContentEN = "Splendid!"},
         UI_Chat_Imagine65 = {
           ContentEN = "Fish at Play: Rhythm"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Chat_Imagine66",
+    MaxKey = "UI_ClueName_120204",
+    Loader = function()
+      return {
         UI_Chat_Imagine66 = {
           ContentEN = "Fish at Play: Berenica"
         },
@@ -69923,15 +70059,7 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
         UI_Chat_ImagineGroup3 = {
           ContentEN = "Character Emotes"
         },
-        UI_Chat_InDungeon = {ContentEN = "In battle"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Chat_InSpecialQuest",
-    MaxKey = "UI_CommonPopup_ResetLayout_Content",
-    Loader = function()
-      return {
+        UI_Chat_InDungeon = {ContentEN = "In battle"},
         UI_Chat_InSpecialQuest = {
           ContentEN = "Currently on a special quest"
         },
@@ -70386,7 +70514,15 @@ The Parade is essentially a loyalty test conducted by Mother Bunny on the reside
         },
         UI_ClueName_120204 = {
           ContentEN = "\"Judgement\" Mother Bunny"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ClueName_120205",
+    MaxKey = "UI_DGNpc_Name_HotFans",
+    Loader = function()
+      return {
         UI_ClueName_120205 = {
           ContentEN = "\"The Emperor\" Cesare"
         },
@@ -70503,15 +70639,7 @@ Copy your account data from the live server to join this test?
         },
         UI_CommonPopup_ResetLayout_Content = {
           ContentEN = "Are you sure you want to reset the custom layout?"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CommonPopup_SaveLayout_Button01",
-    MaxKey = "UI_DNASeasonEquipBaseName_1030",
-    Loader = function()
-      return {
+        },
         UI_CommonPopup_SaveLayout_Button01 = {
           ContentEN = "Exit without saving"
         },
@@ -70659,6 +70787,9 @@ Proceed with the purchase?]]
         UI_Controller_Close = {ContentEN = "Close"},
         UI_Controller_ClosePlayer = {ContentEN = "Close"},
         UI_Controller_Go = {ContentEN = "Go"},
+        UI_Controller_HideDetails = {
+          ContentEN = "Close Details"
+        },
         UI_Controller_Introduction = {
           ContentEN = "View Details"
         },
@@ -70881,7 +71012,15 @@ Proceed with the purchase?]]
         UI_DGNpc_Name_GateSoldier2 = {ContentEN = "Soldier B"},
         UI_DGNpc_Name_HotFans = {
           ContentEN = "Zealous Fan"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DGNpc_Name_HotGirlDad",
+    MaxKey = "UI_DUNGEON_AUTOCHESS_126",
+    Loader = function()
+      return {
         UI_DGNpc_Name_HotGirlDad = {
           ContentEN = "Giddy Girl's Dad"
         },
@@ -70908,6 +71047,18 @@ Proceed with the purchase?]]
         },
         UI_DGNpc_Name_bodyguard = {
           ContentEN = "Man Who Looks Like a Bodyguard"
+        },
+        UI_DNASEASONDUNGEON_TYPE_DEFENCE = {
+          ContentEN = "Defence (+Labyrinth Coins)"
+        },
+        UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE = {
+          ContentEN = "Expulsion (+Transcendence Gear)"
+        },
+        UI_DNASEASONDUNGEON_TYPE_SURVIVAL = {
+          ContentEN = "Expedition (+Transcendence EXP)"
+        },
+        UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO = {
+          ContentEN = "Hedge (+Masterworking Materials)"
         },
         UI_DNASeasonActivity_Shop = {
           ContentEN = "Material Exchange"
@@ -70997,15 +71148,7 @@ Proceed with the purchase?]]
         },
         UI_DNASeasonEquipBaseName_1030 = {
           ContentEN = "Siren Ornament"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DNASeasonEquipBaseName_1031",
-    MaxKey = "UI_DUNGEON_AUTOCHESS_23",
-    Loader = function()
-      return {
+        },
         UI_DNASeasonEquipBaseName_1031 = {
           ContentEN = "Tideworn Tome"
         },
@@ -71139,7 +71282,7 @@ Proceed with the purchase?]]
         },
         UI_DNASeasonEquip_CrossSeason = {
           ContentEN = [[
-The event has ended. This item cannot be crafted or disassembled.
+The event has ended. This item cannot be modified or disassembled.
 Sell price: 0]]
         },
         UI_DNASeasonEquip_EmptyGroove = {ContentEN = "Socket"},
@@ -71219,16 +71362,16 @@ Sell price: 0]]
           ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>5</>"
         },
         UI_DNASeasonTier_Tips_10 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_11 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_12 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Nearly insurmountable difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents. We recommend attempting this difficulty \nafter obtaining several pieces of <Qua0>equipment with Transcendence Affixes</>.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_13 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Insurmountable difficulty.\nRecommended: <Qua0>Temper</> your Transcendence Gear, complete its <Qua0> final masterworking</>, \n<Qua0>socket gems</> into it, and fully upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents. \nWe recommend attempting this difficulty after obtaining several pieces of <Qua0>equipment with Transcendence Affixes</>.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_1_2 = {
           ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>10</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
@@ -71249,19 +71392,19 @@ Sell price: 0]]
           ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+40%</>\n· Labyrinth Coins gained: <Highlight>+30%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+20%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_5 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_6 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_7 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_8 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_Tips_9 = {
-          ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
+          ContentEN = "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>"
         },
         UI_DNASeasonTier_TitleCondition = {
           ContentEN = "Prerequisites"
@@ -71379,7 +71522,15 @@ Sell price: 0]]
         },
         UI_DUNGEON_AUTOCHESS_126 = {
           ContentEN = "Endless Game 106"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_AUTOCHESS_127",
+    MaxKey = "UI_DUNGEON_DES_TRAINING_21",
+    Loader = function()
+      return {
         UI_DUNGEON_AUTOCHESS_127 = {
           ContentEN = "Endless Game 107"
         },
@@ -71517,15 +71668,7 @@ Sell price: 0]]
         },
         UI_DUNGEON_AUTOCHESS_23 = {
           ContentEN = "Endless Game 003"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_AUTOCHESS_24",
-    MaxKey = "UI_DUNGEON_DROP_SKILL",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_AUTOCHESS_24 = {
           ContentEN = "Endless Game 004"
         },
@@ -71975,7 +72118,15 @@ Sell price: 0]]
         UI_DUNGEON_DES_TRAINING_20 = {ContentEN = "Filthoids"},
         UI_DUNGEON_DES_TRAINING_21 = {
           ContentEN = "The Elysian Church"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_DES_TRAINING_22",
+    MaxKey = "UI_Disabled_Des_Polarity",
+    Loader = function()
+      return {
         UI_DUNGEON_DES_TRAINING_22 = {
           ContentEN = "The Forsakens"
         },
@@ -72091,15 +72242,7 @@ Sell price: 0]]
         },
         UI_DUNGEON_DROP_SKILL = {
           ContentEN = "Skill Upgrade Materials"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_DROP_SKILL_JOB",
-    MaxKey = "UI_Dispatch_OpenPackObtain",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_DROP_SKILL_JOB = {
           ContentEN = "Materials for unlocking Profession Skills"
         },
@@ -72487,7 +72630,15 @@ Sell price: 0]]
         },
         UI_Disabled_Des_Polarity = {
           ContentEN = "Track Adjustment temporarily unavailable"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Disabled_Des_Quest",
+    MaxKey = "UI_Dungeon_SpecialMonster",
+    Loader = function()
+      return {
         UI_Disabled_Des_Quest = {
           ContentEN = "Quests temporarily unavailable"
         },
@@ -72613,15 +72764,7 @@ Sell price: 0]]
         UI_Dispatch_GotoNear = {ContentEN = "Go"},
         UI_Dispatch_OpenPackObtain = {
           ContentEN = "Open for a chance to obtain the items below (amounts shown)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Dispatch_PackDetail",
-    MaxKey = "UI_ENERGYSUPPLY_100",
-    Loader = function()
-      return {
+        },
         UI_Dispatch_PackDetail = {
           ContentEN = "Pack Contents"
         },
@@ -72991,7 +73134,15 @@ Sell price: 0]]
           ContentEN = "Commission Rewards"
         },
         UI_Dungeon_Reward_Detail = {ContentEN = "Rewards"},
-        UI_Dungeon_SpecialMonster = {ContentEN = "Primander"},
+        UI_Dungeon_SpecialMonster = {ContentEN = "Primander"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Dungeon_TabName",
+    MaxKey = "UI_Event_Btn_TimeOver",
+    Loader = function()
+      return {
         UI_Dungeon_TabName = {
           ContentEN = "Commissions"
         },
@@ -73107,15 +73258,7 @@ Sell price: 0]]
         UI_DynInteract_6 = {ContentEN = "Carry"},
         UI_ENERGYSUPPLY_100 = {
           ContentEN = "Hold to claim"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_EVENT_FEINA_LeftCheck",
-    MaxKey = "UI_Event_ModDrop_Count",
-    Loader = function()
-      return {
+        },
         UI_EVENT_FEINA_LeftCheck = {
           ContentEN = "Some White Feathers remain uncollected in this story"
         },
@@ -73250,6 +73393,9 @@ Sell price: 0]]
         UI_EquipCraft_ConfirmEnhance = {
           ContentEN = "Confirm Enhancement"
         },
+        UI_EquipCraft_EnchantConfirmPrompt = {
+          ContentEN = "You can choose only one affix to replace per piece of equipment. Proceed with enchanting?"
+        },
         UI_EquipCraft_EnchantCurrentAffix = {
           ContentEN = "Current Enchantment Affix"
         },
@@ -73275,7 +73421,7 @@ Sell price: 0]]
           ContentEN = "Select an Affix"
         },
         UI_EquipCraft_EnchantSelectTip = {
-          ContentEN = "You can choose only one affix to replace per piece of equipment. Proceed with enchanting?"
+          ContentEN = "Select a new affix"
         },
         UI_EquipCraft_EnchantTitle = {ContentEN = "Enchanting"},
         UI_EquipCraft_EquipPanelTitle = {ContentEN = "Equipment"},
@@ -73454,7 +73600,15 @@ The list below shows how many points each item awards:]]
         UI_Event_Btn_RewardCollection = {
           ContentEN = "Reward Overview"
         },
-        UI_Event_Btn_TimeOver = {ContentEN = "Ended"},
+        UI_Event_Btn_TimeOver = {ContentEN = "Ended"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Event_Btn_ToBegin",
+    MaxKey = "UI_Extraction_TM_29",
+    Loader = function()
+      return {
         UI_Event_Btn_ToBegin = {
           ContentEN = "Coming Soon"
         },
@@ -73580,15 +73734,7 @@ The list below shows how many points each item awards:]]
           ContentEN = "Challenge attempts remaining today: "
         },
         UI_Event_ModDrop_ChallengeStart = {ContentEN = "Start"},
-        UI_Event_ModDrop_Count = {ContentEN = "%d/%d"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Event_ModDrop_DropDes_1",
-    MaxKey = "UI_ExtreactionTreasure_Name_14",
-    Loader = function()
-      return {
+        UI_Event_ModDrop_Count = {ContentEN = "%d/%d"},
         UI_Event_ModDrop_DropDes_1 = {
           ContentEN = "Commission Rewards"
         },
@@ -73992,7 +74138,15 @@ The list below shows how many points each item awards:]]
         UI_Extraction_TM_28 = {
           ContentEN = "Relic Details"
         },
-        UI_Extraction_TM_29 = {ContentEN = "Continue"},
+        UI_Extraction_TM_29 = {ContentEN = "Continue"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Extraction_TM_3",
+    MaxKey = "UI_Friend_AddStar",
+    Loader = function()
+      return {
         UI_Extraction_TM_3 = {
           ContentEN = "Fast Travel"
         },
@@ -74105,15 +74259,7 @@ The list below shows how many points each item awards:]]
           ContentEN = "Longevity Lock"
         },
         UI_ExtreactionTreasure_Name_13 = {ContentEN = "Inkstone"},
-        UI_ExtreactionTreasure_Name_14 = {ContentEN = "Oil Lamp"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_ExtreactionTreasure_Name_15",
-    MaxKey = "UI_GACHA_ONE",
-    Loader = function()
-      return {
+        UI_ExtreactionTreasure_Name_14 = {ContentEN = "Oil Lamp"},
         UI_ExtreactionTreasure_Name_15 = {
           ContentEN = "Gold Mahjong Tile (Red Dragon)"
         },
@@ -74478,7 +74624,15 @@ The list below shows how many points each item awards:]]
         UI_Friend_AddFriend = {
           ContentEN = "Add Friends"
         },
-        UI_Friend_AddStar = {ContentEN = "Favourite"},
+        UI_Friend_AddStar = {ContentEN = "Favourite"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Friend_AlreadyBlacklist",
+    MaxKey = "UI_GuildBoss_StageRewardDesc",
+    Loader = function()
+      return {
         UI_Friend_AlreadyBlacklist = {
           ContentEN = "Player blocked"
         },
@@ -74581,15 +74735,7 @@ The list below shows how many points each item awards:]]
         UI_GACHA_NOHISTORY = {ContentEN = "No records"},
         UI_GACHA_ONE = {
           ContentEN = "Retrace %d Time"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_GACHA_OVERDUE",
-    MaxKey = "UI_GuildMemberEditConfirm",
-    Loader = function()
-      return {
+        },
         UI_GACHA_OVERDUE = {
           ContentEN = "The Myriad information has been updated. Select \"Confirm\" to return."
         },
@@ -74942,7 +75088,15 @@ The list below shows how many points each item awards:]]
         },
         UI_GuildBoss_StageRewardDesc = {
           ContentEN = "Guild Rewards are claimed automatically once the requirements are met"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_GuildBoss_Start",
+    MaxKey = "UI_HeadFrame_Des_10024",
+    Loader = function()
+      return {
         UI_GuildBoss_Start = {
           ContentEN = "Start Trial"
         },
@@ -75063,15 +75217,7 @@ The list below shows how many points each item awards:]]
           ContentEN = "[%s Territory] Current Players: %d"
         },
         UI_GuildMemberEditCancel = {ContentEN = "Close"},
-        UI_GuildMemberEditConfirm = {ContentEN = "Save"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_GuildMembers",
-    MaxKey = "UI_HeadFrame_Name_10026",
-    Loader = function()
-      return {
+        UI_GuildMemberEditConfirm = {ContentEN = "Save"},
         UI_GuildMembers = {
           ContentEN = "Guild Members"
         },
@@ -75498,7 +75644,15 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
         },
         UI_HeadFrame_Des_10024 = {
           ContentEN = "A story inscribed, and ours alone."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_HeadFrame_Des_10025",
+    MaxKey = "UI_IronSurvival_AdditionalRewardMax",
+    Loader = function()
+      return {
         UI_HeadFrame_Des_10025 = {
           ContentEN = "A story inscribed, and ours alone."
         },
@@ -75548,6 +75702,9 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
           ContentEN = "Welcome to the Hall of Glamour."
         },
         UI_HeadFrame_Des_10042 = {ContentEN = "Aaah—!!!"},
+        UI_HeadFrame_Des_10054 = {
+          ContentEN = "Valid until the next Leaderboard Settlement."
+        },
         UI_HeadFrame_Des_Common = {
           ContentEN = "Used as an avatar frame."
         },
@@ -75629,15 +75786,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
         },
         UI_HeadFrame_Name_10026 = {
           ContentEN = "Inscribed Tip: Azure"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_HeadFrame_Name_10027",
-    MaxKey = "UI_Keyboard_Map_OpenArmory",
-    Loader = function()
-      return {
+        },
         UI_HeadFrame_Name_10027 = {ContentEN = "Rivalry"},
         UI_HeadFrame_Name_10028 = {
           ContentEN = "Auspicious Clouds"
@@ -75705,7 +75854,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
           ContentEN = "Treats Galore: Dark Jade"
         },
         UI_HeadFrame_Name_10054 = {
-          ContentEN = "Helix Labyrinth"
+          ContentEN = "Helix Labyrinth (Limited-Time)"
         },
         UI_HeadFrame_Name_10055 = {
           ContentEN = "A Star for the Moon: White Sakura"
@@ -75716,6 +75865,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
         UI_HeadFrame_Name_10057 = {
           ContentEN = "Trail of Wild Ideas"
         },
+        UI_HeadFrame_Name_10058 = {ContentEN = "Starlit"},
         UI_HeadFrame_None = {
           ContentEN = "No avatar frames available"
         },
@@ -76034,7 +76184,15 @@ Leads, Participants, and the Star Performer:
         },
         UI_IronSurvival_AdditionalRewardMax = {
           ContentEN = "Reward limit reached"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_IronSurvival_AdditionalRewardMore",
+    MaxKey = "UI_Locked_Des_4030005",
+    Loader = function()
+      return {
         UI_IronSurvival_AdditionalRewardMore = {
           ContentEN = "Reward per round after level-up"
         },
@@ -76155,15 +76313,7 @@ Leads, Participants, and the Star Performer:
         },
         UI_Keyboard_Map_OpenArmory = {
           ContentEN = "Go to Armoury"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Keyboard_Map_OpenBag",
-    MaxKey = "UI_Locked_Des_6027",
-    Loader = function()
-      return {
+        },
         UI_Keyboard_Map_OpenBag = {ContentEN = "Inventory"},
         UI_Keyboard_Map_OpenBattleWheel = {
           ContentEN = "Tactical Backpack"
@@ -76526,7 +76676,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Locked_Des_4030005 = {
           ContentEN = "Collect all Taixu Rover vehicle skins"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Locked_Des_4030006",
+    MaxKey = "UI_MECHANISM_10451",
+    Loader = function()
+      return {
         UI_Locked_Des_4030006 = {
           ContentEN = "Obtain any Jishu Phantasia Posture"
         },
@@ -76671,15 +76829,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Locked_Des_6027 = {
           ContentEN = "Complete 3 Protocols"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Locked_Des_Abyss",
-    MaxKey = "UI_MECHANISM_10652",
-    Loader = function()
-      return {
+        },
         UI_Locked_Des_Abyss = {
           ContentEN = "Immersive Theatre not yet unlocked"
         },
@@ -77090,7 +77240,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         UI_MECHANISM_10450 = {ContentEN = "Lamp"},
         UI_MECHANISM_10451 = {
           ContentEN = "Doorframe Resembling a Face"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_MECHANISM_10452",
+    MaxKey = "UI_Mail_Tab_Star",
+    Loader = function()
+      return {
         UI_MECHANISM_10452 = {
           ContentEN = "Worn Pickaxe"
         },
@@ -77221,15 +77379,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_MECHANISM_10652 = {
           ContentEN = "Crashed Airship"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_MECHANISM_10653",
-    MaxKey = "UI_ModArchive_TotalExpReward",
-    Loader = function()
-      return {
+        },
         UI_MECHANISM_10653 = {
           ContentEN = "Metal Object"
         },
@@ -77628,7 +77778,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
           ContentEN = "Mailbox Rewards"
         },
         UI_Mail_Tab_Common = {ContentEN = "All Mails"},
-        UI_Mail_Tab_Star = {ContentEN = "Starred"},
+        UI_Mail_Tab_Star = {ContentEN = "Starred"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Mail_Unstar_Confirm",
+    MaxKey = "UI_NONE",
+    Loader = function()
+      return {
         UI_Mail_Unstar_Confirm = {
           ContentEN = "Unstar this mail? (It will be removed on daily refresh.)"
         },
@@ -77759,15 +77917,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_ModArchive_TotalExpReward = {
           ContentEN = "Collect the whole set to earn <H>%s</> Trial EXP (claimed automatically)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ModCardLevelUp_NotGet",
-    MaxKey = "UI_NPC_Name_aheng_Sce",
-    Loader = function()
-      return {
+        },
         UI_ModCardLevelUp_NotGet = {
           ContentEN = "You don't have this material yet"
         },
@@ -78180,7 +78330,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
           ContentEN = "New Character"
         },
         UI_NEW_WEAPON = {ContentEN = "New Weapon"},
-        UI_NONE = {ContentEN = "No Rewards"},
+        UI_NONE = {ContentEN = "No Rewards"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_Afu_Sce",
+    MaxKey = "UI_NPC_Name_weier_Sce",
+    Loader = function()
+      return {
         UI_NPC_Name_Afu_Sce = {ContentEN = "Fu"},
         UI_NPC_Name_Agui_Sce = {ContentEN = "Gui"},
         UI_NPC_Name_Atu_Sce = {ContentEN = "Bunny"},
@@ -78257,15 +78415,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
           ContentEN = "Starweaver Luno"
         },
         UI_NPC_Name_Zhuangye_Sce = {ContentEN = "Zhuang Ye"},
-        UI_NPC_Name_aheng_Sce = {ContentEN = "Heng"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_anyong_Sce",
-    MaxKey = "UI_NPC_Name_zhengjing_Sce",
-    Loader = function()
-      return {
+        UI_NPC_Name_aheng_Sce = {ContentEN = "Heng"},
         UI_NPC_Name_anyong_Sce = {ContentEN = "An Yong"},
         UI_NPC_Name_aqiao_Sce = {ContentEN = "Qiao"},
         UI_NPC_Name_asheng_Sce = {ContentEN = "Sheng"},
@@ -78488,7 +78638,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         UI_NPC_Name_wanwan_Sce = {ContentEN = "Wanwan"},
         UI_NPC_Name_wanyue_Sce = {ContentEN = "Wan Yue"},
         UI_NPC_Name_weideyu_Sce = {ContentEN = "Wei Deyu"},
-        UI_NPC_Name_weier_Sce = {ContentEN = "Vere"},
+        UI_NPC_Name_weier_Sce = {ContentEN = "Vere"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_weipu_Sce",
+    MaxKey = "UI_Name_Memory_1202_1202015",
+    Loader = function()
+      return {
         UI_NPC_Name_weipu_Sce = {ContentEN = "Wei Pu"},
         UI_NPC_Name_weiqinge_Sce = {ContentEN = "Wei Qing'e"},
         UI_NPC_Name_wenbing_Sce = {ContentEN = "Wen Bin"},
@@ -78567,15 +78725,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         UI_NPC_Name_zhangzhizhi_Sce = {
           ContentEN = "Zhang Zhizhi"
         },
-        UI_NPC_Name_zhengjing_Sce = {ContentEN = "Zheng Jing"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_zhengtian_Sce",
-    MaxKey = "UI_Name_Walnut_151331",
-    Loader = function()
-      return {
+        UI_NPC_Name_zhengjing_Sce = {ContentEN = "Zheng Jing"},
         UI_NPC_Name_zhengtian_Sce = {ContentEN = "Zhentian"},
         UI_NPC_Name_zhirou_Sce = {ContentEN = "Zhirou"},
         UI_NPC_Name_zhongxun_Sce = {ContentEN = "Yu Chen"},
@@ -78960,7 +79110,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Name_Memory_1202_1202015 = {
           ContentEN = "Resonance of Heaven and Earth"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Memory_1202_1202016",
+    MaxKey = "UI_Name_Walnut_2017",
+    Loader = function()
+      return {
         UI_Name_Memory_1202_1202016 = {
           ContentEN = "Binary Fate Ⅰ"
         },
@@ -79103,15 +79261,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Name_Walnut_151331 = {
           ContentEN = "Secret Letter: Griffin's Nihility – Midnight Sun"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Walnut_151332",
-    MaxKey = "UI_Name_Walnut_2066",
-    Loader = function()
-      return {
+        },
         UI_Name_Walnut_151332 = {
           ContentEN = "Secret Letter: Griffin's Seawave – Midnight Sun"
         },
@@ -79564,7 +79714,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Name_Walnut_2017 = {
           ContentEN = "Secret Letter: Bluecurrent Pulse"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Walnut_2018",
+    MaxKey = "UI_Npc_Name_240052",
+    Loader = function()
+      return {
         UI_Name_Walnut_2018 = {
           ContentEN = "Secret Letter: Destructo"
         },
@@ -79711,15 +79869,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Name_Walnut_2066 = {
           ContentEN = "Secret Letter: The Hatter's Banquet"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Walnut_2067",
-    MaxKey = "UI_Npc_Name_250040",
-    Loader = function()
-      return {
+        },
         UI_Name_Walnut_2067 = {
           ContentEN = "Secret Letter: Sanguis Sanctus – Whipblade"
         },
@@ -80056,7 +80206,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Npc_Name_240050 = {ContentEN = "Ju"},
         UI_Npc_Name_240051 = {ContentEN = "Yang"},
-        UI_Npc_Name_240052 = {ContentEN = "Xu Hong"},
+        UI_Npc_Name_240052 = {ContentEN = "Xu Hong"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_240066",
+    MaxKey = "UI_Npc_Name_Emily",
+    Loader = function()
+      return {
         UI_Npc_Name_240066 = {
           ContentEN = "Stubborn Middle-Aged Man"
         },
@@ -80151,15 +80309,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Npc_Name_250040 = {
           ContentEN = "Resigned Young Man"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_250041",
-    MaxKey = "UI_Npc_Name_Gaokongzuoye",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_250041 = {ContentEN = "Kieran"},
         UI_Npc_Name_250042 = {ContentEN = "Levi"},
         UI_Npc_Name_250043 = {ContentEN = "Toran"},
@@ -80466,7 +80616,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
           ContentEN = "Elder Wishen"
         },
         UI_Npc_Name_Elf = {ContentEN = "Faerie"},
-        UI_Npc_Name_Emily = {ContentEN = "Emily"},
+        UI_Npc_Name_Emily = {ContentEN = "Emily"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_Engineer",
+    MaxKey = "UI_Npc_Name_Staff01Spr",
+    Loader = function()
+      return {
         UI_Npc_Name_Engineer = {ContentEN = "Engineer"},
         UI_Npc_Name_EnigmaticGuard = {
           ContentEN = "Mysterious Guard"
@@ -80581,15 +80739,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Npc_Name_Gaokongzuoye = {
           ContentEN = "Distressed Worker"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Gelangde",
-    MaxKey = "UI_Npc_Name_Won4",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_Gelangde = {ContentEN = "Grond"},
         UI_Npc_Name_GiftBoy = {
           ContentEN = "Uptight Man"
@@ -80926,7 +81076,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Npc_Name_Staff01Spr = {
           ContentEN = "EverSpring Staffer"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_StrangeMan",
+    MaxKey = "UI_OPTION_Gamepad_Preset3",
+    Loader = function()
+      return {
         UI_Npc_Name_StrangeMan = {ContentEN = "Oddball"},
         UI_Npc_Name_Subscriber = {
           ContentEN = "Picky Customer"
@@ -81049,15 +81207,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_Npc_Name_Won4 = {
           ContentEN = "Weeping Mother"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Won5",
-    MaxKey = "UI_OPTION_LogUpdate",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_Won5 = {
           ContentEN = "Crushed White Flower"
         },
@@ -81384,7 +81534,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_OPTION_Gamepad_Preset1 = {ContentEN = "Profile 1"},
         UI_OPTION_Gamepad_Preset2 = {ContentEN = "Profile 2"},
-        UI_OPTION_Gamepad_Preset3 = {ContentEN = "Profile 3"},
+        UI_OPTION_Gamepad_Preset3 = {ContentEN = "Profile 3"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_OPTION_Gamepad_Preset4",
+    MaxKey = "UI_Option_Dropdown_26",
+    Loader = function()
+      return {
         UI_OPTION_Gamepad_Preset4 = {ContentEN = "Profile 4"},
         UI_OPTION_Gamepad_PresetConfirm = {
           ContentEN = "Are you sure you want to change the controller preference to <highlight>%s</>?"
@@ -81507,15 +81665,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         UI_OPTION_LogOffAccount = {ContentEN = "Log Out"},
         UI_OPTION_LogUpdate = {
           ContentEN = "Upload logs"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_OPTION_Logoff",
-    MaxKey = "UI_PATCH_NEWPAK",
-    Loader = function()
-      return {
+        },
         UI_OPTION_Logoff = {
           ContentEN = "Confirm log out"
         },
@@ -81866,7 +82016,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
         UI_Option_Dropdown_23 = {ContentEN = "TAA"},
         UI_Option_Dropdown_24 = {ContentEN = "FilmicSMAA"},
         UI_Option_Dropdown_25 = {ContentEN = "Low x1"},
-        UI_Option_Dropdown_26 = {ContentEN = "Average x2"},
+        UI_Option_Dropdown_26 = {ContentEN = "Average x2"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Option_Dropdown_27",
+    MaxKey = "UI_PetEntry_Title11",
+    Loader = function()
+      return {
         UI_Option_Dropdown_27 = {ContentEN = "High x4"},
         UI_Option_Dropdown_28 = {
           ContentEN = "Very high x8"
@@ -81975,15 +82133,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
         },
         UI_PATCH_NEWPAK = {
           ContentEN = "New package detected. Download to proceed."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PATCH_OPTIONALPATCH",
-    MaxKey = "UI_Pet_ThrowFood_Phone",
-    Loader = function()
-      return {
+        },
         UI_PATCH_OPTIONALPATCH = {
           ContentEN = "%s optional resources can be updated. Are you sure you want to update?"
         },
@@ -82328,7 +82478,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         UI_PetEntry_Title08 = {ContentEN = "Chubby"},
         UI_PetEntry_Title09 = {ContentEN = "Vigilant"},
         UI_PetEntry_Title10 = {ContentEN = "Fierce"},
-        UI_PetEntry_Title11 = {ContentEN = "Ironclad"},
+        UI_PetEntry_Title11 = {ContentEN = "Ironclad"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_PetEntry_Title12",
+    MaxKey = "UI_PlayerHead_Name_30029",
+    Loader = function()
+      return {
         UI_PetEntry_Title12 = {ContentEN = "Beefy"},
         UI_PetEntry_Title13 = {ContentEN = "Timid"},
         UI_PetEntry_Title14 = {ContentEN = "Keen"},
@@ -82431,15 +82589,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_Pet_ThrowFood_Phone = {
           ContentEN = "Tap to cast the Treat"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Pet_Title",
-    MaxKey = "UI_PlayerHead_Name_30078",
-    Loader = function()
-      return {
+        },
         UI_Pet_Title = {
           ContentEN = "Geniemon Feeding"
         },
@@ -82864,7 +83014,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_PlayerHead_Name_30029 = {
           ContentEN = "Avatar – Shiny Lumi"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PlayerHead_Name_30030",
+    MaxKey = "UI_PrivateChatEnabled",
+    Loader = function()
+      return {
         UI_PlayerHead_Name_30030 = {
           ContentEN = "Avatar – Ardent Lumi"
         },
@@ -83011,15 +83169,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_PlayerHead_Name_30078 = {
           ContentEN = "Rebecca: Assist"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PlayerHead_Name_30079",
-    MaxKey = "UI_Quest_StartTime",
-    Loader = function()
-      return {
+        },
         UI_PlayerHead_Name_30079 = {
           ContentEN = "Truffle: Fallen"
         },
@@ -83371,17 +83521,23 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         UI_PleaseInput_2 = {
           ContentEN = "Enter a Guild Name or Guild ID"
         },
+        UI_PopUpTitle_NestBoss_NoKeys = {
+          ContentEN = "Not Enough Keys"
+        },
         UI_PopUpTitle_TempBag_Full = {
           ContentEN = "Important Notice"
         },
         UI_PopUp_ExtraExcelWeapon_ResourceConsume = {
           ContentEN = "Use the following materials to unlock <H>%s</>'s Additional Weapon Proficiency for <H>%s</>?"
         },
+        UI_PopUp_NestBoss_NoKeys = {
+          ContentEN = "You don't have enough Keys. You won't receive any rewards for completing the challenge. Continue anyway?"
+        },
         UI_PopUp_TempBag_Full = {
-          ContentEN = "You have unclaimed items in your Temporary Inventory. You won't receive rewards of the same type from this challenge!"
+          ContentEN = "Please collect the items in your Temporary Inventory first, or you won't receive rewards of the same type from this challenge!"
         },
         UI_PopUp_TempBag_Full_Popup = {
-          ContentEN = "<Highlight>You have unclaimed items in your Temporary Inventory. You won't receive rewards of the same type from this challenge!</>"
+          ContentEN = "<Highlight>You won't be able to receive certain rewards from this challenge! Please collect the unclaimed items in your Temporary Inventory first.</>"
         },
         UI_PopupPack_Bubble = {
           ContentEN = "Limited-Time Gift Chest Expires Soon"
@@ -83434,7 +83590,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_PrivateChatEnabled = {
           ContentEN = "Private Chat enabled"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PrivateChatNotAllowed",
+    MaxKey = "UI_RegionMap_GotoCurrentTask",
+    Loader = function()
+      return {
         UI_PrivateChatNotAllowed = {
           ContentEN = "Private Chat is disabled"
         },
@@ -83567,15 +83731,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_Quest_StartTime = {
           ContentEN = "Unlocks in: "
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Quest_TakeQuest",
-    MaxKey = "UI_Report_Tab1",
-    Loader = function()
-      return {
+        },
         UI_Quest_TakeQuest = {
           ContentEN = "Accept the quest"
         },
@@ -83934,7 +84090,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_RegionMap_GotoCurrentTask = {
           ContentEN = "Go to Quest Location"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_RegionMap_GotoPosition",
+    MaxKey = "UI_Rift_TrialTitle",
+    Loader = function()
+      return {
         UI_RegionMap_GotoPosition = {
           ContentEN = "Go to Quest/Current Location"
         },
@@ -84065,15 +84229,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_Report_Tab1 = {
           ContentEN = "Username/Profile"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Report_Tab2",
-    MaxKey = "UI_Rouge_Des",
-    Loader = function()
-      return {
+        },
         UI_Report_Tab2 = {ContentEN = "Chat"},
         UI_Report_Tab3 = {ContentEN = "Fair Play"},
         UI_ResetLangLater = {ContentEN = "Not now"},
@@ -84328,7 +84484,7 @@ But Vergilius and I had already put a plan in place.]]
           ContentEN = "Your active character is in Character Group %s"
         },
         UI_Rift_MaterialRiftDesc = {
-          ContentEN = "Explore the labyrinth stage by stage and complete extra challenges to earn more upgrade materials."
+          ContentEN = "Progress through Stages to earn ascension materials and unlock higher difficulties. Complete additional challenges along the way to earn more materials and progress faster."
         },
         UI_Rift_MaterialRiftName = {
           ContentEN = "Realm of Plenty"
@@ -84356,11 +84512,14 @@ But Vergilius and I had already put a plan in place.]]
         UI_Rift_RankRewardMailTip = {
           ContentEN = "Rewards will be sent to your Mailbox"
         },
+        UI_Rift_RankRewardPeriodEnded = {
+          ContentEN = "Period Ended"
+        },
         UI_Rift_RankRewardPreviewDesc = {
-          ContentEN = "Awarded for a top %s overall ranking / a rank of %s in Character Group A"
+          ContentEN = "Rank in the top %s in Overall Ranking or the top %s in any character group Ranking to earn a limited-time Avatar Frame."
         },
         UI_Rift_RankRiftDesc = {
-          ContentEN = "Take on powerful foes in timed challenges, reach higher stages and compete for a place on the seasonal leaderboard."
+          ContentEN = "Grow stronger and keep challenging powerful enemies to improve your score, climb the ranks, and earn glory. Realm of Glory grants no rewards for clearing Stages. Limited-time Glory Rewards will be distributed at the end of each Leaderboard cycle."
         },
         UI_Rift_RankRiftName = {
           ContentEN = "Realm of Glory"
@@ -84478,7 +84637,15 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_Rift_TrialTitle = {
           ContentEN = "Trials of the Labyrinth"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Rift_Trial_Desc_1",
+    MaxKey = "UI_SHOWNPC_SETTLED",
+    Loader = function()
+      return {
         UI_Rift_Trial_Desc_1 = {
           ContentEN = "Gem Fragment Drops +30%"
         },
@@ -84608,15 +84775,7 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_Rouge_Des = {
           ContentEN = "Allow me to lead you onto the endless pathways of time."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Rouge_Detail",
-    MaxKey = "UI_STAT_Sigil_DAMAGE",
-    Loader = function()
-      return {
+        },
         UI_Rouge_Detail = {
           ContentEN = "About Mystic Maze"
         },
@@ -84937,7 +85096,15 @@ But Vergilius and I had already put a plan in place.]]
         UI_SHOWNPC_SELECT = {
           ContentEN = "Select Character"
         },
-        UI_SHOWNPC_SETTLED = {ContentEN = "Invited"},
+        UI_SHOWNPC_SETTLED = {ContentEN = "Invited"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_SHOWNPC_UNSETTLED",
+    MaxKey = "UI_SeasonBag_Tab_EquipGroup01",
+    Loader = function()
+      return {
         UI_SHOWNPC_UNSETTLED = {ContentEN = "Vacant"},
         UI_SKILL_FORBIDDEN = {
           ContentEN = "Skills have been disabled in this Trial"
@@ -85056,15 +85223,7 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_STAT_Sigil_DAMAGE = {
           ContentEN = "Combat Partner Sigil Damage Dealt"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_STAT_Sigil_DEAD",
-    MaxKey = "UI_SeasonTopLevel_ExpSource_TopAbyss",
-    Loader = function()
-      return {
+        },
         UI_STAT_Sigil_DEAD = {
           ContentEN = "Combat Partner Sigil Defeated"
         },
@@ -85310,6 +85469,9 @@ But Vergilius and I had already put a plan in place.]]
         UI_SeasonBag_Craft = {
           ContentEN = "Equipment Modification"
         },
+        UI_SeasonBag_CraftToast_FeatureUnavailable = {
+          ContentEN = "Equipment Modification Configuration Error"
+        },
         UI_SeasonBag_CraftToast_Limit_PunchAdd = {
           ContentEN = "This equipment has reached its socket limit"
         },
@@ -85320,13 +85482,13 @@ But Vergilius and I had already put a plan in place.]]
           ContentEN = "No sockets are currently available"
         },
         UI_SeasonBag_CraftToast_NotEquip_CannotRecycle = {
-          ContentEN = "Only equipment can be salvaged"
+          ContentEN = "Cannot be salvaged"
         },
         UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown = {
           ContentEN = "Transcendence Gear from a previous season cannot be disassembled"
         },
         UI_SeasonBag_CraftToast_OldSeason_CannotCraft = {
-          ContentEN = "This crafting operation is not available for Transcendence Gear from a previous season"
+          ContentEN = "This modification is not available for Transcendence Gear from a previous season"
         },
         UI_SeasonBag_CraftToast_SelectEquip_Enchant = {
           ContentEN = "Select equipment to enchant"
@@ -85435,7 +85597,15 @@ But Vergilius and I had already put a plan in place.]]
         UI_SeasonBag_Tab_EquipBuff = {
           ContentEN = "Equipment Buffs"
         },
-        UI_SeasonBag_Tab_EquipGroup01 = {ContentEN = "Gear Set 1"},
+        UI_SeasonBag_Tab_EquipGroup01 = {ContentEN = "Gear Set 1"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_SeasonBag_Tab_EquipGroup02",
+    MaxKey = "UI_Shop_Toast_No_Coin",
+    Loader = function()
+      return {
         UI_SeasonBag_Tab_EquipGroup02 = {ContentEN = "Gear Set 2"},
         UI_SeasonBag_TakeAll = {
           ContentEN = "Retrieve All"
@@ -85584,15 +85754,7 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_SeasonTopLevel_ExpSource_TopAbyss = {
           ContentEN = "Helix Labyrinth – Realm of Glory"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Season_Bag_Title",
-    MaxKey = "UI_SkinPreview_Accessory_Hat",
-    Loader = function()
-      return {
+        },
         UI_Season_Bag_Title = {ContentEN = "Inventory"},
         UI_Season_Depute_Title = {
           ContentEN = "Commissions"
@@ -85945,7 +86107,15 @@ Add First:
         },
         UI_Shop_Toast_No_Coin = {
           ContentEN = "Purchase failed: Not enough %s"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Shop_WeaponWalnutLevel",
+    MaxKey = "UI_Skin_Name_5102",
+    Loader = function()
+      return {
         UI_Shop_WeaponWalnutLevel = {
           ContentEN = "Current Smelting Level Cap"
         },
@@ -86062,15 +86232,7 @@ Add First:
           ContentEN = "Teleport Effects"
         },
         UI_SkinPreview_Accessory_Face = {ContentEN = "Facepiece"},
-        UI_SkinPreview_Accessory_Hat = {ContentEN = "Hatpiece"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_SkinPreview_Accessory_Head",
-    MaxKey = "UI_SoloTreasure_Evacuation_PlayAgainConfirm",
-    Loader = function()
-      return {
+        UI_SkinPreview_Accessory_Hat = {ContentEN = "Hatpiece"},
         UI_SkinPreview_Accessory_Head = {ContentEN = "Headpiece"},
         UI_SkinPreview_Accessory_MVP = {
           ContentEN = "Victory Posture"
@@ -86493,7 +86655,15 @@ Add First:
         },
         UI_Skin_Name_5102 = {
           ContentEN = "Outsider's Accessory"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Skin_Name_5301",
+    MaxKey = "UI_SuggestAttribute",
+    Loader = function()
+      return {
         UI_Skin_Name_5301 = {
           ContentEN = "Psyche's Accessory"
         },
@@ -86625,15 +86795,7 @@ On Hard difficulty, completing scoring also grants <H>bonus</> Coins based on th
         UI_SoloTreasure_Evacuation_PlayAgain = {ContentEN = "Play Again"},
         UI_SoloTreasure_Evacuation_PlayAgainConfirm = {
           ContentEN = "Start the challenge? (Entry points will not be refunded if you fail to retreat.)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SoloTreasure_Evacuation_PointsNotEnoughTips",
-    MaxKey = "UI_TELEPORTPOINT_NAME_102101_1",
-    Loader = function()
-      return {
+        },
         UI_SoloTreasure_Evacuation_PointsNotEnoughTips = {
           ContentEN = "Insufficient points"
         },
@@ -87020,7 +87182,15 @@ On Hard difficulty, completing scoring also grants <H>bonus</> Coins based on th
         },
         UI_SuggestAttribute = {
           ContentEN = "Recommended Elements"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SwitchToClue",
+    MaxKey = "UI_TEMPLE_Catch_0",
+    Loader = function()
+      return {
         UI_SwitchToClue = {
           ContentEN = "Organise Clues"
         },
@@ -87159,15 +87329,7 @@ On Hard difficulty, completing scoring also grants <H>bonus</> Coins based on th
         },
         UI_TELEPORTPOINT_NAME_102101_1 = {
           ContentEN = "Lonza Fortress Loading Dock"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TELEPORTPOINT_NAME_102101_2",
-    MaxKey = "UI_TEMPLE_DES_81302",
-    Loader = function()
-      return {
+        },
         UI_TELEPORTPOINT_NAME_102101_2 = {
           ContentEN = "Lonza Fortress Outer Perimeter"
         },
@@ -87611,7 +87773,15 @@ Step on the correct tiles
         },
         UI_TEMPLE_Catch_0 = {
           ContentEN = "Attack a cage to knock it down"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_Catch_1",
+    MaxKey = "UI_Team_StatusError",
+    Loader = function()
+      return {
         UI_TEMPLE_Catch_1 = {ContentEN = "Got them!"},
         UI_TEMPLE_Catch_2 = {
           ContentEN = "Nice catch! Score ×2!"
@@ -87768,15 +87938,7 @@ Step on the correct tiles
         },
         UI_TEMPLE_DES_81302 = {
           ContentEN = "Stay out of enemies' sight. Press and hold to collect crystals."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TEMPLE_DES_81401",
-    MaxKey = "UI_Theater_Donate_NotStart",
-    Loader = function()
-      return {
+        },
         UI_TEMPLE_DES_81401 = {
           ContentEN = [[
 Plunging Attacks can stun Lulu Lunoloot. 
@@ -88165,7 +88327,15 @@ Don't let up until she reaches the finish!]]
         },
         UI_Team_StatusError = {
           ContentEN = "A team member is currently unable to join the co-op commission"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Team_TeamDisband",
+    MaxKey = "UI_Unlock_Des_RiftLayers_21",
+    Loader = function()
+      return {
         UI_Team_TeamDisband = {
           ContentEN = "The team has disbanded"
         },
@@ -88300,15 +88470,7 @@ Don't let up until she reaches the finish!]]
         UI_Theater_Donate_Finish = {ContentEN = "Completed"},
         UI_Theater_Donate_NotStart = {
           ContentEN = "Not Yet Open"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Theater_Donate_Step",
-    MaxKey = "UI_Voucher_Count",
-    Loader = function()
-      return {
+        },
         UI_Theater_Donate_Step = {ContentEN = "Stage %s"},
         UI_Theater_Donate_Success = {
           ContentEN = "Submission Successful"
@@ -88671,7 +88833,7 @@ About Zones
           ContentEN = "Unlocks after clearing the previous difficulty level"
         },
         UI_Unlock_Des_NestBoss = {
-          ContentEN = "Unlock Normal Ⅰ difficulty to access the Nocturnal Labyrinth"
+          ContentEN = "Clear Stage 30 in Helix Labyrinth to unlock Nocturnal Labyrinth"
         },
         UI_Unlock_Des_RiftLayers_1 = {
           ContentEN = "Clear Stage 5 in any Helix Labyrinth challenge"
@@ -88708,21 +88870,29 @@ About Zones
         },
         UI_Unlock_Des_RiftLayers_21 = {
           ContentEN = "Clear Stage 105 in any Helix Labyrinth challenge"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Unlock_Des_RiftLayers_23",
+    MaxKey = "UI_WEAPON_NAME_10602",
+    Loader = function()
+      return {
         UI_Unlock_Des_RiftLayers_23 = {
           ContentEN = "Clear Stage 115 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_24 = {
-          ContentEN = "Clear Stage 120 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 104 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_25 = {
           ContentEN = "Clear Stage 125 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_26 = {
-          ContentEN = "Clear Stage 130 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 108 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_28 = {
-          ContentEN = "Clear Stage 140 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 112 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_29 = {
           ContentEN = "Clear Stage 145 in any Helix Labyrinth challenge"
@@ -88731,31 +88901,31 @@ About Zones
           ContentEN = "Clear Stage 15 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_30 = {
-          ContentEN = "Clear Stage 150 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 116 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_31 = {
           ContentEN = "Clear Stage 155 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_32 = {
-          ContentEN = "Clear Stage 160 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 120 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_34 = {
-          ContentEN = "Clear Stage 170 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 124 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_35 = {
           ContentEN = "Clear Stage 175 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_36 = {
-          ContentEN = "Clear Stage 180 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 128 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_38 = {
-          ContentEN = "Clear Stage 190 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 132 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_4 = {
           ContentEN = "Clear Stage 20 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_40 = {
-          ContentEN = "Clear Stage 200 in any Helix Labyrinth challenge"
+          ContentEN = "Clear Stage 136 in any Helix Labyrinth challenge"
         },
         UI_Unlock_Des_RiftLayers_5 = {
           ContentEN = "Clear Stage 25 in any Helix Labyrinth challenge"
@@ -88835,15 +89005,7 @@ About Zones
         UI_Voucher_Available = {
           ContentEN = "<H>Coupon Available</>"
         },
-        UI_Voucher_Count = {ContentEN = "%s ×1"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Voucher_DefaultUse",
-    MaxKey = "UI_WEAPON_NAME_20604",
-    Loader = function()
-      return {
+        UI_Voucher_Count = {ContentEN = "%s ×1"},
         UI_Voucher_DefaultUse = {
           ContentEN = "Auto-Select the Best Discount"
         },
@@ -89279,7 +89441,15 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
         },
         UI_WEAPON_NAME_10602 = {
           ContentEN = "Withershade"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_10603",
+    MaxKey = "UI_WeaponAccessory_Name_10015",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_10603 = {
           ContentEN = "Sacred Favour"
         },
@@ -89422,15 +89592,7 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
         UI_WEAPON_NAME_20603 = {
           ContentEN = "Embla Inflorescence"
         },
-        UI_WEAPON_NAME_20604 = {ContentEN = "Soulrend"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_NAME_20605",
-    MaxKey = "UI_WeaponArchive_SubProgress",
-    Loader = function()
-      return {
+        UI_WEAPON_NAME_20604 = {ContentEN = "Soulrend"},
         UI_WEAPON_NAME_20605 = {
           ContentEN = "The Hatter's Banquet"
         },
@@ -89724,7 +89886,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
           ContentEN = "Level up your character first"
         },
         UI_Warning_TempBag_Full = {
-          ContentEN = "You won't receive rewards of the same type from this challenge!"
+          ContentEN = "You won't be able to receive certain rewards from this challenge!"
         },
         UI_Watch_Quit_Alert = {
           ContentEN = "Any collected clues will not be recorded."
@@ -89849,7 +90011,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         UI_WeaponAccessory_Name_10014 = {
           ContentEN = "Wing: Azure"
         },
-        UI_WeaponAccessory_Name_10015 = {ContentEN = "Wing: Gilt"},
+        UI_WeaponAccessory_Name_10015 = {ContentEN = "Wing: Gilt"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponAccessory_Name_10016",
+    MaxKey = "UI_WeaponStrength_Max",
+    Loader = function()
+      return {
         UI_WeaponAccessory_Name_10016 = {
           ContentEN = "Wing: Opaque White"
         },
@@ -90002,15 +90172,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         UI_WeaponArchive_SubProgress = {
           ContentEN = "%s Entries unlocked:"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeaponCardLevel_Popup_Equiped",
-    MaxKey = "UI_WeeklyPersonalActivity",
-    Loader = function()
-      return {
+        },
         UI_WeaponCardLevel_Popup_Equiped = {
           ContentEN = "The selected weapons include weapon(s) currently equipped by a Combat Partner. Proceed with smelting anyway?"
         },
@@ -90417,7 +90579,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         UI_WeaponStrength_Max = {
           ContentEN = "Smelting Level cap reached"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponStrength_Name",
+    MaxKey = "VoiceDes031",
+    Loader = function()
+      return {
         UI_WeaponStrength_Name = {
           ContentEN = "Weapon Smelting"
         },
@@ -90556,15 +90726,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         UI_WeeklyPersonalActivity = {
           ContentEN = "Weekly Personal Activity"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeeklyTasks",
-    MaxKey = "VoiceDes084",
-    Loader = function()
-      return {
+        },
         UI_WeeklyTasks = {
           ContentEN = "Weekly Tasks"
         },
@@ -90933,7 +91095,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         VoiceDes028 = {
           ContentEN = "(Voiceover Coming Soon)"
         },
-        VoiceDes031 = {ContentEN = "Ⅰ"},
+        VoiceDes031 = {ContentEN = "Ⅰ"}
+      }
+    end
+  },
+  {
+    MinKey = "VoiceDes032",
+    MaxKey = "WeaponVerify_GlobalBuff03",
+    Loader = function()
+      return {
         VoiceDes032 = {ContentEN = "Ⅱ"},
         VoiceDes033 = {ContentEN = "Ⅲ"},
         VoiceDes034 = {ContentEN = "Ⅳ"},
@@ -91072,15 +91242,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         VoiceDes084 = {
           ContentEN = "About Being a Commissary"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "VoiceDes085",
-    MaxKey = "WikiText_20101301",
-    Loader = function()
-      return {
+        },
         VoiceDes085 = {
           ContentEN = "About Filbert"
         },
@@ -91457,7 +91619,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         WeaponVerify_GlobalBuff03 = {
           ContentEN = "Skill DMG <H>-90%</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WeaponVerify_LevelBuff01",
+    MaxKey = "WikiText_30400502",
+    Loader = function()
+      return {
         WeaponVerify_LevelBuff01 = {
           ContentEN = "Enemy ATK increased"
         },
@@ -91622,15 +91792,7 @@ Her love for fairy tales has granted her the power to summon storybook friends, 
         },
         WikiText_20101301 = {
           ContentEN = "Avar Hrodland, captain of the 13th Legion's Snow Wolves squad and former instructor to {nickname2} during {性别2:his|her} time at the Imperial Military College. A seasoned and dependable soldier, respected both as a mentor and a comrade."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_20101302",
-    MaxKey = "WikiText_40500503",
-    Loader = function()
-      return {
+        },
         WikiText_20101302 = {
           ContentEN = [[
 Avar is the biological father of Daphne. Years ago, when Emperor Julius shifted the Empire's policy towards Charon citizens from leniency to suppression, Daphne's mother chose to divorce Avar and legally changed their daughter's surname to safeguard her future.
@@ -92159,7 +92321,15 @@ The Scourge manifests chiefly in two forms: the Sable Bi'an and Gritblight.]]
         },
         WikiText_30400502 = {
           ContentEN = "The Art of Ephemerality works by using Zhuyous' own vitality as a conduit to purge impurities from the patient. Frequent use places a heavy physical burden on the practitioner."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_30400601",
+    MaxKey = "voice_ch_char_Aote_vo_die_r01",
+    Loader = function()
+      return {
         WikiText_30400601 = {
           ContentEN = "A hypothetical entity in natural philosophy. Huaxu scholars believe the air is permeated by a colorless, odorless substance that provides energy for all things. When activated by incense, this substance becomes the medium through which the Nine Chapters operate. Gritblight is considered the tangible form of condensed Taixu — a physical manifestation of its existence."
         },
@@ -92339,15 +92509,7 @@ Though it does not always cause heavy casualties, it is highly effective at spre
         },
         WikiText_40500503 = {
           ContentEN = "Officer Rhythm Fischer and the Noctoyagers engaged the entity underground. Although they managed to inflict significant damage, they were forced to retreat following an ambush by a second assailant."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_40500504",
-    MaxKey = "voice_ch_char_Baiheng_vo_topic_01_2",
-    Loader = function()
-      return {
+        },
         WikiText_40500504 = {
           ContentEN = "After initially escaping, the perpetrator shifted to a new pattern of attacks. Infiltrating the inner city, it killed several Solarian citizens and left behind graffiti bearing anti-Solarian slogans. This escalation drew the attention of Hyperborea's upper echelons, prompting direct intervention by the 13th Legion."
         },
@@ -92855,7 +93017,15 @@ When Auto-Assist is enabled, your highest-level character will automatically be 
         },
         voice_ch_char_Aote_vo_die_r01 = {
           ContentEN = "*cough*... Even the best of us fall down sometimes..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Aote_vo_die_r02",
+    MaxKey = "voice_ch_char_Eve_vo_topic_05_2",
+    Loader = function()
+      return {
         voice_ch_char_Aote_vo_die_r02 = {
           ContentEN = "Take care of Fina for me... please."
         },
@@ -93016,15 +93186,7 @@ While a healer may ease affliction, defying fate is beyond us. I can offer a rem
         },
         voice_ch_char_Baiheng_vo_topic_01_2 = {
           ContentEN = "In my time... medication was not the primary means of healing. People practised a miraculous healing art called \"Zhuyou\" to ward off illness."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Baiheng_vo_topic_01_3",
-    MaxKey = "voice_ch_char_Feina_vo_battlestart",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Baiheng_vo_topic_01_3 = {
           ContentEN = "While this method could bring healing and peace, it demanded the sacrifice of a healer's very life force. None of us lived to see old age — pouring out our essence unto death was the only path we knew."
         },
@@ -93459,7 +93621,15 @@ We used to celebrate birthdays back in Arcano too... but those were all just cop
         },
         voice_ch_char_Eve_vo_topic_05_2 = {
           ContentEN = "I don't even remember when I started saying it. One day, I was just going \"Yeewee\" all the time. Kind of amazing, right?"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Eve_vo_topic_05_3",
+    MaxKey = "voice_ch_char_Heitao_vo_topic_02_1",
+    Loader = function()
+      return {
         voice_ch_char_Eve_vo_topic_05_3 = {
           ContentEN = "Yeewee!? You're so clever! You almost got it~ But it's the other way around!"
         },
@@ -93612,15 +93782,7 @@ We used to celebrate birthdays back in Arcano too... but those were all just cop
         },
         voice_ch_char_Feina_vo_battlestart = {
           ContentEN = "What a huge garden!"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Feina_vo_be_hit_heavy_r02",
-    MaxKey = "voice_ch_char_Kajia_vo_topic_03_4",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Feina_vo_be_hit_heavy_r02 = {
           ContentEN = "I'm not scared!"
         },
@@ -94053,7 +94215,15 @@ I am Hellfire, and I'll show you what hell is truly like!]]
         },
         voice_ch_char_Heitao_vo_topic_02_1 = {
           ContentEN = "Wishes? I... can't think of any. Your smile in the morning is already the greatest pick-me-up of all."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Heitao_vo_topic_02_2",
+    MaxKey = "voice_ch_char_Linen_vo_topic_03_1",
+    Loader = function()
+      return {
         voice_ch_char_Heitao_vo_topic_02_2 = {
           ContentEN = "Don't push yourself. If you ever feel down, just come to me for a chat. Or, if you don't feel like talking, we can just spend some quiet time together."
         },
@@ -94210,15 +94380,7 @@ I am Hellfire, and I'll show you what hell is truly like!]]
         },
         voice_ch_char_Kajia_vo_topic_03_4 = {
           ContentEN = "Aww, so impatient. That's not how you win my heart, you know."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Kajia_vo_topic_04_1",
-    MaxKey = "voice_ch_char_Maer_vo_battlestart",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Kajia_vo_topic_04_1 = {
           ContentEN = "Huh? You mean the old lady? Maybe. Annoying as hell, always nagging. But... she wasn't bad, I guess."
         },
@@ -94649,7 +94811,15 @@ so I suppose I could lend a hand. In my own personal capacity, of course.]]
         },
         voice_ch_char_Linen_vo_topic_03_1 = {
           ContentEN = "Saw a really nice gun the other day... Forget it, can't skimp on food just to buy it. The old one feels better in my hands anyway."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Linen_vo_topic_03_2",
+    MaxKey = "voice_ch_char_Saiqi01_vo_battlestart",
+    Loader = function()
+      return {
         voice_ch_char_Linen_vo_topic_03_2 = {
           ContentEN = "Really?... Nah, you look as broke as me... I appreciate the gesture, but don't go break a piggy bank for me. I don't wanna owe anyone anything."
         },
@@ -94804,15 +94974,7 @@ so I suppose I could lend a hand. In my own personal capacity, of course.]]
         },
         voice_ch_char_Maer_vo_battlestart = {
           ContentEN = "Let's see what we can find this time!"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Maer_vo_be_hit_heavy_r01",
-    MaxKey = "voice_ch_char_Shuimu02_vo_skill02_r03",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Maer_vo_be_hit_heavy_r01 = {
           ContentEN = "That really hurt!"
         },
@@ -95251,7 +95413,15 @@ Should you ever feel lost, or simply wish to hear a story, my arms will always b
         },
         voice_ch_char_Saiqi01_vo_battlestart = {
           ContentEN = "Let's go — to corners of the world I've never seen."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Saiqi01_vo_gain",
+    MaxKey = "voice_ch_char_Suyi_vo_die_r01",
+    Loader = function()
+      return {
         voice_ch_char_Saiqi01_vo_gain = {
           ContentEN = "Look, those twinkling lights — are they fireflies pretending to be stars? And that racket matching the titmice — is it the cicadas singing? Oh, the baby deer and bunny asked me to play music for their ball, but I don't know how to play the violin... Can you teach me?"
         },
@@ -95404,15 +95574,7 @@ Delicious ones, you say?]]
         },
         voice_ch_char_Shuimu02_vo_skill02_r03 = {
           ContentEN = "Guests who make too much noise… will be punished."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Shuimu_vo_appear",
-    MaxKey = "voice_ch_char_Tuosi_vo_companio_04",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Shuimu_vo_appear = {
           ContentEN = "Are you inviting me on a date?"
         },
@@ -95843,7 +96005,15 @@ See, there are two little figures inside, with snow falling over their heads. Th
         },
         voice_ch_char_Suyi_vo_die_r01 = {
           ContentEN = "I'm sorry, Auntie... I... let you down..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Suyi_vo_die_r02",
+    MaxKey = "voice_ch_char_Yeer_vo_battleidle",
+    Loader = function()
+      return {
         voice_ch_char_Suyi_vo_die_r02 = {
           ContentEN = "A Yi-bird... belongs to the sky..."
         },
@@ -96004,15 +96174,7 @@ Ah, an original composition of yours... Such an enviable gift. Might I have the 
         },
         voice_ch_char_Tuosi_vo_companio_04 = {
           ContentEN = "Your mimicry is extraordinary. Even the finest stage prop artists couldn't craft something so exquisitely detailed."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Tuosi_vo_companio_05",
-    MaxKey = "voice_ch_char_Yuming_vo_skill01_r01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Tuosi_vo_companio_05 = {
           ContentEN = "I have no need for a mirror to continuously remind me of my own grotesqueness."
         },
@@ -96447,7 +96609,15 @@ Good. Then let's also finalise the external campaign slogans, domestic case anal
           ContentEN = [[
 Oliver: Hey, don't just stand there, find something to blow up.
 Yale: Shh, we need to stick to the plan.]]
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Yeer_vo_battlestart_r01",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Yeer_vo_battlestart_r01 = {
           ContentEN = "Oliver: Ah... fresh air."
         },
@@ -96609,15 +96779,7 @@ Yale: Peter Piker p-picked a peck of p-p-peckled peppers...
         voice_ch_char_Yuming_vo_revive = {
           ContentEN = "Do the shackles pursue even those who took refuge in death?"
         },
-        voice_ch_char_Yuming_vo_skill01_r01 = {ContentEN = "Shatter."}
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Yuming_vo_skill01_r02",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        voice_ch_char_Yuming_vo_skill01_r01 = {ContentEN = "Shatter."},
         voice_ch_char_Yuming_vo_skill01_r02 = {
           ContentEN = "Starfall strike."
         },

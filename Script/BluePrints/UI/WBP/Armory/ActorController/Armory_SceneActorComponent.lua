@@ -88,7 +88,7 @@ function M:TryLoadPreviewScene(SceneType)
   end
   local PreviewLevelLocation = self.PreviewSceneLocation
   local GameMode = UE4.UGameplayStatics.GetGameMode(self.ViewUI)
-  local WorldLoader = GameMode:GetLevelLoader()
+  local WorldLoader = GameMode and GameMode:GetLevelLoader()
   local TargetTrans
   if WorldLoader then
     TargetTrans = FTransform()
@@ -96,50 +96,80 @@ function M:TryLoadPreviewScene(SceneType)
     TargetTrans.Rotation = FRotator(0, 0, 0):ToQuat()
     self.PreviewSceneTrans = TargetTrans
     local PreviewLevelName = self:GetPreviewLevelName()
+    local LoadRequestId = (self.PreviewSceneLoadRequestId or 0) + 1
+    self.PreviewSceneLoadRequestId = LoadRequestId
     self.IsPreviewSceneLoading = true
+    
+    local function IsCurrentLoad()
+      return self.PreviewSceneLoadRequestId == LoadRequestId and IsValid(self.ViewUI) and IsValid(self.ArmoryHelper)
+    end
+    
+    local function FinishLoad()
+      if not IsCurrentLoad() then
+        return
+      end
+      self.ArmoryHelper:SetPreviewLevelActor(GetLevelScriptActor(WorldLoader, PreviewLevelName))
+      self.ArmoryHelper:OnPreviewSceneLoaded()
+      self:OnPreviewSceneLoaded()
+    end
+    
     local UnitHiddenMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitHiddenBudgetSubsystem)
     if UnitHiddenMgr then
       self.EnableUnitHiddenOptimizationBeforeLoadScene = UnitHiddenMgr.bEnableUnitHiddenOptimization
       UnitHiddenMgr.bEnableUnitHiddenOptimization = false
     end
+    
+    local function ResetFailedLoad()
+      self.PreviewSceneTrans = nil
+      self.IsPreviewSceneLoading = false
+      if UnitHiddenMgr and not IsPreviewSceneHasRef(PreviewLevelName) then
+        UnitHiddenMgr.bEnableUnitHiddenOptimization = self.EnableUnitHiddenOptimizationBeforeLoadScene
+      end
+      self.EnableUnitHiddenOptimizationBeforeLoadScene = nil
+      self:DoDeferredSceneBehavior(false)
+    end
+    
+    local function OnDeferredLoadFailed()
+      if not IsCurrentLoad() then
+        return
+      end
+      self.PreviewSceneLoadRequestId = LoadRequestId + 1
+      self.bPreviewSceneLoaded = false
+      self.PreviewLevelName = nil
+      DecreasePreviewSceneRefCount(PreviewLevelName)
+      ResetFailedLoad()
+      PreviewLevelHandoffMask.Hide(self.ViewUI)
+      if self.OnDeferredPreviewSceneLoadFailed then
+        self:OnDeferredPreviewSceneLoadFailed()
+      end
+    end
+    
     if not IsPreviewSceneHasRef(PreviewLevelName) then
       local bSuccess = WorldLoader:LoadPreviewLevel(PreviewLevelName, Path, function()
-        if not IsValid(self.ViewUI) or not IsValid(self.ArmoryHelper) then
-          return
+        if IsCurrentLoad() then
+          self.ViewUI:AddTimer(0.1, FinishLoad)
         end
-        self.ViewUI:AddTimer(0.1, function()
-          if not IsValid(self.ViewUI) or not IsValid(self.ArmoryHelper) then
-            return
-          end
-          self.ArmoryHelper:SetPreviewLevelActor(GetLevelScriptActor(WorldLoader, PreviewLevelName))
-          self.ArmoryHelper:OnPreviewSceneLoaded()
-          self:OnPreviewSceneLoaded()
-        end)
-      end, PreviewLevelLocation, FRotator(0, 0, 0))
+      end, PreviewLevelLocation, FRotator(0, 0, 0), nil, OnDeferredLoadFailed)
       if bSuccess then
         self.PreviewLevelName = PreviewLevelName
         IncreasePreviewSceneRefCount(PreviewLevelName)
         self.bPreviewSceneLoaded = true
       else
-        self.PreviewSceneTrans = nil
+        ResetFailedLoad()
       end
     else
       IncreasePreviewSceneRefCount(PreviewLevelName)
       self.bPreviewSceneLoaded = true
       self.PreviewLevelName = PreviewLevelName
-      self.ArmoryHelper:AddTimer(0.1, function()
-        if not IsValid(self.ViewUI) or not IsValid(self.ArmoryHelper) then
-          return
-        end
-        self.ArmoryHelper:SetPreviewLevelActor(GetLevelScriptActor(WorldLoader, PreviewLevelName))
-        self.ArmoryHelper:OnPreviewSceneLoaded()
-        self:OnPreviewSceneLoaded()
-      end, false, 0, "DelayCallSceneLoaded", true)
+      self.ArmoryHelper:AddTimer(0.1, FinishLoad, false, 0, "DelayCallSceneLoaded", true)
     end
   end
 end
 
 function M:UnloadPreviewScene(bKeepWorldLoaded)
+  self.PreviewSceneLoadRequestId = (self.PreviewSceneLoadRequestId or 0) + 1
+  self.IsPreviewSceneLoading = false
+  self:DoDeferredSceneBehavior(false)
   if self.bPreviewSceneLoaded then
     local PreviewLevelName = self:GetPreviewLevelName()
     self.bPreviewSceneLoaded = false
@@ -202,7 +232,7 @@ end
 function M:WaitForPreviewSceneLoadFinished()
   if self.IsPreviewSceneLoading then
     if coroutine.isyieldable() then
-      coroutine.yield()
+      return coroutine.yield() ~= false
     else
       return
     end
@@ -278,7 +308,7 @@ function M:DoSomethingWithScene(BehaviorName, Func, ...)
   coroutine.resume(Co, ...)
 end
 
-function M:DoDeferredSceneBehavior()
+function M:DoDeferredSceneBehavior(bLoadSucceeded)
   local SceneCoroutineArray = {}
   for _, value in ipairs(self.SceneCoroutineArray) do
     table.insert(SceneCoroutineArray, value)
@@ -286,7 +316,9 @@ function M:DoDeferredSceneBehavior()
   self.SceneCoroutineArray = {}
   self.SceneCoroutineMap = {}
   for _, Co in ipairs(SceneCoroutineArray) do
-    coroutine.resume(Co)
+    if coroutine.status(Co) == "suspended" then
+      coroutine.resume(Co, bLoadSucceeded)
+    end
   end
 end
 
@@ -366,7 +398,9 @@ function M:SwitchArmoryCamera(IsArmoryCamera)
 end
 
 function M:Component_OnClosed()
-  self.ArmoryHelper:UpdateDirLight(false)
+  if IsValid(self.ArmoryHelper) then
+    self.ArmoryHelper:UpdateDirLight(false)
+  end
 end
 
 function M:Component_DestroyActors()

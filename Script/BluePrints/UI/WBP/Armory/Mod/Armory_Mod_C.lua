@@ -1944,6 +1944,9 @@ function M:SetModCostPreview(PreviewCost, bWarning, ModUuid)
   local PreviewPercent = math.min(PreviewCost / MaxCost, 1)
   local PreviewMat = self.Bar_CostPreview:GetDynamicMaterial()
   if PreviewCost < self.CachedCost then
+    if ModModel:IsInPolarityEditMode() then
+      self:UpdateCostUI(PreviewCost)
+    end
     self.Bar_CostPreview:SetVisibility(UIConst.VisibilityOp.Collapsed)
     return
   elseif PreviewCost > MaxCost then

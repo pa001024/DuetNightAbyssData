@@ -5,24 +5,8 @@
       "dnaSeasonId": 1,
       "subSeasonNum": 1,
       "name": "メニュー画面などの背景変更に使用できます。",
-      "startTime": 1794240000,
-      "endTime": 1798992000
-    },
-    {
-      "id": 1002,
-      "dnaSeasonId": 1,
-      "subSeasonNum": 2,
-      "name": "メニュー画面などの背景変更に使用できます。",
-      "startTime": 1799726400,
-      "endTime": 1802620800
-    },
-    {
-      "id": 1003,
-      "dnaSeasonId": 1,
-      "subSeasonNum": 3,
-      "name": "メニュー画面などの背景変更に使用できます。",
-      "startTime": 1803355200,
-      "endTime": 1806249600
+      "startTime": 1796054400,
+      "endTime": 1799596800
     }
   ],
   "eliteMonsterIds": [
@@ -35336,15 +35320,17 @@
     },
     {
       "id": 3,
-      "subSeasonId": 1002,
-      "rankType": 1,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 2,
       "rankRange": [
         1,
-        1000
+        200
       ],
       "rewardType": 1,
       "rewardMailId": 10091,
-      "rankTypeName": "Solo",
+      "rankTypeName": "Role",
+      "groupLetter": "B",
       "rewardTypeName": "Period",
       "mail": {
         "title": "螺旋の迷境ランキング報酬",
@@ -35356,9 +35342,9 @@
     },
     {
       "id": 4,
-      "subSeasonId": 1002,
+      "subSeasonId": 1001,
       "rankType": 2,
-      "rankSubType": 1,
+      "rankSubType": 3,
       "rankRange": [
         1,
         200
@@ -35366,7 +35352,7 @@
       "rewardType": 1,
       "rewardMailId": 10091,
       "rankTypeName": "Role",
-      "groupLetter": "A",
+      "groupLetter": "C",
       "rewardTypeName": "Period",
       "mail": {
         "title": "螺旋の迷境ランキング報酬",
@@ -35378,15 +35364,17 @@
     },
     {
       "id": 5,
-      "subSeasonId": 1003,
-      "rankType": 1,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 4,
       "rankRange": [
         1,
-        1000
+        200
       ],
       "rewardType": 1,
       "rewardMailId": 10091,
-      "rankTypeName": "Solo",
+      "rankTypeName": "Role",
+      "groupLetter": "D",
       "rewardTypeName": "Period",
       "mail": {
         "title": "螺旋の迷境ランキング報酬",
@@ -35398,9 +35386,9 @@
     },
     {
       "id": 6,
-      "subSeasonId": 1003,
+      "subSeasonId": 1001,
       "rankType": 2,
-      "rankSubType": 1,
+      "rankSubType": 5,
       "rankRange": [
         1,
         200
@@ -35408,7 +35396,7 @@
       "rewardType": 1,
       "rewardMailId": 10091,
       "rankTypeName": "Role",
-      "groupLetter": "A",
+      "groupLetter": "E",
       "rewardTypeName": "Period",
       "mail": {
         "title": "螺旋の迷境ランキング報酬",
@@ -35421,314 +35409,6 @@
     {
       "id": 7,
       "subSeasonId": 1001,
-      "rankType": 2,
-      "rankSubType": 2,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "B",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 8,
-      "subSeasonId": 1001,
-      "rankType": 2,
-      "rankSubType": 3,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "C",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 9,
-      "subSeasonId": 1001,
-      "rankType": 2,
-      "rankSubType": 4,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "D",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 10,
-      "subSeasonId": 1001,
-      "rankType": 2,
-      "rankSubType": 5,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "E",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 11,
-      "subSeasonId": 1001,
-      "rankType": 2,
-      "rankSubType": 6,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "F",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 12,
-      "subSeasonId": 1002,
-      "rankType": 2,
-      "rankSubType": 2,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "B",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 13,
-      "subSeasonId": 1002,
-      "rankType": 2,
-      "rankSubType": 3,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "C",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 14,
-      "subSeasonId": 1002,
-      "rankType": 2,
-      "rankSubType": 4,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "D",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 15,
-      "subSeasonId": 1002,
-      "rankType": 2,
-      "rankSubType": 5,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "E",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 16,
-      "subSeasonId": 1002,
-      "rankType": 2,
-      "rankSubType": 6,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "F",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 17,
-      "subSeasonId": 1003,
-      "rankType": 2,
-      "rankSubType": 2,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "B",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 18,
-      "subSeasonId": 1003,
-      "rankType": 2,
-      "rankSubType": 3,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "C",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 19,
-      "subSeasonId": 1003,
-      "rankType": 2,
-      "rankSubType": 4,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "D",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 20,
-      "subSeasonId": 1003,
-      "rankType": 2,
-      "rankSubType": 5,
-      "rankRange": [
-        1,
-        200
-      ],
-      "rewardType": 1,
-      "rewardMailId": 10091,
-      "rankTypeName": "Role",
-      "groupLetter": "E",
-      "rewardTypeName": "Period",
-      "mail": {
-        "title": "螺旋の迷境ランキング報酬",
-        "content": "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
-        "timeLimitDays": 30,
-        "ifStar": true
-      },
-      "rewardId": 82054
-    },
-    {
-      "id": 21,
-      "subSeasonId": 1003,
       "rankType": 2,
       "rankSubType": 6,
       "rankRange": [
@@ -35824,174 +35504,6 @@
     {
       "id": 6,
       "subSeasonId": 1001,
-      "group": 6,
-      "groupLetter": "F",
-      "roleIds": [
-        1101,
-        1102,
-        1103,
-        1201,
-        120101
-      ]
-    },
-    {
-      "id": 7,
-      "subSeasonId": 1002,
-      "group": 1,
-      "groupLetter": "A",
-      "roleIds": [
-        3101,
-        3102,
-        3103,
-        3104,
-        3201,
-        3202,
-        3203,
-        3301
-      ]
-    },
-    {
-      "id": 8,
-      "subSeasonId": 1002,
-      "group": 2,
-      "groupLetter": "B",
-      "roleIds": [
-        2101,
-        2102,
-        2201,
-        220101,
-        2301,
-        2401
-      ]
-    },
-    {
-      "id": 9,
-      "subSeasonId": 1002,
-      "group": 3,
-      "groupLetter": "C",
-      "roleIds": [
-        5101,
-        5102,
-        5301,
-        5401
-      ]
-    },
-    {
-      "id": 10,
-      "subSeasonId": 1002,
-      "group": 4,
-      "groupLetter": "D",
-      "roleIds": [
-        4101,
-        4102,
-        4103,
-        4201,
-        4202,
-        4301
-      ]
-    },
-    {
-      "id": 11,
-      "subSeasonId": 1002,
-      "group": 5,
-      "groupLetter": "E",
-      "roleIds": [
-        1501,
-        1502,
-        1503,
-        1504,
-        1601,
-        160101,
-        1801
-      ]
-    },
-    {
-      "id": 12,
-      "subSeasonId": 1002,
-      "group": 6,
-      "groupLetter": "F",
-      "roleIds": [
-        1101,
-        1102,
-        1103,
-        1201,
-        120101
-      ]
-    },
-    {
-      "id": 13,
-      "subSeasonId": 1003,
-      "group": 1,
-      "groupLetter": "A",
-      "roleIds": [
-        3101,
-        3102,
-        3103,
-        3104,
-        3201,
-        3202,
-        3203,
-        3301
-      ]
-    },
-    {
-      "id": 14,
-      "subSeasonId": 1003,
-      "group": 2,
-      "groupLetter": "B",
-      "roleIds": [
-        2101,
-        2102,
-        2201,
-        220101,
-        2301,
-        2401
-      ]
-    },
-    {
-      "id": 15,
-      "subSeasonId": 1003,
-      "group": 3,
-      "groupLetter": "C",
-      "roleIds": [
-        5101,
-        5102,
-        5301,
-        5401
-      ]
-    },
-    {
-      "id": 16,
-      "subSeasonId": 1003,
-      "group": 4,
-      "groupLetter": "D",
-      "roleIds": [
-        4101,
-        4102,
-        4103,
-        4201,
-        4202,
-        4301
-      ]
-    },
-    {
-      "id": 17,
-      "subSeasonId": 1003,
-      "group": 5,
-      "groupLetter": "E",
-      "roleIds": [
-        1501,
-        1502,
-        1503,
-        1504,
-        1601,
-        160101,
-        1801
-      ]
-    },
-    {
-      "id": 18,
-      "subSeasonId": 1003,
       "group": 6,
       "groupLetter": "F",
       "roleIds": [

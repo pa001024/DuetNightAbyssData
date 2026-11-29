@@ -353,8 +353,8 @@
   },
   {
     "id": 10054,
-    "name": "Faille en spirale",
-    "desc": "有效期至下次排行榜结算。",
+    "name": "Faille en spirale (temporaire)",
+    "desc": "Valable jusqu’à la prochaine clôture du classement.",
     "icon": "",
     "access": "Obtenu via le classement de la Faille en spirale"
   },
@@ -381,7 +381,7 @@
   },
   {
     "id": 10058,
-    "name": "星芒",
+    "name": "Lueur astrale",
     "desc": "Permet de modifier votre cadre d’avatar.",
     "icon": "T_Head_Frame54",
     "access": "Disponible via le Pass mensuel"

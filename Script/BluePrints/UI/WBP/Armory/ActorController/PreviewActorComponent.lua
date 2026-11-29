@@ -3,6 +3,14 @@ local ArmoryUtils = require("BluePrints.UI.WBP.Armory.ArmoryUtils")
 local ActorController = require("BluePrints.UI.WBP.Armory.ActorController.Armory_ActorController")
 local M = {}
 
+local function CloneCustomAttr(Source)
+  if not Source or not Source.__Class__ then
+    return nil
+  end
+  local AttrClass = Source.__Class__
+  return AttrClass:load(AttrClass:binary_dump(Source))
+end
+
 function M:CreatePreviewActor(Params)
   if not self.ActorController then
     local Char, Weapon
@@ -29,37 +37,68 @@ end
 function M:CreatePreviewTargetData(Params)
   local Avatar = GWorld:GetAvatar()
   if Params.Type == "Char" then
-    local Char = Avatar.Chars[Avatar.CurrentChar]
+    local RealChar = Avatar.Chars[Avatar.CurrentChar]
+    local Char = RealChar
     local SkinData
     if Params.SkinId then
       SkinData = DataMgr.Skin[Params.SkinId]
     elseif Params.HairId then
       SkinData = DataMgr.Hair[Params.HairId]
     end
-    if SkinData and (SkinData.CharId and SkinData.CharId ~= Char.CharId or Params.SystemType == "BattlePass" or Params.SkinId and Char:GetAppearance().SkinId ~= Params.SkinId) then
-      local DummyAvatar = ArmoryUtils:CreateNewDummyAvatar(ArmoryUtils.PreviewTargetStates.Prime, {
-        CharIds = {
-          SkinData.CharId
-        }
-      })
-      self._DummyAvatar = DummyAvatar
-      if self.ActorController then
-        self.ActorController:SetAvatar(self._DummyAvatar)
-      end
-      local _, temp = next(DummyAvatar.Chars)
-      Char = temp
-      Char:GetAppearance().SkinId = Params.SkinId or Char:GetAppearance().SkinId
-      Char:GetAppearance().HairId = Params.HairId or Char:GetAppearance().HairId
-      if Params.Accessory then
-        local AppearanceSuit = Char:GetAppearance()
-        for k, v in pairs(Params.Accessory) do
-          AppearanceSuit.Accessory[k] = v
+    local bInheritCurrentChar = Params.bInheritCurrentCharAppearance == true
+    if SkinData or bInheritCurrentChar then
+      local bNeedDummy = SkinData and SkinData.CharId and (not RealChar or SkinData.CharId ~= RealChar.CharId) or bInheritCurrentChar or Params.SystemType == "BattlePass" or Params.SkinId and RealChar and RealChar:GetAppearance().SkinId ~= Params.SkinId
+      local TargetCharId = SkinData and SkinData.CharId or RealChar and RealChar.CharId
+      if bNeedDummy and TargetCharId then
+        local DummyAvatar = ArmoryUtils:CreateNewDummyAvatar(ArmoryUtils.PreviewTargetStates.Prime, {
+          CharIds = {TargetCharId}
+        })
+        self._DummyAvatar = DummyAvatar
+        if self.ActorController then
+          self.ActorController:SetAvatar(self._DummyAvatar)
         end
-      end
-      if Params.AccessoryCustomParams then
+        local _, temp = next(DummyAvatar.Chars)
+        Char = temp
+        if bInheritCurrentChar and RealChar and TargetCharId == RealChar.CharId then
+          local ClonedAppearance = CloneCustomAttr(RealChar:GetAppearance())
+          if ClonedAppearance then
+            Char.AppearanceSuits[Char.CurrentAppearanceIndex] = ClonedAppearance
+          end
+          local ClonedCommonChar = CloneCustomAttr(Avatar.CommonChars and Avatar.CommonChars[TargetCharId])
+          if ClonedCommonChar then
+            DummyAvatar.CommonChars[TargetCharId] = ClonedCommonChar
+          end
+          Char.GradeLevel = RealChar.GradeLevel
+          Char.ExtraGradeLevel = RealChar.ExtraGradeLevel
+        end
         local AppearanceSuit = Char:GetAppearance()
-        for k, v in pairs(Params.AccessoryCustomParams) do
-          AppearanceSuit.AccessoryCustomParams[k] = v
+        if Params.SkinId then
+          AppearanceSuit.SkinId = Params.SkinId
+        end
+        if Params.HairId then
+          AppearanceSuit.HairId = Params.HairId
+        end
+        if Params.Accessory then
+          for k, v in pairs(Params.Accessory) do
+            AppearanceSuit.Accessory[k] = v
+          end
+        end
+        if Params.AccessoryCustomParams then
+          for k, v in pairs(Params.AccessoryCustomParams) do
+            AppearanceSuit.AccessoryCustomParams[k] = v
+          end
+        end
+        if Params.OverrideAccessoryId then
+          local AccessoryData = DataMgr.CharAccessory[Params.OverrideAccessoryId]
+          local AccessoryType = AccessoryData and AccessoryData.AccessoryType
+          local AccessorySlot = AccessoryType and CommonConst.NewCharAccessoryTypes[AccessoryType]
+          if AccessorySlot then
+            local OldAccessoryId = AppearanceSuit.Accessory[AccessorySlot]
+            AppearanceSuit.Accessory[AccessorySlot] = Params.OverrideAccessoryId
+            if OldAccessoryId and -1 ~= OldAccessoryId and OldAccessoryId ~= Params.OverrideAccessoryId then
+              AppearanceSuit.AccessoryCustomParams[OldAccessoryId] = nil
+            end
+          end
         end
       end
     end
@@ -91,10 +130,6 @@ function M:CreatePreviewTargetData(Params)
         local DummyAvatar = ArmoryUtils:CreateNewDummyAvatar(ArmoryUtils.PreviewTargetStates.Prime, {
           WeaponIds = {WeaponId}
         })
-        self._DummyAvatar = DummyAvatar
-        if self.ActorController then
-          self.ActorController:SetAvatar(self._DummyAvatar)
-        end
         local _, temp = next(DummyAvatar.Weapons)
         Weapon = temp
         Weapon:GetAppearance().SkinId = Params.SkinId
@@ -103,6 +138,15 @@ function M:CreatePreviewTargetData(Params)
           local AppearanceSuit = Weapon:GetAppearance()
           for k, v in pairs(Params.Accessory) do
             AppearanceSuit.Accessory[k] = v
+          end
+        end
+        if Params.bReuseDummyAvatar and self._DummyAvatar then
+          self._DummyAvatar.Weapons = self._DummyAvatar.Weapons or {}
+          self._DummyAvatar.Weapons[Weapon.Uuid] = Weapon
+        else
+          self._DummyAvatar = DummyAvatar
+          if self.ActorController then
+            self.ActorController:SetAvatar(self._DummyAvatar)
           end
         end
       end

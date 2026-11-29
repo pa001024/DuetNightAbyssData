@@ -5,6 +5,9 @@ local PreviewLevelHandoffMask = require("BluePrints.UI.Common.Preview.PreviewLev
 local PreviewScenePreloader = require("BluePrints.UI.Common.Preview.PreviewScenePreloader")
 local M = {}
 local TAG = "[RankingPreviewScene]"
+local PreviewReadyTimerKey = "RankingPreviewReady"
+local PreviewReadyCheckInterval = 0.05
+local PreviewReadyMaxChecks = 100
 
 function M:New(ViewUI, Config)
   local Obj = {}
@@ -78,6 +81,33 @@ function M:Show(Draft)
   return true
 end
 
+function M:AwaitPreviewReady(Draft, OnComplete)
+  local ViewUI = self.ViewUI
+  local Controller = self.Controller
+  local Checks = 0
+  ViewUI:RemoveTimer(PreviewReadyTimerKey)
+  
+  local function Check()
+    if not IsValid(ViewUI) or self.bStackCovered or self.Controller ~= Controller or self.LastDraft ~= Draft then
+      return
+    end
+    Checks = Checks + 1
+    local SceneService = Controller.SceneService
+    local bEntitiesReady, bHasValidEntity = Controller:GetDeferredEntityBuildResult()
+    if not SceneService:IsSceneLoaded() or false == bEntitiesReady and not bHasValidEntity then
+      OnComplete(false)
+    elseif nil ~= bEntitiesReady and SceneService:IsSceneReady() then
+      OnComplete(bEntitiesReady, not bEntitiesReady and bHasValidEntity)
+    elseif Checks >= PreviewReadyMaxChecks then
+      OnComplete(false)
+    else
+      ViewUI:AddTimer(PreviewReadyCheckInterval, Check, false, 0, PreviewReadyTimerKey, true)
+    end
+  end
+  
+  Check()
+end
+
 function M:BuildBackgroundDraft(Draft)
   local BackgroundDraft = DisplayDraft:CreateEmpty(Draft.Scene and Draft.Scene.SceneId)
   BackgroundDraft.Scene = Draft.Scene or BackgroundDraft.Scene
@@ -95,6 +125,7 @@ end
 function M:SuspendView()
   self.LastDraft = nil
   if self.Controller and self.Controller.SuspendPreviewControl then
+    self.Controller:CancelDeferredEntityRebuild()
     self.Controller:SuspendPreviewControl()
   end
 end
@@ -106,6 +137,7 @@ function M:ReleaseLevelForStack()
   if not Controller then
     return
   end
+  Controller:CancelDeferredEntityRebuild()
   Controller:SuspendPreviewControl()
   Controller.SceneService:UnloadScene(true)
 end
@@ -125,6 +157,9 @@ end
 
 function M:Destroy()
   self.bStackCovered = nil
+  if IsValid(self.ViewUI) then
+    self.ViewUI:RemoveTimer(PreviewReadyTimerKey)
+  end
   if not self.Controller then
     return
   end

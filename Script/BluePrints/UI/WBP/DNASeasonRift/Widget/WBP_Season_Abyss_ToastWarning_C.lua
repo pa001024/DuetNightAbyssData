@@ -9,6 +9,9 @@ local TeleportConfirmDialogId = 100267
 local GotoConfirmLockCheckInterval = 0.1
 local GotoConfirmLockMaxDuration = 3
 local GotoConfirmLockTimerKey = "RiftToastWarningGotoConfirmLock"
+local DeliveryPendingCheckInterval = 0.1
+local DeliveryPendingTimeout = 3
+local DeliveryPendingTimerKey = "RiftToastWarningDeliveryPending"
 local AlarmSoundEvent = "event:/ui/common/toast_warning_pre"
 local TextSoundEvent = "event:/ui/common/toast_warning"
 local AlarmSoundTimes = {
@@ -30,6 +33,8 @@ function M:OnLoaded(...)
   M.Super.OnLoaded(self, ...)
   self.bTeleportRequesting = false
   self:ClearGotoConfirmLock()
+  self:RemoveTimer(DeliveryPendingTimerKey)
+  self:SetGotoBtnEnable(true)
   if self.Text_Toast then
     self.Text_Toast:SetText(GText("UI_Rift_BossAppearTip"))
   end
@@ -75,6 +80,7 @@ function M:Destruct()
   self:StopListeningForInputAction(TeleportActionName, EInputEvent.IE_Pressed)
   self:StopInSound()
   self:ClearGotoConfirmLock()
+  self:RemoveTimer(DeliveryPendingTimerKey)
   if IsValid(self.GameInputModeSubsystem) then
     self.GameInputModeSubsystem.OnInputMethodChanged:Remove(self, self.OnUpdateUIStyleByInputTypeChange)
   end
@@ -239,7 +245,40 @@ function M:OnTeleportRequest()
     end)
   end
   Player.RPCComponent:NotifyServerStartDelivery()
+  self:SetGotoBtnEnable(false)
+  self:StartDeliveryPendingWatch()
   DebugPrint("RiftToastWarning: 短按发起传送")
+end
+
+function M:SetGotoBtnEnable(bEnable)
+  if CommonUtils.GetDeviceTypeByPlatformName(self) == "PC" then
+    return
+  end
+  local BtnGoto = self.Btn_Goto
+  if not IsValid(BtnGoto) or not BtnGoto.ForbidBtn then
+    return
+  end
+  BtnGoto:ForbidBtn(not bEnable)
+end
+
+function M:StartDeliveryPendingWatch()
+  self:RemoveTimer(DeliveryPendingTimerKey)
+  local StartTime = UE4.UKismetSystemLibrary.GetGameTimeInSeconds(self) or 0
+  self:AddTimer(DeliveryPendingCheckInterval, function()
+    if not IsValid(self) then
+      return
+    end
+    local Player = UE4.UGameplayStatics.GetPlayerCharacter(self, 0)
+    if IsValid(Player) and Player.DungeonDeliveryTakeoffTag then
+      self:RemoveTimer(DeliveryPendingTimerKey)
+      return
+    end
+    local Now = UE4.UKismetSystemLibrary.GetGameTimeInSeconds(self) or 0
+    if Now - StartTime >= DeliveryPendingTimeout then
+      self:RemoveTimer(DeliveryPendingTimerKey)
+      self:SetGotoBtnEnable(true)
+    end
+  end, true, 0, DeliveryPendingTimerKey)
 end
 
 function M:Close()

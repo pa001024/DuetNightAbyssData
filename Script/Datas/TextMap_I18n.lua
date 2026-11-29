@@ -21618,6 +21618,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "5",
     ContentFR = "5",
     ContentJP = "5",
+    ContentKR = "5",
     ContentTC = "5",
     TextMapContent = "5",
     TextMapId = "DNASeasonEquip_Filter_Data1"
@@ -21626,6 +21627,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "50",
     ContentFR = "50",
     ContentJP = "50",
+    ContentKR = "50",
     ContentTC = "50",
     TextMapContent = "50",
     TextMapId = "DNASeasonEquip_Filter_Data10"
@@ -21634,6 +21636,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "10",
     ContentFR = "10",
     ContentJP = "10",
+    ContentKR = "10",
     ContentTC = "10",
     TextMapContent = "10",
     TextMapId = "DNASeasonEquip_Filter_Data2"
@@ -21642,6 +21645,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "15",
     ContentFR = "15",
     ContentJP = "15",
+    ContentKR = "15",
     ContentTC = "15",
     TextMapContent = "15",
     TextMapId = "DNASeasonEquip_Filter_Data3"
@@ -21650,6 +21654,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "20",
     ContentFR = "20",
     ContentJP = "20",
+    ContentKR = "20",
     ContentTC = "20",
     TextMapContent = "20",
     TextMapId = "DNASeasonEquip_Filter_Data4"
@@ -21658,6 +21663,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "25",
     ContentFR = "25",
     ContentJP = "25",
+    ContentKR = "25",
     ContentTC = "25",
     TextMapContent = "25",
     TextMapId = "DNASeasonEquip_Filter_Data5"
@@ -21666,6 +21672,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "30",
     ContentFR = "30",
     ContentJP = "30",
+    ContentKR = "30",
     ContentTC = "30",
     TextMapContent = "30",
     TextMapId = "DNASeasonEquip_Filter_Data6"
@@ -21674,6 +21681,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "35",
     ContentFR = "35",
     ContentJP = "35",
+    ContentKR = "35",
     ContentTC = "35",
     TextMapContent = "35",
     TextMapId = "DNASeasonEquip_Filter_Data7"
@@ -21682,6 +21690,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "40",
     ContentFR = "40",
     ContentJP = "40",
+    ContentKR = "40",
     ContentTC = "40",
     TextMapContent = "40",
     TextMapId = "DNASeasonEquip_Filter_Data8"
@@ -21690,6 +21699,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "45",
     ContentFR = "45",
     ContentJP = "45",
+    ContentKR = "45",
     ContentTC = "45",
     TextMapContent = "45",
     TextMapId = "DNASeasonEquip_Filter_Data9"
@@ -21698,6 +21708,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "Equipment Filter",
     ContentFR = "Filtres d’équipement",
     ContentJP = "装備フィルター",
+    ContentKR = "장비 필터",
     ContentTC = "裝備篩選",
     TextMapContent = "装备筛选",
     TextMapId = "DNASeasonEquip_Filter_Entry"
@@ -21706,6 +21717,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "Hide equipment below the selected Rarity",
     ContentFR = "Rareté minimale affichée",
     ContentJP = "設定したレアリティを下回る装備を非表示にする",
+    ContentKR = "희귀도가 설정 등급보다 낮은 장비 숨기기",
     ContentTC = "屏蔽稀有度低於設定品質的裝備",
     TextMapContent = "屏蔽稀有度低于设定品质的装备",
     TextMapId = "DNASeasonEquip_Filter_Title1"
@@ -21714,6 +21726,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "Hide equipment with fewer than the specified number of affixes <highlight>(If you haven't obtained any equipment with Transcendence affixes yet, be careful when setting this filter)</>",
     ContentFR = "Nombre minimal d’affixes de transcendance <highlight>(À régler avec prudence avant d’obtenir de l’équipement avec des affixes de transcendance)</>",
     ContentJP = "昇華追加効果の数が設定値に満たない装備を非表示にする<highlight>（昇華追加効果が付いた装備を獲得する前は、慎重に設定してください）</>",
+    ContentKR = "승화 옵션 수가 설정값보다 적은 장비 숨기기<highlight>(승화 옵션이 있는 장비를 획득하기 전에는 신중하게 설정하세요.)</>",
     ContentTC = "屏蔽升華詞綴數量少於設定值的裝備<highlight>（未獲得帶有升華詞綴的裝備前，請謹慎設置）</>",
     TextMapContent = "屏蔽升华词缀数量少于设定值的装备<highlight>（未获得带有升华词缀的装备前，请谨慎设置）</>",
     TextMapId = "DNASeasonEquip_Filter_Title2"
@@ -21722,6 +21735,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentEN = "Hide equipment with Power below the set value",
     ContentFR = "Puissance minimale affichée",
     ContentJP = "強度が設定値を下回る装備を非表示にする",
+    ContentKR = "위력이 설정값보다 낮은 장비 숨기기",
     ContentTC = "屏蔽強度低於設定值的裝備",
     TextMapContent = "屏蔽强度低于设定值的装备",
     TextMapId = "DNASeasonEquip_Filter_Title3"
@@ -41197,30 +41211,30 @@ Complete any Phoxhunter Commission
     TextMapId = "DynQuest_Zhiyao_Title"
   },
   EQUIP_150201_DESC = {
-    ContentEN = "Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by <H>Lady Nifle</>'s [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s.",
-    ContentFR = "Les effets de [Chasse lunaire] et [Éclipse solaire] déclenchés par [Lamentation entrelacée] de <H>Dame Nifle</> peuvent être renforcés par [Requiem de la Mer du Silence]. De plus, chaque déclenchement de [Lamentation entrelacée] a 60 % de chances d’augmenter de 1 le nombre d’utilisations possibles de [Chasse lunaire] ou [Éclipse solaire] pendant [Rite funéraire], et de prolonger [Rite funéraire] de 0,5 s.",
-    ContentJP = "<H>ニフル夫人</>の[百鳥の輪唱]で発動する[月食]と[日食]の効果が、ニヴルヘイムのレクイエムによって強化されるようになる。また、[百鳥の輪唱]が発動するたびに、60%の確率で[葬送]状態中の[月食]または[日食]の発動回数が1回増え、[葬送]の持続時間が0.5秒延長される。",
-    ContentKR = "<H>나이플 부인</>의 [뒤엉킨 울음]으로 발동하는 [달 사냥]과 [일식] 효과를 안개의 바다 진혼으로 강화할 수 있게 된다. 또한 [뒤엉킨 울음]이 발동할 때마다 60% 확률로 [장송] 상태에서 [달 사냥] 또는 [일식]을 시전할 수 있는 횟수가 1회 증가하고, [장송]의 지속 시간이 0.5초 연장된다.",
-    ContentTC = "<H>妮弗爾夫人</>[啼鳴交織]觸發的[月獵]和[日食]效果可以被霧海安魂提升，且每次觸發[啼鳴交織]有60%概率增加1次[送葬]狀態下釋放[月獵]或[日食]的次數並使[送葬]持續時間延長0.5s。",
-    TextMapContent = "<H>妮弗尔夫人</>[啼鸣交织]触发的[月猎]和[日食]效果可以被雾海安魂提升，且每次触发[啼鸣交织]有60%概率增加1次[送葬]状态下释放[月猎]或[日食]的次数并使[送葬]持续时间延长0.5s。",
+    ContentEN = "<H>Lady Nifle</>'s Passive Skill Level +10. Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s.",
+    ContentFR = "Le niveau de la compétence passive de <H>Dame Nifle</> augmente de 10. Les effets de [Chasse lunaire] et [Éclipse solaire] déclenchés par [Lamentation entrelacée] peuvent être renforcés par [Requiem de la Mer du Silence]. De plus, chaque déclenchement de [Lamentation entrelacée] a 60 % de chances d’augmenter de 1 le nombre d’utilisations possibles de [Chasse lunaire] ou [Éclipse solaire] pendant [Rite funéraire], et de prolonger [Rite funéraire] de 0,5 s.",
+    ContentJP = "<H>ニフル夫人</>パッシブスキルLv.+10。[百鳥の輪唱]で発動する[月食]と[日食]の効果が、ニヴルヘイムのレクイエムによって強化されるようになる。また、[百鳥の輪唱]が発動するたびに、60%の確率で[葬送]状態中の[月食]または[日食]の発動回数が1回増え、[葬送]の持続時間が0.5秒延長される。",
+    ContentKR = "<H>나이플 부인</>의 패시브 스킬 레벨+10, [뒤엉킨 울음]으로 발동하는 [달 사냥]과 [일식] 효과를 안개의 바다 진혼으로 강화할 수 있게 된다. 또한 [뒤엉킨 울음]이 발동할 때마다 60% 확률로 [장송] 상태에서 [달 사냥] 또는 [일식]을 시전할 수 있는 횟수가 1회 증가하고, [장송]의 지속 시간이 0.5초 연장된다.",
+    ContentTC = "<H>妮弗爾夫人</>被動等級+10，[啼鳴交織]觸發的[月獵]和[日食]效果可以被霧海安魂提升，且每次觸發[啼鳴交織]有60%概率增加1次[送葬]狀態下釋放[月獵]或[日食]的次數並使[送葬]持續時間延長0.5s。",
+    TextMapContent = "<H>妮弗尔夫人</>被动等级+10，[啼鸣交织]触发的[月猎]和[日食]效果可以被雾海安魂提升，且每次触发[啼鸣交织]有60%概率增加1次[送葬]状态下释放[月猎]或[日食]的次数并使[送葬]持续时间延长0.5s。",
     TextMapId = "EQUIP_150201_DESC"
   },
   EQUIP_150202_DESC = {
-    ContentEN = "<H>Lady Nifle</> no longer switches to [Lunar Hunt] after casting [Solar Eclipse].",
-    ContentFR = "Après avoir utilisé [Éclipse solaire], <H>Dame Nifle</> ne passe plus à [Chasse lunaire].",
-    ContentJP = "<H>ニフル夫人</>が[日食]を発動しても、[月食]に切り替わらなくなる。",
-    ContentKR = "<H>나이플 부인</>이 [일식]을 시전한 후 [달 사냥]으로 전환되지 않는다.",
-    ContentTC = "<H>妮弗爾夫人</>釋放[日食]後不會切換至[月獵]。",
-    TextMapContent = "<H>妮弗尔夫人</>释放[日食]后不会切换至[月猎]。",
+    ContentEN = "<H>Lady Nifle</>'s Combat Skill Level +10. Lady Nifle no longer switches to [Lunar Hunt] after casting [Solar Eclipse].",
+    ContentFR = "Le niveau de la compétence de combat de <H>Dame Nifle</> augmente de 10. Après avoir utilisé [Éclipse solaire], elle ne passe plus à [Chasse lunaire].",
+    ContentJP = "<H>ニフル夫人</>バトルスキルLv.+10。[日食]を発動しても、[月食]に切り替わらなくなる。",
+    ContentKR = "<H>나이플 부인</>의 전투 스킬 레벨+10, [일식]을 시전한 후 [달 사냥]으로 전환되지 않는다.",
+    ContentTC = "<H>妮弗爾夫人</>戰技等級+10，釋放[日食]後不會切換至[月獵]。",
+    TextMapContent = "<H>妮弗尔夫人</>战技等级+10，释放[日食]后不会切换至[月猎]。",
     TextMapId = "EQUIP_150202_DESC"
   },
   EQUIP_150203_DESC = {
-    ContentEN = "<H>Lady Nifle</>'s [Lunar Hunt] deals #1 more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt].",
-    ContentFR = "Les dégâts de [Chasse lunaire] de <H>Dame Nifle</> augmentent de #1. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
-    ContentJP = "<H>ニフル夫人</>の[月食]のダメージが#1アップし、[月食]を発動しても[日食]に切り替わらなくなる。",
-    ContentKR = "<H>나이플 부인</>의 [달 사냥] 대미지가 #1 상승하며, [달 사냥]을 시전한 후 [일식]으로 전환되지 않는다.",
-    ContentTC = "<H>妮弗爾夫人</>[月獵]的傷害提升#1，且釋放[月獵]後不會切換至[日食]。",
-    TextMapContent = "<H>妮弗尔夫人</>[月猎]的伤害提升#1，且释放[月猎]后不会切换至[日食]。",
+    ContentEN = "<H>Lady Nifle</>'s Combat Skill Level +10. [Lunar Hunt] deals #1 more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt].",
+    ContentFR = "Le niveau de la compétence de combat de <H>Dame Nifle</> augmente de 10. Les dégâts de [Chasse lunaire] augmentent de #1. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
+    ContentJP = "<H>ニフル夫人</>バトルスキルLv.+10。[月食]のダメージが#1アップし、[月食]を発動しても[日食]に切り替わらなくなる。",
+    ContentKR = "<H>나이플 부인</>의 전투 스킬 레벨+10, [달 사냥] 대미지가 #1 상승하며, [달 사냥]을 시전한 후 [일식]으로 전환되지 않는다.",
+    ContentTC = "<H>妮弗爾夫人</>戰技等級+10，[月獵]的傷害提升#1，且釋放[月獵]後不會切換至[日食]。",
+    TextMapContent = "<H>妮弗尔夫人</>战技等级+10，[月猎]的伤害提升#1，且释放[月猎]后不会切换至[日食]。",
     TextMapId = "EQUIP_150203_DESC"
   },
   EQUIP_150401_DESC = {
@@ -41251,30 +41265,30 @@ Complete any Phoxhunter Commission
     TextMapId = "EQUIP_2040601_DESC"
   },
   EQUIP_210101_DESC = {
-    ContentEN = "Each time <H>Rebecca</>'s [Aurelia Aurita] attacks, it has a #1 chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of #2.",
-    ContentFR = "À chaque attaque d’[Aurelia] de <H>Rebecca</>, il y a #1 de chances d’infliger des Dégâts Hydro supplémentaires aux ennemis dans la zone, avec un multiplicateur de dégâts de #2.",
-    ContentJP = "<H>レベッカ</>の[ミズクラゲ]が攻撃するたびに、#1の確率で範囲内の敵に追加で水属性ダメージを1回与える。ダメージ倍率は#2。",
-    ContentKR = "<H>레베카</>의 [달의 해파리]가 공격을 명중시킬 때마다 #1 확률로 해당 대상에게 #2의 소환물 대미지를 1회 추가로 입힌다.",
-    ContentTC = "<H>麗蓓卡</>的[海月水母]每次攻擊時，有#1概率額外對範圍內敵人造成一次水屬性傷害，傷害倍率為#2。",
-    TextMapContent = "<H>丽蓓卡</>的[海月水母]每次攻击时，有#1概率额外对范围内敌人造成一次水属性伤害，伤害倍率为#2。",
+    ContentEN = "<H>Rebecca</>'s Combat Skill +10. Each time [Aurelia Aurita] attacks, it has a #1 chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of #2.",
+    ContentFR = "Le niveau de la compétence de combat de <H>Rebecca</> augmente de 10. À chaque attaque d’[Aurelia], il y a #1 de chances d’infliger des Dégâts Hydro supplémentaires aux ennemis dans la zone, avec un multiplicateur de dégâts de #2.",
+    ContentJP = "<H>レベッカ</>バトルスキルLv.+10。[ミズクラゲ]が攻撃するたびに、#1の確率で範囲内の敵に追加で水属性ダメージを1回与える。ダメージ倍率は#2。",
+    ContentKR = "<H>레베카</>의 전투 스킬 레벨+10, [달의 해파리]가 공격할 때마다 #1 확률로 범위 내의 적에게 물 속성 대미지를 1회 추가로 입힌다. 대미지 배율 #2.",
+    ContentTC = "<H>麗蓓卡</>戰技等級+10，[海月水母]每次攻擊時，有#1概率額外對範圍內敵人造成一次水屬性傷害，傷害倍率為#2。",
+    TextMapContent = "<H>丽蓓卡</>战技等级+10，[海月水母]每次攻击时，有#1概率额外对范围内敌人造成一次水属性伤害，伤害倍率为#2。",
     TextMapId = "EQUIP_210101_DESC"
   },
   EQUIP_240101_DESC = {
-    ContentEN = "The Skill Intensity Increase granted by <H>Fushu</>'s [Nine-Needle Therapy] is no longer capped.",
-    ContentFR = "La limite du bonus de Puissance de compétence conféré par [Thérapie des neuf aiguilles] de <H>Fushu</> est supprimée.",
-    ContentJP = "<H>フーシュ</>の[九針擁護]によるスキル威力アップの上限が撤廃される。",
-    ContentKR = "<H>부소</>의 [아홉 침의 치료]가 제공하는 스킬 위력 상승 효과의 상한이 제거된다.",
-    ContentTC = "<H>扶疏</>[九針治未]提供的技能威力提高移除上限。",
-    TextMapContent = "<H>扶疏</>[九针治未]提供的技能威力提高移除上限。",
+    ContentEN = "<H>Fushu</>'s Ultimate Skill Level +10. The Skill Intensity Increase granted by [Nine-Needle Therapy] is no longer capped.",
+    ContentFR = "Le niveau de la compétence ultime de <H>Fushu</> augmente de 10. La limite du bonus de Puissance de compétence conféré par [Thérapie des neuf aiguilles] est supprimée.",
+    ContentJP = "<H>フーシュ</>必殺技Lv.+10。[九針擁護]によるスキル威力アップの上限が撤廃される。",
+    ContentKR = "<H>부소</>의 종결 스킬 레벨+10, [아홉 침의 치료]가 제공하는 스킬 위력 상승 효과의 상한이 제거된다.",
+    ContentTC = "<H>扶疏</>終結技等級+10，[九針治未]提供的技能威力提高移除上限。",
+    TextMapContent = "<H>扶疏</>终结技等级+10，[九针治未]提供的技能威力提高移除上限。",
     TextMapId = "EQUIP_240101_DESC"
   },
   EQUIP_240102_DESC = {
-    ContentEN = "When <H>Fushu</> casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, her PEN stats increase by #1 of her Skill Intensity.",
-    ContentFR = "Lorsque <H>Fushu</> utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à #1 de sa Puissance de compétence.",
-    ContentJP = "<H>フーシュ</>が[神の御座す形]を発動しても、他の味方に[九針擁護]を付加しなくなる。代わりに、自身のスキル威力の#1に相当する全属性貫通を獲得する。",
-    ContentKR = "<H>부소</>가 [혼신합일]을 시전해도 다른 팀원에게 [아홉 침의 치료]를 부여하지 않는다. 대신 자신의 스킬 위력의 #1에 해당하는 모든 속성 관통을 획득한다.",
-    ContentTC = "<H>扶疏</>釋放[形與神俱]不再為其他隊友附加[九針治未]，轉而獲得全屬性穿透，數值為自身技能威力的#1。",
-    TextMapContent = "<H>扶疏</>释放[形与神俱]不再为其他队友附加[九针治未]，转而获得全属性穿透，数值为自身技能威力的#1。",
+    ContentEN = "<H>Fushu</>'s Ultimate Skill Level +10. When she casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, she gains PEN to all elements equal to #1 of her Skill Intensity.",
+    ContentFR = "Le niveau de la compétence ultime de <H>Fushu</> augmente de 10. Lorsque Fushu utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à #1 de sa Puissance de compétence.",
+    ContentJP = "<H>フーシュ</>必殺技Lv.+10。[神の御座す形]を発動しても、他の味方に[九針擁護]を付加しなくなる。代わりに、自身のスキル威力の#1に相当する全属性貫通を獲得する。",
+    ContentKR = "<H>부소</>의 종결 스킬 레벨+10, [혼신합일]을 시전해도 다른 팀원에게 [아홉 침의 치료]를 부여하지 않는다. 대신 자신의 스킬 위력의 #1에 해당하는 모든 속성 관통을 획득한다.",
+    ContentTC = "<H>扶疏</>終結技等級+10，釋放[形與神俱]不再為其他隊友附加[九針治未]，轉而獲得全屬性穿透，數值為自身技能威力的#1。",
+    TextMapContent = "<H>扶疏</>终结技等级+10，释放[形与神俱]不再为其他队友附加[九针治未]，转而获得全属性穿透，数值为自身技能威力的#1。",
     TextMapId = "EQUIP_240102_DESC"
   },
   EQUIP_240103_DESC = {
@@ -41287,39 +41301,39 @@ Complete any Phoxhunter Commission
     TextMapId = "EQUIP_240103_DESC"
   },
   EQUIP_310201_DESC = {
-    ContentEN = "<H>Hilda</>'s [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to #1 and damage multiplier to #2.",
-    ContentFR = "Le [Nettoyage thermique] de <H>Hilda</> ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à #1 et leur multiplicateur de dégâts à #2.",
-    ContentJP = "<H>ヒルダ</>の[高温につきご注意を]を発動しても、[掃除機]が自身の周囲を回り続けながら[高温洗浄フレイム]を放たなくなる。代わりに、[掃除機]の自動射撃の間隔が#1、ダメージ倍率が#2になる。",
-    ContentKR = "<H>힐다</>의 [고온 청소]가 더 이상 [청소기]를 자신의 주위에서 계속 회전시키며 [고온 정화 화염]을 발사하도록 명령하지 않는다. 대신 [청소기]의 자동 사격 간격이 #1로, 대미지 배율이 #2로 변경된다.",
-    ContentTC = "<H>希爾妲</>的[高溫清掃]不再命令[清掃機]在自身周圍持續旋轉並發射[高溫祛污焰束]，轉而使[清掃機]自動射擊間隔變為#1，傷害倍率為#2。",
-    TextMapContent = "<H>希尔妲</>的[高温清扫]不再命令[清扫机]在自身周围持续旋转并发射[高温祛污焰束]，转而使[清扫机]自动射击间隔变为#1，伤害倍率为#2。",
+    ContentEN = "<H>Hilda</>'s Ultimate Skill Level +10. [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to #1 and damage multiplier to #2.",
+    ContentFR = "Le niveau de la compétence ultime d’<H>Hilda</> augmente de 10. [Nettoyage thermique] ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à #1 et leur multiplicateur de dégâts à #2.",
+    ContentJP = "<H>ヒルダ</>必殺技Lv.+10。[高温につきご注意を]を発動しても、[掃除機]が自身の周囲を回り続けながら[高温洗浄フレイム]を放たなくなる。代わりに、[掃除機]の自動射撃の間隔が#1、ダメージ倍率が#2になる。",
+    ContentKR = "<H>힐다</>의 종결 스킬 레벨+10, [고온 청소]가 더 이상 [청소기]를 자신의 주위에서 계속 회전시키며 [고온 정화 화염]을 발사하도록 명령하지 않는다. 대신 [청소기]의 자동 사격 간격이 #1로, 대미지 배율이 #2로 변경된다.",
+    ContentTC = "<H>希爾妲</>終結技等級+10，[高溫清掃]不再命令[清掃機]在自身周圍持續旋轉並發射[高溫祛污焰束]，轉而使[清掃機]自動射擊間隔變為#1，傷害倍率為#2。",
+    TextMapContent = "<H>希尔妲</>终结技等级+10，[高温清扫]不再命令[清扫机]在自身周围持续旋转并发射[高温祛污焰束]，转而使[清扫机]自动射击间隔变为#1，伤害倍率为#2。",
     TextMapId = "EQUIP_310201_DESC"
   },
   EQUIP_310202_DESC = {
-    ContentEN = "While <H>Hilda</>'s [Elegant Anger] is active, she deals #1 more damage, and her ranged weapon automatically reloads when its magazine is empty.",
-    ContentFR = "Pendant [Colère raffinée] de <H>Hilda</>, les dégâts infligés augmentent de #1 et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
-    ContentJP = "<H>ヒルダ</>の[華麗なる怒り]の持続中、与ダメージが#1アップし、遠隔武器の弾倉が空になると自動で装填する。",
-    ContentKR = "<H>힐다</>의 [우아한 분노]가 지속되는 동안 입히는 대미지가 #1 상승하며, 원거리 무기의 탄창이 비면 자동으로 장전된다.",
-    ContentTC = "<H>希爾妲</>[優雅怒意]持續期間，造成的傷害提高#1，遠端武器彈夾清空時自動裝填。",
-    TextMapContent = "<H>希尔妲</>[优雅怒意]持续期间，造成的伤害提高#1，远程武器弹夹清空时自动装填。",
+    ContentEN = "<H>Hilda</>'s Passive Skill Level +10. While [Elegant Anger] is active, she deals #1 more damage, and her ranged weapon automatically reloads when its magazine is empty.",
+    ContentFR = "Le niveau de la compétence passive d’<H>Hilda</> augmente de 10. Pendant [Colère raffinée], les dégâts infligés augmentent de #1 et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
+    ContentJP = "<H>ヒルダ</>パッシブスキルLv.+10。[華麗なる怒り]の持続中、与ダメージが#1アップし、遠隔武器の弾倉が空になると自動で装填する。",
+    ContentKR = "<H>힐다</>의 패시브 스킬 레벨+10, [우아한 분노]가 지속되는 동안 입히는 대미지가 #1 상승하며, 원거리 무기의 탄창이 비면 자동으로 장전된다.",
+    ContentTC = "<H>希爾妲</>被動等級+10，[優雅怒意]持續期間，造成的傷害提高#1，遠端武器彈夾清空時自動裝填。",
+    TextMapContent = "<H>希尔妲</>被动等级+10，[优雅怒意]持续期间，造成的伤害提高#1，远程武器弹夹清空时自动装填。",
     TextMapId = "EQUIP_310202_DESC"
   },
   EQUIP_320301_DESC = {
-    ContentEN = "<H>Katya</>'s [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by #1 in [Rapid Fire Mode], #2 in [Piercing Mode] and #3 in [Bombardment Mode].",
-    ContentFR = "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de #1, #2 et #3 par rapport à ceux des petites [Tourelles félines].",
-    ContentJP = "<H>カーチャ</>の[ネコ顔出撃！]の効果が変化する。[破滅のインスピレーション]を継続的に消費しなくなり、小型の[ネコ顔タレット]も生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ#1、#2、#3アップする。",
-    ContentKR = "<H>카지아</>의 [냐옹 출격!] 효과가 변경된다. 소형 [냐옹 포대]를 생성하지 않고 버프 효과도 제공하지 않으며, 대신 카지아가 직접 [냐옹 포대]를 조종하여 공격한다. 카지아가 조종하는 [속사 모드], [관통 모드], [폭격 모드]의 대미지 배율은 기존 소형 [냐옹 포대] 대비 각각 #1, #2, #3 상승한다.",
-    ContentTC = "<H>卡嘉</>的[貓貓頭出擊！]效果變化：不再持續消耗[毀滅靈感]，不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高#1、#2、#3。",
-    TextMapContent = "<H>卡嘉</>的[猫猫头出击！]效果变化：不再持续消耗[毁灭灵感]，不再生成小型[猫猫头炮台]且不再提供增益效果，转而使卡嘉自身操控[猫猫头炮台]进行攻击。卡嘉操控下的[速射模式]、[贯穿模式]、[轰炸模式]相对小型[猫猫头炮台]原本伤害倍率分别提高#1、#2、#3。",
+    ContentEN = "<H>Katya</>'s Ultimate Skill Level +10. [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by #1 in [Rapid Fire Mode], #2 in [Piercing Mode] and #3 in [Bombardment Mode]. ",
+    ContentFR = "Le niveau de la compétence ultime de <H>Katya</> augmente de 10. L’effet de [Tourelles félines, à l’attaque !] est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de #1, #2 et #3 par rapport à ceux des petites [Tourelles félines].",
+    ContentJP = "<H>カーチャ</>必殺技Lv.+10。[ネコ顔出撃！]の効果が変化する。[破滅のインスピレーション]を継続的に消費しなくなり、小型の[ネコ顔タレット]も生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ#1、#2、#3アップする。",
+    ContentKR = "<H>카지아</>의 종결 스킬 레벨+10, [냐옹 출격!] 효과 변경: 더 이상 [파멸의 영감]을 지속 소모하지 않고 소형 [냐옹 포대]를 생성하지 않으며, 버프 효과를 제공하지 않는 대신 카지아가 직접 [냐옹 포대]를 조종하여 공격한다. 카지아가 조종하는 [속사 모드], [관통 모드], [폭격 모드]의 대미지 배율은 기존 소형 [냐옹 포대] 대비 각각 #1, #2, #3 상승한다.",
+    ContentTC = "<H>卡嘉</>終結技等級+10，[貓貓頭出擊！]效果變化：不再持續消耗[毀滅靈感]，不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高#1、#2、#3。",
+    TextMapContent = "<H>卡嘉</>终结技等级+10，[猫猫头出击！]效果变化：不再持续消耗[毁灭灵感]，不再生成小型[猫猫头炮台]且不再提供增益效果，转而使卡嘉自身操控[猫猫头炮台]进行攻击。卡嘉操控下的[速射模式]、[贯穿模式]、[轰炸模式]相对小型[猫猫头炮台]原本伤害倍率分别提高#1、#2、#3。",
     TextMapId = "EQUIP_320301_DESC"
   },
   EQUIP_320302_DESC = {
-    ContentEN = "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds #1, it consumes #2 stacks of [Pyro Disruption] on its target, dealing one additional instance of #3 Pyro Overflow Damage to that target.",
-    ContentFR = "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à #1, les dégâts infligés par une [Tourelle féline] consomment #2 cumuls de [Désordre Pyro] sur la cible pour lui infliger #3 de Dégâts de Surabondance Pyro supplémentaires.",
-    ContentJP = "<H>カーチャ</>の[ネコ顔タレット]の効果が強化される。[破滅のインスピレーション]が#1を超えている場合、[ネコ顔タレット]がダメージを与えると、対象の[火属性の乱調]を#2スタック消費し、追加で#3の火属性チャージダメージを1回与える。",
-    ContentKR = "<H>카지아</>의 [냐옹 포대] 효과가 강화된다. [파멸의 영감]이 #1을 초과할 때 [냐옹 포대]가 대미지를 입히면, 대상의 [불 속성 혼돈] #2단계를 소모해 #3의 불 속성 오버차지 대미지를 1회 추가로 입힌다.",
-    ContentTC = "<H>卡嘉</>的[貓貓頭炮台]效果強化：[毀滅靈感]大於#1時，[貓貓頭炮台]造成傷害時，消耗目標#2層[火屬性紊亂]對其追加1次#3火屬性充盈傷害。",
-    TextMapContent = "<H>卡嘉</>的[猫猫头炮台]效果强化：[毁灭灵感]大于#1时，[猫猫头炮台]造成伤害时，消耗目标#2层[火属性紊乱]对其追加1次#3火属性充盈伤害。",
+    ContentEN = "<H>Katya</>'s Passive Skill Level +10. [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds #1, it consumes #2 stacks of [Pyro Disruption] on its target, dealing one additional instance of #3 Pyro Overflow Damage to that target.",
+    ContentFR = "Le niveau de la compétence passive de <H>Katya</> augmente de 10. L’effet des [Tourelles félines] est renforcé : lorsque l’[Inspiration destructrice] est supérieure à #1, les dégâts infligés par une [Tourelle féline] consomment #2 cumuls de [Désordre Pyro] sur la cible pour lui infliger #3 de Dégâts de Surabondance Pyro supplémentaires.",
+    ContentJP = "<H>カーチャ</>パッシブスキルLv.+10。[ネコ顔タレット]の効果が強化される。[破滅のインスピレーション]が#1を超えている場合、[ネコ顔タレット]がダメージを与えると、対象の[火属性の乱調]を#2スタック消費し、追加で#3の火属性チャージダメージを1回与える。",
+    ContentKR = "<H>카지아</>의 패시브 스킬 레벨+10, [냐옹 포대] 효과가 강화된다. [파멸의 영감]이 #1을 초과할 때 [냐옹 포대]가 대미지를 입히면, 대상의 [불 속성 혼돈] #2단계를 소모해 #3의 불 속성 오버차지 대미지를 1회 추가로 입힌다.",
+    ContentTC = "<H>卡嘉</>被動等級+10，[貓貓頭炮台]效果強化：[毀滅靈感]大於#1時，[貓貓頭炮台]造成傷害時，消耗目標#2層[火屬性紊亂]對其追加1次#3火屬性充盈傷害。",
+    TextMapContent = "<H>卡嘉</>被动等级+10，[猫猫头炮台]效果强化：[毁灭灵感]大于#1时，[猫猫头炮台]造成伤害时，消耗目标#2层[火属性紊乱]对其追加1次#3火属性充盈伤害。",
     TextMapId = "EQUIP_320302_DESC"
   },
   EQUIP_PASSIVE_COMBOCRITCOMBO_DESC = {
@@ -41350,11 +41364,11 @@ Complete any Phoxhunter Commission
     TextMapId = "EQUIP_PASSIVE_DODGE_MOVE_SPEED_DESC"
   },
   EQUIP_PASSIVE_FIRE_WEAKNESS_DESC = {
-    ContentEN = "When a Pyro character deals Skill DMG, they have a #1 chance to apply #2 Pyro Vulnerability to the target for #3 seconds.",
-    ContentFR = "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont #1 de chances d’appliquer #2 de Faiblesse Pyro à la cible pendant #3 s.",
-    ContentJP = "火属性キャラクターがスキルダメージを与えると、#1の確率で対象に#2の火耐性ダウンを付加する。#3秒間持続する。",
-    ContentKR = "불 속성 캐릭터가 스킬 대미지를 입힐 때, #1 확률로 대상에게 불 속성 취약을 #2 부여한다. #3초 지속.",
-    ContentTC = "火屬性角色造成技能傷害時，#1概率為目標附加#2火弱，持續#3秒。",
+    ContentEN = "When a Pyro character deals Skill DMG, they have a #1 chance to apply #2 Pyro Weakness (increased Pyro DMG taken) to the target for #3s.",
+    ContentFR = "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont #1 de chances d’appliquer #2 de Faiblesse Pyro (Dégâts Pyro reçus augmentés) à la cible pendant #3 s.",
+    ContentJP = "火属性キャラクターがスキルダメージを与えた時、#1の確率で対象に#2の火属性弱点を付与する（受ける火属性ダメージが増加）。効果時間：#3秒。",
+    ContentKR = "불 속성 캐릭터가 스킬 대미지를 입힐 때, #1 확률로 대상에게 불 속성 약점(받는 불 속성 대미지 상승)을 #2 부여한다. #3초 지속.",
+    ContentTC = "火屬性角色造成技能傷害時，#1概率為目標附加#2火屬性弱點（受到的火屬性傷害提升），持續#3秒。",
     TextMapContent = "火属性角色造成技能伤害时，#1概率为目标附加#2火属性弱点（受到的火属性伤害提升），持续#3秒。",
     TextMapId = "EQUIP_PASSIVE_FIRE_WEAKNESS_DESC"
   },
@@ -41368,12 +41382,12 @@ Complete any Phoxhunter Commission
     TextMapId = "EQUIP_PASSIVE_HEAL_PENETRATION_DESC"
   },
   EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC = {
-    ContentEN = "After a Helix Leap, the Damage Dealt by your next Plunging Attack is increased by #1.",
-    ContentFR = "Après un Bond Cyclonique, les dégâts de la prochaine Attaque plongeante augmentent de #1.",
-    ContentJP = "スピンジャンプ後、次の落下攻撃の与ダメージが#1アップする。",
-    ContentKR = "스파이럴 점프 후, 다음 낙하 공격으로 입히는 대미지가 #1 상승한다.",
-    ContentTC = "螺旋飛躍後，下一次下落攻擊造成的傷害提高#1。",
-    TextMapContent = "螺旋飞跃后，下一次下落攻击造成的伤害提高#1。",
+    ContentEN = "After a Helix Leap, the Damage Dealt by your Plunging Attack is increased by #1 for #2s.",
+    ContentFR = "Après un Bond Cyclonique, les dégâts des Attaques plongeantes augmentent de #1 pendant #2 s.",
+    ContentJP = "スピンジャンプ後、落下攻撃の与ダメージが#1アップする。#2秒間持続。",
+    ContentKR = "스파이럴 점프 후, 낙하 공격으로 입히는 대미지가 #1 상승한다. #2초 지속.",
+    ContentTC = "螺旋飛躍後，下落攻擊造成的傷害提高#1，持續#2秒。",
+    TextMapContent = "螺旋飞跃后，下落攻击造成的伤害提高#1，持续#2秒。",
     TextMapId = "EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC"
   },
   EQUIP_PASSIVE_LIGHT_DISORDER_DESC = {
@@ -41431,11 +41445,11 @@ Complete any Phoxhunter Commission
     TextMapId = "EQUIP_PASSIVE_THUNDER_REPEAT_DESC"
   },
   EQUIP_PASSIVE_ULTIMATE_MORALE_DESC = {
-    ContentEN = "After you cast your Ultimate Skill, your allies gain #1 Morale for #2 seconds.",
-    ContentFR = "Après avoir utilisé une Compétence ultime, les autres alliés obtiennent #1 de Vigueur pendant #2 s.",
-    ContentJP = "必殺技発動後、他の味方に#1の高揚を付与する。#2秒間持続する。",
-    ContentKR = "종결 스킬 시전 후, 다른 팀원에게 격양 #1을 부여한다. #2초 지속.",
-    ContentTC = "釋放終結技後，使其他隊友獲得#1昂揚，持續#2秒。",
+    ContentEN = "After casting your Ultimate Skill, all other allies gain #1 Morale and #3 Skill Speed indefinitely.",
+    ContentFR = "Après avoir utilisé une Compétence ultime, les autres alliés obtiennent #1 de Vigueur et #3 de Vitesse de compétence sans limite de durée.",
+    ContentJP = "必殺技を発動すると、他の味方に#1の高揚と#3のスキル速度を付与する。効果時間：無制限。",
+    ContentKR = "종결 스킬 시전 후, 다른 팀원에게 격양 #1 및 스킬 속도 #3를 부여한다. 지속 시간 무제한.",
+    ContentTC = "釋放終結技後，使其他隊友獲得#1昂揚和#3技能速度，持續時間無限。",
     TextMapContent = "释放终结技后，使其他队友获得#1昂扬和#3技能速度，持续时间无限。",
     TextMapId = "EQUIP_PASSIVE_ULTIMATE_MORALE_DESC"
   },
@@ -41461,6 +41475,7 @@ Complete any Phoxhunter Commission
     ContentEN = "Combat Skill Level",
     ContentFR = "Niveau de compétence de combat",
     ContentJP = "バトルスキルLv.",
+    ContentKR = "전투 스킬 레벨",
     ContentTC = "戰技技能等級",
     TextMapContent = "战技技能等级",
     TextMapId = "EQUIP_Skill01"
@@ -41469,6 +41484,7 @@ Complete any Phoxhunter Commission
     ContentEN = "Ultimate Skill Level",
     ContentFR = "Niveau de compétence ultime",
     ContentJP = "必殺技スキルLv.",
+    ContentKR = "종결 스킬 레벨",
     ContentTC = "終結技技能等級",
     TextMapContent = "终结技技能等级",
     TextMapId = "EQUIP_Skill02"
@@ -41477,6 +41493,7 @@ Complete any Phoxhunter Commission
     ContentEN = "Passive Skill Level",
     ContentFR = "Niveau de compétence passive",
     ContentJP = "パッシブスキルLv.",
+    ContentKR = "패시브 스킬 레벨",
     ContentTC = "被動技能等級",
     TextMapContent = "被动技能等级",
     TextMapId = "EQUIP_Skill03"
@@ -45017,7 +45034,7 @@ Complete any Phoxhunter Commission
     TextMapId = "Event_10301801_Title06"
   },
   Event_Des_101001 = {
-    ContentEN = "Log in for  for 7 days to claim rewards",
+    ContentEN = "Log in for 7 days to claim rewards",
     ContentFR = "Connectez-vous pendant 7 jours pour recevoir des récompenses",
     ContentJP = "イベント期間中、7日間ログインして\n プレゼントを受け取る",
     ContentKR = "이벤트 기간 중 7일 출석 시 선물 지급",
@@ -45035,7 +45052,7 @@ Complete any Phoxhunter Commission
     TextMapId = "Event_Des_101002"
   },
   Event_Des_101003 = {
-    ContentEN = "Log in for  for 7 days to claim rewards",
+    ContentEN = "Log in for 7 days to claim rewards",
     ContentFR = "Connectez-vous pendant 7 jours pour recevoir des récompenses",
     ContentJP = "イベント期間中、7日間ログインして\n プレゼントを受け取る",
     ContentKR = "이벤트 기간 중 7일 출석 시 선물 지급",
@@ -45296,7 +45313,7 @@ Collect Transcendence Gear in this brand-new event mode to expand your squad's b
 *Recommended Trial Rank: 55 or above]],
     ContentFR = "Dans ce tout nouveau mode, collectez de l’équipement transcendant pour diversifier les configurations de votre escouade de Chasseurs de Phoxène.\n* L’équipement transcendant n’est actif que dans ce mode et disparaîtra à la fin de l’événement.\n* Il est recommandé d’atteindre le Niveau d’Aventure 55 avant de commencer.",
     ContentJP = "新たなイベントモードで昇華装備を集め、月狩り人チームの編成の幅を広げよう。\n*昇華装備は現在のイベントモード内でのみ有効です。イベント終了後は、すべての昇華装備が消滅します。\n*冒険レベルLv.55に到達してからのプレイをおすすめします",
-    ContentKR = "새롭게 펼쳐지는 이벤트 콘텐츠에서 승화 장비를 모아 월석 사냥꾼 파티의 빌드를 더욱 다양하게 구성해 보세요!\n*승화 장비는 이번 이벤트 콘텐츠에서만 적용되며, 이벤트가 종료되면 모두 사라집니다.",
+    ContentKR = "새롭게 펼쳐지는 이벤트 콘텐츠에서 승화 장비를 모아 월석 사냥꾼 파티의 빌드를 더욱 다양하게 구성해 보세요!\n*승화 장비는 이번 이벤트 콘텐츠에서만 적용되며, 이벤트가 종료되면 모두 사라집니다.\n*수련 레벨 Lv.55 달성 후 플레이를 권장합니다.",
     ContentTC = "在全新的活動玩法中，收集升華裝備，豐富狩月人小隊的構築吧。\n*升華裝備僅在當前活動玩法中生效，活動結束後所有升華裝備將會消失。\n*推薦歷練等級達到55級後開始體驗",
     TextMapContent = "在全新的活动玩法中，收集升华装备，丰富狩月人小队的构筑吧。\n*升华装备仅在当前活动玩法中生效，活动结束后所有升华装备将会消失。\n*推荐历练等级达到55级后开始体验",
     TextMapId = "Event_Des_102006"
@@ -45597,6 +45614,7 @@ Grand Master]],
     ContentEN = "During the event, you can obtain skins from the [Lunar Allure] series along with other cosmetic rewards.",
     ContentFR = "Pendant l’événement, vous pouvez obtenir des apparences de personnage de la série « Floraison lunaire » ainsi que d’autres récompenses cosmétiques.",
     ContentJP = "イベント期間中は、[月華爛漫]シリーズのキャラクタースキンや、その他の外観アイテムを獲得できます",
+    ContentKR = "이벤트 기간에 [달빛 어린 밤] 시리즈 캐릭터 코스튬과 기타 외형을 획득할 수 있습니다.",
     ContentTC = "活動期間可獲取[月華夭夭]系列角色形象及其他外觀",
     TextMapContent = "活动期间可获取[月华夭夭]系列角色形象及其他外观",
     TextMapId = "Event_Des_10302105"
@@ -45623,6 +45641,7 @@ Grand Master]],
     ContentEN = "Collect eligible skins during the event to earn points and unlock rewards",
     ContentFR = "Pendant l’événement, collectionnez certaines apparences afin d’obtenir des points et débloquer de nombreuses récompenses.",
     ContentJP = "イベント期間中に指定の外観アイテムを集めるとポイントを獲得できます。解放すると、豪華な報酬を受け取れます",
+    ContentKR = "이벤트 기간 동안 지정된 외형을 수집하고 포인트를 획득하여, 풍성한 보상을 획득하세요.",
     ContentTC = "活動期間收集指定外觀以獲得積分，解鎖後即可獲得豐富獎勵",
     TextMapContent = "活动期间收集指定外观以获得积分，解锁后即可获得丰富奖励",
     TextMapId = "Event_Des_10302404"
@@ -46288,6 +46307,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "1. The event consists of 2 rounds, each containing 8 rewards, including 1 featured skin. Obtaining the featured skin immediately grants all remaining rewards in that round.\n2. Reach the collection goals in [Collection Overview] to automatically receive bonus rewards.\n3. Before your first Weave in each round, you may freely change the featured skin and other selected rewards. Once you have performed a Weave, your selections can no longer be changed.\n4. Each reward can only be obtained once per round. Whenever a reward is obtained, the probabilities of the remaining rewards increase proportionally. Upon completing a round, all probabilities reset to their initial values for the next round.\n5. The initial probability for each reward is as follows:\n[Character Skin]: 0.08%\n[Facepiece]: 0.92%\n[Lower-Backpiece]: 1%\n[Headpiece]: 2%\n[Avatar Frame]: 13%\n[Avatar]: 13%\n[Iridescent Dye ×3]: 35%\n[Commission Manual: Volume Ⅲ ×6]: 35%\n6. The Starweave Thread cost increases with each Weave. Upon completing a round, the cost resets for the next round.\n\nStarweave Thread Cost per Weave:\n1st Weave: Starweave Thread ×1\n2nd Weave: Starweave Thread ×3\n3rd Weave: Starweave Thread ×6\n4th Weave: Starweave Thread ×10\n5th Weave: Starweave Thread ×15\n6th Weave: Starweave Thread ×20\n7th Weave: Starweave Thread ×25\n8th Weave: Starweave Thread ×30",
     ContentFR = "1) Cet événement comprend 2 manches, chacune comportant 8 récompenses. L’une d’elles est une apparence souhaitée. Une fois cette apparence obtenue dans une manche, vous recevez immédiatement toutes les récompenses restantes de cette manche.\n \n2) Remplissez les conditions de collection dans [Collection] pour obtenir automatiquement des récompenses supplémentaires.\n \n3) Avant le premier tissage d’une manche, vous pouvez librement modifier l’apparence souhaitée et les récompenses sélectionnées. Après un premier tissage, ces choix ne peuvent plus être modifiés pour la manche en cours.\n \n4) Les récompenses d’une même manche ne peuvent être obtenues qu’une seule fois. À mesure que le nombre de récompenses restantes diminue, leur probabilité d’obtention augmente proportionnellement. Une fois la manche terminée, les probabilités sont réinitialisées.\n \n5) Probabilités initiales d’obtention :\nApparence de personnage : 0,08 %\nAccessoire de visage : 0,92 %\nAccessoire dorsal – Bas : 1 %\nAccessoire de tête : 2 %\nCadre d’avatar : 13 %\nAvatar : 13 %\nTeinture iridescente ×3 : 35 %\nCarnet de mission — Tome III ×6 : 35 %\n \n6) Le nombre de Fils stellaires requis augmente avec le nombre de tissages effectués. Une fois la manche terminée, le coût est réinitialisé.\n \nNombre de Fils stellaires requis par tissage :\n1er tissage : Fil stellaire ×1\n2e tissage : Fil stellaire ×3\n3e tissage : Fil stellaire ×6\n4e tissage : Fil stellaire ×10\n5e tissage : Fil stellaire ×15\n6e tissage : Fil stellaire ×20\n7e tissage : Fil stellaire ×25\n8e tissage : Fil stellaire ×30",
     ContentJP = "1、今回のイベント報酬は全2ラウンドあり、各ラウンドには8個の報酬が含まれています。そのうち1つはお気に入りのスキンです。各ラウンドでお気に入りのスキンを獲得すると、そのラウンドの全報酬を直接獲得します\n2、[収集詳細]の収集目標を達成すると、追加のコレクション報酬を自動で獲得できます\n3、各ラウンドで最初の編み込みを行う前であれば、そのラウンドのお気に入りのスキンと選択報酬を自由に変更できます。そのラウンドで1回編み込みを行うと、どちらも変更できなくなります\n4、同一ラウンド内の報酬を重複して獲得することはありません。残りの報酬数が減るにつれて、残りの各報酬の獲得確率は同じ比率で上昇します。そのラウンドの編み込みを完了すると、報酬の獲得確率は初期状態に戻ります\n5、各報酬の初期獲得確率は以下の通りです\nキャラクタースキン：0.08%\nアクセサリー（フェイス）：0.92%\nバック・下：1%\nアクセサリー（ヘッド）：2%\nアイコンフレーム：13%\nアイコン：13%\n虹色の染料×3：35%\n依頼手帳Ⅲ×6：35%\n6、編み込みに必要な星の糸の消費数は、編み込み回数が増えるほど多くなります。そのラウンドの編み込みを完了すると、星の糸の消費数は初期状態に戻ります\n各回の編み込みに必要な星の糸の数は以下の通りです\n1回目の編み込み：星の糸×1\n2回目の編み込み：星の糸×3\n3回目の編み込み：星の糸×6\n4回目の編み込み：星の糸×10\n5回目の編み込み：星の糸×15\n6回目の編み込み：星の糸×20\n7回目の編み込み：星の糸×25\n8回目の編み込み：星の糸×30",
+    ContentKR = "1. 본 이벤트는 2회의 보상 라운드로 구성됩니다. 라운드당 8개의 보상이 있으며, 그중 1개의 보상을 소망 외형으로 설정할 수 있습니다. 각 라운드의 소망 외형을 획득하면, 해당 라운드의 모든 기타 보상을 바로 획득합니다.\n2. [수집 상세]의 수집 목표를 달성하면, 추가 수집 보상을 자동으로 획득할 수 있습니다.\n3. 각 라운드의 첫 번째 직조를 시작하기 전까지는 해당 라운드의 소망 외형과 커스텀 보상을 자유롭게 조정할 수 있습니다. 직조를 진행한 후에는 소망 외형과 커스텀 보상을 변경할 수 없습니다.\n4. 동일 라운드의 보상은 중복 획득되지 않습니다. 라운드의 남은 보상 개수가 감소함에 따라 남은 보상의 획득 확률은 같은 비율로 상승합니다. 해당 라운드의 직조가 종료되면 보상 획득 확률은 초기 확률로 돌아갑니다.\n5. 각 보상의 초기 획득 확률:\n캐릭터 코스튬: 0.08%\n얼굴 장식: 0.92%\n등 장식·아래: 1%\n머리 장식: 2%\n프로필 프레임: 13%\n프로필: 13%\n레인보우 염료x3: 35%\n의뢰 수첩 Ⅲx6: 35%\n6. 직조 횟수가 증가함에 따라 직조에 소모되는 별빛의 실도 함께 증가합니다. 해당 라운드의 직조가 종료된 후, 별빛의 실 소모 수량은 초기 상태로 돌아갑니다.\n직조에 필요한 별빛의 실 개수\n1회차: 별빛의 실x1\n2회차: 별빛의 실x3\n3회차: 별빛의 실x6\n4회차: 별빛의 실x10\n5회차: 별빛의 실x15\n6회차: 별빛의 실x20\n7회차: 별빛의 실x25\n8회차: 별빛의 실x30",
     ContentTC = "1、本次活動共有2輪獎勵，每輪各包含8個獎勵，其中1個獎勵為心意外觀，每輪獲得心意外觀後，將直接獲取本輪次的所有獎勵\n2、達成[收集詳情]中的收集目標後，可以自動獲得額外收集獎勵\n3、在開始一個輪次的首次編織前，可自由調整該輪的心意外觀和自選獎勵。在該輪次進行1次編織後，將無法修改本輪的心意外觀和自選獎勵\n4、同一輪次中的獎勵不會重複獲取，剩餘獎勵的獲取概率將隨著本輪獎勵數量的減少而等比例提高。完成本輪編織後，獎勵獲取概率將恢復至初始狀態\n5、各獎勵的初始獲取概率如下\n角色形象：0.08%\n臉部裝飾：0.92%\n背部裝飾·下：1%\n頭部裝飾：2%\n頭像框：13%\n頭像：13%\n虹彩染劑*3：35%\n委託手冊·三*6：35%\n6、編織所消耗的星輝絲線會隨著編織次數增加而增多，完成本輪編織後，星輝絲線的消耗數量將恢復至初始狀態\n每次編織所需的星輝絲線數量如下\n第1次編織：星輝絲線*1\n第2次編織：星輝絲線*3\n第3次編織：星輝絲線*6\n第4次編織：星輝絲線*10\n第5次編織：星輝絲線*15\n第6次編織：星輝絲線*20\n第7次編織：星輝絲線*25\n第8次編織：星輝絲線*30",
     TextMapContent = "1、本次活动共有2轮奖励，每轮各包含8个奖励，其中1个奖励为心意外观，每轮获得心意外观后，将直接获取本轮次的所有奖励\n2、达成[收集详情]中的收集目标后，可以自动获得额外收集奖励\n3、在开始一个轮次的首次编织前，可自由调整该轮的心意外观和自选奖励。在该轮次进行1次编织后，将无法修改本轮的心意外观和自选奖励\n4、同一轮次中的奖励不会重复获取，剩余奖励的获取概率将随着本轮奖励数量的减少而等比例提高。完成本轮编织后，奖励获取概率将恢复至初始状态\n5、各奖励的初始获取概率如下\n角色形象：0.08%\n脸部装饰：0.92%\n背部装饰·下：1%\n头部装饰：2%\n头像框：13%\n头像：13%\n虹彩染剂*3：35%\n委托手册·三*6：35%\n6、编织所消耗的星辉丝线会随着编织次数增加而增多，完成本轮编织后，星辉丝线的消耗数量将恢复至初始状态\n每次编织所需的星辉丝线数量如下\n第1次编织：星辉丝线*1\n第2次编织：星辉丝线*3\n第3次编织：星辉丝线*6\n第4次编织：星辉丝线*10\n第5次编织：星辉丝线*15\n第6次编织：星辉丝线*20\n第7次编织：星辉丝线*25\n第8次编织：星辉丝线*30",
     TextMapId = "Event_Rule_10302105"
@@ -47062,6 +47082,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Have <H>4</> pieces of <H>Blue</>-tier or higher Transcendence Gear equipped at the same time",
     ContentFR = "Équiper simultanément <H>4</> équipements transcendants <H>rares</> ou de rareté supérieure",
     ContentJP = "<H>レア</>以上の昇華装備を同時に<H>4</>個装着する",
+    ContentKR = "<H>파란색</> 이상 등급의 승화 장비 <H>4</>개 동시 장착",
     ContentTC = "同時裝備<H>4</>件<H>藍色</>或以上品質的升華裝備",
     TextMapContent = "同时装备<H>4</>件<H>蓝色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060101"
@@ -47069,7 +47090,8 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   Event_TargetDes_1020060102 = {
     ContentEN = "Complete Commission: Expulsion or Commission: Hedge a total of <H>5</> times on <H>Easy Ⅰ</> difficulty or higher",
     ContentFR = "Terminer <H>5</> missions « Expulsion » ou « Précaution » en difficulté <H>« Facile I »</> ou supérieure",
-    ContentJP = "難易度<H>「イージーⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>5</>回クリアする",
+    ContentJP = "難易度<H>「イージーⅠ」</>以上で「退治」または「サバイバル」の依頼を<H>5</>回クリアする",
+    ContentKR = "<H>'쉬움 Ⅰ'</> 이상 난이도에서 '격퇴' 또는 '생존' 의뢰 <H>5</>회 완료",
     ContentTC = "在<H>「簡單Ⅰ」</>或以上難度下完成<H>5</>次「驅離」或「避險」委託",
     TextMapContent = "在<H>“简单Ⅰ”</>或以上难度下完成<H>5</>次“驱离”或“避险”委托",
     TextMapId = "Event_TargetDes_1020060102"
@@ -47078,6 +47100,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Reach Transcendence Level <H>20</>",
     ContentFR = "Atteindre le niveau de transcendance <H>20</>",
     ContentJP = "昇華レベルがLv.<H>20</>に到達する",
+    ContentKR = "승화 레벨 Lv.<H>20</> 달성",
     ContentTC = "升華等級達到<H>20</>級",
     TextMapContent = "升华等级达到<H>20</>级",
     TextMapId = "Event_TargetDes_1020060103"
@@ -47086,6 +47109,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Disassemble <H>20</> pieces of <H>Blue</>-tier or higher Transcendence Gear",
     ContentFR = "Démanteler <H>20</> équipements transcendants <H>rares</> ou de rareté supérieure",
     ContentJP = "<H>レア</>以上の昇華装備を<H>20</>個分解する",
+    ContentKR = "<H>파란색</> 이상 등급의 승화 장비 <H>20</>개 분해",
     ContentTC = "分解<H>20</>件<H>藍色</>或以上品質的升華裝備",
     TextMapContent = "分解<H>20</>件<H>蓝色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060104"
@@ -47094,6 +47118,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Socket <H>1</> gem into <H>Blue</>-tier or higher Transcendence Gear",
     ContentFR = "Sertir <H>1</> gemme sur un équipement transcendant <H>rare</> ou de rareté supérieure",
     ContentJP = "<H>レア</>以上の昇華装備に宝石を<H>1</>個装着する",
+    ContentKR = "<H>파란색</> 이상 등급의 승화 장비에 보석 <H>1</>개 장착",
     ContentTC = "為<H>藍色</>及以上品質的升華裝備鑲嵌<H>1</>顆寶石",
     TextMapContent = "为<H>蓝色</>及以上品质的升华装备镶嵌<H>1</>颗宝石",
     TextMapId = "Event_TargetDes_1020060105"
@@ -47101,7 +47126,8 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   Event_TargetDes_1020060106 = {
     ContentEN = "Upgrade <H>1</> piece of Transcendence Gear to <H>Masterworking</> Level <H>1</>",
     ContentFR = "Perfectionner <H>1</> équipement transcendant jusqu’au <H>niveau 1</>",
-    ContentJP = "昇華装備<H>1</>個を<H>精鍛</>でLv.<H>1</>まで強化する",
+    ContentJP = "昇華装備<H>1</>個を<H>精錬</>でLv.<H>1</>まで強化する",
+    ContentKR = "승화 장비 <H>1</>개를 Lv.<H>1</>까지 <H>재련</>",
     ContentTC = "將<H>1</>件升華裝備<H>精鍛</>至<H>1</>級",
     TextMapContent = "将<H>1</>件升华装备<H>精锻</>至<H>1</>级",
     TextMapId = "Event_TargetDes_1020060106"
@@ -47110,6 +47136,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Clear Stage <H>30</> of the Realm of Plenty",
     ContentFR = "Terminer l’étage <H>30</> de la Faille d’abondance",
     ContentJP = "「豊穣の迷境」の<H>30</>層をクリアする",
+    ContentKR = "'풍요의 아공간' <H>30</>층 클리어",
     ContentTC = "通關「豐饒的迷境」<H>30</>層",
     TextMapContent = "通关“丰饶的迷境”<H>30</>层",
     TextMapId = "Event_TargetDes_1020060107"
@@ -47118,6 +47145,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Consume a total of <H>4</> Journey Logs to enhance Journey Buffs",
     ContentFR = "Consommer <H>4</> Carnets de voyage pour améliorer le Bonus de voyage",
     ContentJP = "旅の記録を累計<H>4</>個消費し、旅路強化をアップする",
+    ContentKR = "여정 기록을 누적 <H>4</>개 소모해 여정 버프 강화",
     ContentTC = "累計消耗<H>4</>份旅程記錄，提升旅程增益",
     TextMapContent = "累计消耗<H>4</>份旅程记录，提升旅程增益",
     TextMapId = "Event_TargetDes_1020060108"
@@ -47126,6 +47154,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat <H>The Warden of the Inferno</> in the Nocturnal Labyrinth on <H>Difficult Ⅱ</> difficulty or higher",
     ContentFR = "Vaincre la <H>Geôlière de la fournaise</> dans la Faille cauchemardesque en difficulté <H>« Difficile II »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「ハードⅡ」</>以上の<H>煉火の典獄</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'어려움 Ⅱ'</> 이상 난이도의 <H>지옥불의 교도소장</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「困難Ⅱ」</>或以上難度的<H>煉火的典獄長</>",
     TextMapContent = "在梦魇迷境中击败<H>“困难Ⅱ”</>或以上难度的<H>炼火的典狱长</>",
     TextMapId = "Event_TargetDes_1020060201"
@@ -47133,7 +47162,8 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   Event_TargetDes_1020060202 = {
     ContentEN = "Complete Commission: Expulsion or Commission: Hedge a total of <H>5</> times on <H>Normal Ⅰ</> difficulty or higher",
     ContentFR = "Terminer <H>5</> missions « Expulsion » ou « Précaution » en difficulté <H>« Normal I »</> ou supérieure",
-    ContentJP = "難易度<H>「ノーマルⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>5</>回クリアする",
+    ContentJP = "難易度<H>「ノーマルⅠ」</>以上で「退治」または「サバイバル」の依頼を<H>5</>回クリアする",
+    ContentKR = "<H>'보통 Ⅰ'</> 이상 난이도에서 '격퇴' 또는 '생존' 의뢰 <H>5</>회 완료",
     ContentTC = "在<H>「普通Ⅰ」</>或以上難度下完成<H>5</>次「驅離」或「避險」委託",
     TextMapContent = "在<H>“普通Ⅰ”</>或以上难度下完成<H>5</>次“驱离”或“避险”委托",
     TextMapId = "Event_TargetDes_1020060202"
@@ -47142,6 +47172,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Obtain <H>3</> <H>Level 2</> gems of any type",
     ContentFR = "Obtenir <H>3</> gemmes de <H>niveau 2</> de n’importe quel type",
     ContentJP = "<H>Lv.2</>の宝石を<H>3</>個獲得する",
+    ContentKR = "<H>Lv.2</> 보석 <H>3</>개 획득",
     ContentTC = "獲得<H>3</>顆任意<H>二級</>寶石",
     TextMapContent = "获得<H>3</>颗<H>二级</>宝石",
     TextMapId = "Event_TargetDes_1020060203"
@@ -47150,6 +47181,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Reach Transcendence Level <H>60</>",
     ContentFR = "Atteindre le niveau de transcendance <H>60</>",
     ContentJP = "昇華レベルがLv.<H>60</>に到達する",
+    ContentKR = "승화 레벨 Lv.<H>60</> 달성",
     ContentTC = "升華等級達到<H>60</>級",
     TextMapContent = "升华等级达到<H>60</>级",
     TextMapId = "Event_TargetDes_1020060204"
@@ -47158,6 +47190,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat <H>Sibylle</> in the Nocturnal Labyrinth on <H>Difficult Ⅰ</> difficulty or higher",
     ContentFR = "Vaincre <H>Sibylle</> dans la Faille cauchemardesque en difficulté <H>« Difficile I »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「ハードⅠ」</>以上の<H>シビル</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'어려움 Ⅰ'</> 이상 난이도의 <H>시빌라</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「困難Ⅰ」</>或以上難度的<H>西比爾</>",
     TextMapContent = "在梦魇迷境中击败<H>“困难Ⅰ”</>或以上难度的<H>西比尔</>",
     TextMapId = "Event_TargetDes_1020060205"
@@ -47166,6 +47199,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Clear Stage <H>60</> of the Realm of Plenty",
     ContentFR = "Terminer l’étage <H>60</> de la Faille d’abondance",
     ContentJP = "「豊穣の迷境」の<H>60</>層をクリアする",
+    ContentKR = "'풍요의 아공간' <H>60</>층 클리어",
     ContentTC = "通關「豐饒的迷境」<H>60</>層",
     TextMapContent = "通关“丰饶的迷境”<H>60</>层",
     TextMapId = "Event_TargetDes_1020060206"
@@ -47174,6 +47208,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Have <H>7</> pieces of <H>Blue</>-tier or higher Transcendence Gear equipped at the same time",
     ContentFR = "Équiper simultanément <H>7</> équipements transcendants <H>rares</> ou de rareté supérieure",
     ContentJP = "<H>レア</>以上の昇華装備を同時に<H>7</>個装着する",
+    ContentKR = "<H>파란색</> 이상 등급의 승화 장비 <H>7</>개 동시 장착",
     ContentTC = "同時裝備<H>7</>件<H>藍色</>或以上品質的升華裝備",
     TextMapContent = "同时装备<H>7</>件<H>蓝色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060207"
@@ -47182,6 +47217,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Disassemble <H>60</> pieces of <H>Blue</>-tier or higher Transcendence Gear",
     ContentFR = "Démanteler <H>60</> équipements transcendants <H>rares</> ou de rareté supérieure",
     ContentJP = "<H>レア</>以上の昇華装備を<H>60</>個分解する",
+    ContentKR = "<H>파란색</> 이상 등급의 승화 장비 <H>60</>개 분해",
     ContentTC = "分解<H>60</>件<H>藍色</>或以上品質的升華裝備",
     TextMapContent = "分解<H>60</>件<H>蓝色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060208"
@@ -47190,6 +47226,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Socket <H>3</> gems",
     ContentFR = "Sertir <H>3</> gemmes",
     ContentJP = "宝石を<H>3</>個装着する",
+    ContentKR = "보석 <H>3</>개 장착",
     ContentTC = "鑲嵌<H>3</>顆寶石",
     TextMapContent = "镶嵌<H>3</>颗宝石",
     TextMapId = "Event_TargetDes_1020060209"
@@ -47198,6 +47235,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Temper Transcendence Gear <H>1</> time",
     ContentFR = "Effectuer <H>1</> trempe sur un équipement transcendant",
     ContentJP = "昇華装備に<H>1</>回焼き入れを行う",
+    ContentKR = "승화 장비 담금질 <H>1</>회",
     ContentTC = "淬鍊<H>1</>次升華裝備",
     TextMapContent = "淬炼<H>1</>次升华装备",
     TextMapId = "Event_TargetDes_1020060210"
@@ -47206,6 +47244,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Enchant Transcendence Gear <H>2</> times",
     ContentFR = "Effectuer <H>2</> enchantements sur de l’équipement transcendant",
     ContentJP = "昇華装備に<H>2</>回エンチャントを行う",
+    ContentKR = "승화 장비 마법 부여 <H>2</>회",
     ContentTC = "附魔<H>2</>次升華裝備",
     TextMapContent = "附魔<H>2</>次升华装备",
     TextMapId = "Event_TargetDes_1020060211"
@@ -47214,6 +47253,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Consume a total of <H>8</> Journey Logs to enhance Journey Buffs",
     ContentFR = "Consommer <H>8</> Carnets de voyage pour améliorer le Bonus de voyage",
     ContentJP = "旅の記録を累計<H>8</>個消費し、旅路強化をアップする",
+    ContentKR = "여정 기록을 누적 <H>8</>개 소모해 여정 버프 강화",
     ContentTC = "累計消耗<H>8</>份旅程記錄，提升旅程增益",
     TextMapContent = "累计消耗<H>8</>份旅程记录，提升旅程增益",
     TextMapId = "Event_TargetDes_1020060212"
@@ -47222,6 +47262,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅲ</> difficulty or higher",
     ContentFR = "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême III »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅢ」</>以上の<H>雪国の野獣</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'도전 Ⅲ'</> 이상 난이도의 <H>설국의 야수</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅲ」</>或以上難度的<H>雪國的野獸</>",
     TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅲ”</>或以上难度的<H>雪国的野兽</>",
     TextMapId = "Event_TargetDes_1020060301"
@@ -47229,7 +47270,8 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   Event_TargetDes_1020060302 = {
     ContentEN = "Complete Commission: Expulsion or Commission: Hedge a total of <H>10</> times on <H>Difficult Ⅰ</> difficulty or higher",
     ContentFR = "Terminer <H>10</> missions « Expulsion » ou « Précaution » en difficulté <H>« Difficile I »</> ou supérieure",
-    ContentJP = "難易度<H>「ハードⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>10</>回クリアする",
+    ContentJP = "難易度<H>「ハードⅠ」</>以上で「退治」または「サバイバル」の依頼を<H>10</>回クリアする",
+    ContentKR = "<H>'어려움 Ⅰ'</> 이상 난이도에서 '격퇴' 또는 '생존' 의뢰 <H>10</>회 완료",
     ContentTC = "在<H>「困難Ⅰ」</>或以上難度下完成<H>10</>次「驅離」或「避險」委託",
     TextMapContent = "在<H>“困难Ⅰ”</>或以上难度下完成<H>10</>次“驱离”或“避险”委托",
     TextMapId = "Event_TargetDes_1020060302"
@@ -47238,6 +47280,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Obtain <H>3</> <H>Level 3</> gems of any type",
     ContentFR = "Obtenir <H>3</> gemmes de <H>niveau 3</> de n’importe quel type",
     ContentJP = "任意の<H>Lv.3</>の宝石を<H>3</>個獲得する",
+    ContentKR = "임의의 <H>Lv.3</> 보석 <H>3</>개 획득",
     ContentTC = "獲得<H>3</>顆任意<H>三級</>寶石",
     TextMapContent = "获得<H>3</>颗任意<H>三级</>宝石",
     TextMapId = "Event_TargetDes_1020060303"
@@ -47246,6 +47289,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Reach Transcendence Level <H>75</>",
     ContentFR = "Atteindre le niveau de transcendance <H>75</>",
     ContentJP = "昇華レベルがLv.<H>75</>に到達する",
+    ContentKR = "승화 레벨 Lv.<H>75</> 달성",
     ContentTC = "升華等級達到<H>75</>級",
     TextMapContent = "升华等级达到<H>75</>级",
     TextMapId = "Event_TargetDes_1020060304"
@@ -47254,6 +47298,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat <H>The Eclosioner</> in the Nocturnal Labyrinth on <H>Extreme Ⅱ</> difficulty or higher",
     ContentFR = "Vaincre <H>L’Éclose</> dans la Faille cauchemardesque en difficulté <H>« Extrême II »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅡ」</>以上の<H>羽化せし者</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'도전 Ⅱ'</> 이상 난이도의 <H>우화를 이룬 자</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅱ」</>或以上難度的<H>羽化者</>",
     TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅱ”</>或以上难度的<H>羽化者</>",
     TextMapId = "Event_TargetDes_1020060305"
@@ -47262,6 +47307,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Have <H>7</> pieces of <H>Golden</>-tier or higher Transcendence Gear equipped at the same time",
     ContentFR = "Équiper simultanément <H>7</> équipements transcendants <H>légendaires</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備を同時に<H>7</>個装着する",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 <H>7</>개 동시 장착",
     ContentTC = "同時裝備<H>7</>件<H>金色</>或以上品質的升華裝備",
     TextMapContent = "同时装备<H>7</>件<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060306"
@@ -47270,6 +47316,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Upgrade <H>5</> pieces of Transcendence Gear to <H>Masterworking</> Level <H>5</>",
     ContentFR = "Perfectionner <H>5</> équipements transcendants jusqu’au <H>niveau 5</>",
     ContentJP = "昇華装備<H>5</>個を<H>精鍛</>でLv.<H>5</>まで強化する",
+    ContentKR = "승화 장비 <H>5</>개를 Lv.<H>5</>까지 <H>재련</>",
     ContentTC = "將<H>5</>件升華裝備<H>精鍛</>至<H>5</>級",
     TextMapContent = "将<H>5</>件升华装备<H>精锻</>至<H>5</>级",
     TextMapId = "Event_TargetDes_1020060307"
@@ -47278,6 +47325,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Temper <H>Golden</>-tier or higher Transcendence Gear a total of <H>2</> times",
     ContentFR = "Effectuer <H>2</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に<H>2</>回焼き入れを行う",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 담금질 <H>2</>회",
     ContentTC = "淬鍊<H>2</>次<H>金色</>或以上品質的升華裝備",
     TextMapContent = "淬炼<H>2</>次<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060308"
@@ -47286,6 +47334,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Enchant <H>Golden</>-tier or higher Transcendence Gear a total of <H>4</> times",
     ContentFR = "Effectuer <H>4</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に<H>4</>回エンチャントを行う",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 마법 부여 <H>4</>회",
     ContentTC = "附魔<H>4</>次<H>金色</>或以上品質的升華裝備",
     TextMapContent = "附魔<H>4</>次<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060309"
@@ -47294,6 +47343,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Socket <H>6</> gems at <H>Level 2</> or above into <H>Golden</>-tier or higher Transcendence Gear",
     ContentFR = "Sertir <H>6</> gemmes de <H>niveau 2</> ou supérieur sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に、<H>Lv.2</>以上の宝石を<H>6</>個装着する",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비에 <H>Lv.2</> 이상의 보석 <H>6</>개 장착",
     ContentTC = "為<H>金色</>及以上品質的升華裝備鑲嵌<H>6</>顆<H>二級</>或以上等級的寶石",
     TextMapContent = "为<H>金色</>及以上品质的升华装备镶嵌<H>6</>颗<H>二级</>或以上等级的宝石",
     TextMapId = "Event_TargetDes_1020060310"
@@ -47302,6 +47352,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Clear Stage <H>100</> of the Realm of Plenty",
     ContentFR = "Terminer l’étage <H>100</> de la Faille d’abondance",
     ContentJP = "「豊穣の迷境」の<H>100</>層をクリアする",
+    ContentKR = "'풍요의 아공간' <H>100</>층 클리어",
     ContentTC = "通關「豐饒的迷境」<H>100</>層",
     TextMapContent = "通关“丰饶的迷境”<H>100</>层",
     TextMapId = "Event_TargetDes_1020060311"
@@ -47310,6 +47361,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Clear Stage <H>100</> of the Realm of Glory",
     ContentFR = "Terminer l’étage <H>100</> de la Faille de gloire",
     ContentJP = "「栄光の迷境」の<H>100</>層をクリアする",
+    ContentKR = "'영광의 아공간' <H>100</>층 클리어",
     ContentTC = "通關「榮耀的迷境」<H>100</>層",
     TextMapContent = "通关“荣耀的迷境”<H>100</>层",
     TextMapId = "Event_TargetDes_1020060312"
@@ -47318,6 +47370,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Consume a total of <H>12</> Journey Logs to enhance Journey Buffs",
     ContentFR = "Consommer <H>12</> Carnets de voyage pour améliorer le Bonus de voyage",
     ContentJP = "旅の記録を累計<H>12</>個消費し、旅路強化をアップする",
+    ContentKR = "여정 기록을 누적 <H>12</>개 소모해 여정 버프 강화",
     ContentTC = "累計消耗<H>12</>份旅程記錄，提升旅程增益",
     TextMapContent = "累计消耗<H>12</>份旅程记录，提升旅程增益",
     TextMapId = "Event_TargetDes_1020060313"
@@ -47326,6 +47379,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Clear Stage <H>120</> of the Realm of Glory",
     ContentFR = "Terminer l’étage <H>120</> de la Faille de gloire",
     ContentJP = "「栄光の迷境」の<H>120</>層をクリアする",
+    ContentKR = "'영광의 아공간' <H>120</>층 클리어",
     ContentTC = "通關「榮耀的迷境」<H>120</>層",
     TextMapContent = "通关“荣耀的迷境”<H>120</>层",
     TextMapId = "Event_TargetDes_1020060401"
@@ -47333,7 +47387,8 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   Event_TargetDes_1020060402 = {
     ContentEN = "Complete Commission: Expulsion or Commission: Hedge a total of <H>10</> times on <H>Extreme Ⅳ</> difficulty or higher",
     ContentFR = "Terminer <H>10</> missions « Expulsion » ou « Précaution » en difficulté <H>« Extrême IV »</> ou supérieure",
-    ContentJP = "難易度<H>「チャレンジⅣ」</>以上で「駆逐」または「サバイバル」の依頼を<H>10</>回クリアする",
+    ContentJP = "難易度<H>「チャレンジⅣ」</>以上で「退治」または「サバイバル」の依頼を<H>10</>回クリアする",
+    ContentKR = "<H>'도전 Ⅳ'</> 이상 난이도에서 '격퇴' 또는 '생존' 의뢰 <H>10</>회 완료",
     ContentTC = "在<H>「挑戰Ⅳ」</>或以上難度下完成<H>10</>次「驅離」或「避險」委託",
     TextMapContent = "在<H>“挑战Ⅳ”</>或以上难度下完成<H>10</>次“驱离”或“避险”委托",
     TextMapId = "Event_TargetDes_1020060402"
@@ -47342,6 +47397,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Obtain <H>1</> <H>Level 4</> gem of any type",
     ContentFR = "Obtenir <H>1</> gemme de <H>niveau 4</> de n’importe quel type",
     ContentJP = "任意の<H>Lv.4</>の宝石を<H>1</>個獲得する",
+    ContentKR = "임의의 <H>Lv.4</> 보석 <H>1</>개 획득",
     ContentTC = "獲得<H>1</>顆任意<H>四級</>寶石",
     TextMapContent = "获得<H>1</>颗任意<H>四级</>宝石",
     TextMapId = "Event_TargetDes_1020060403"
@@ -47350,6 +47406,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Reach Transcendence Level <H>85</>",
     ContentFR = "Atteindre le niveau de transcendance <H>85</>",
     ContentJP = "昇華レベルがLv.<H>85</>に到達する",
+    ContentKR = "승화 레벨 Lv.<H>85</> 달성",
     ContentTC = "升華等級達到<H>85</>級",
     TextMapContent = "升华等级达到<H>85</>级",
     TextMapId = "Event_TargetDes_1020060404"
@@ -47358,6 +47415,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat the <H>Cryptid</> in the Nocturnal Labyrinth on <H>Extreme Ⅴ</> difficulty or higher",
     ContentFR = "Vaincre le <H>Monstre mystérieux</> dans la Faille cauchemardesque en difficulté <H>« Extrême V »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅤ」</>以上の<H>謎の怪物</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'도전 Ⅴ'</> 이상 난이도의 <H>신비한 괴물</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅴ」</>或以上難度的<H>神秘怪物</>",
     TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅴ”</>或以上难度的<H>神秘怪物</>",
     TextMapId = "Event_TargetDes_1020060405"
@@ -47366,6 +47424,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat <H>\"Judgement\" Mother Bunny</> in the Nocturnal Labyrinth on <H>Extreme Ⅴ</> difficulty or higher",
     ContentFR = "Vaincre <H>« Le Jugement » Maman Lapin</> dans la Faille cauchemardesque en difficulté <H>« Extrême V »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅤ」</>以上の<H>「審判」ウサギママ</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'도전 Ⅴ'</> 이상 난이도의 <H>「심판」 엄마 토끼</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅴ」</>或以上難度的<H>「審判」兔媽媽</>",
     TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅴ”</>或以上难度的<H>「审判」兔妈妈</>",
     TextMapId = "Event_TargetDes_1020060406"
@@ -47374,6 +47433,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Equip <H>1</> piece of <H>Dark Golden</>-tier Transcendence Gear",
     ContentFR = "Équiper <H>1</> équipement transcendant <H>mythique</>",
     ContentJP = "<H>ミシック</>レアリティの昇華装備を<H>1</>個装着する",
+    ContentKR = "<H>앤티크 골드</> 등급의 승화 장비 <H>1</>개 장착",
     ContentTC = "裝備<H>1</>件<H>暗金</>品質的升華裝備",
     TextMapContent = "装备<H>1</>件<H>暗金</>品质的升华装备",
     TextMapId = "Event_TargetDes_1020060407"
@@ -47382,6 +47442,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Temper <H>Golden</>-tier or higher Transcendence Gear a total of <H>3</> times",
     ContentFR = "Effectuer <H>3</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に<H>3</>回焼き入れを行う",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 담금질 <H>3</>회",
     ContentTC = "淬鍊<H>3</>次<H>金色</>或以上品質的升華裝備",
     TextMapContent = "淬炼<H>3</>次<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060408"
@@ -47390,6 +47451,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Enchant <H>Golden</>-tier or higher Transcendence Gear a total of <H>6</> times",
     ContentFR = "Effectuer <H>6</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に<H>6</>回エンチャントを行う",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 마법 부여 <H>6</>회",
     ContentTC = "附魔<H>6</>次<H>金色</>或以上品質的升華裝備",
     TextMapContent = "附魔<H>6</>次<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060409"
@@ -47398,6 +47460,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Clear Stage <H>130</> of the Realm of Glory",
     ContentFR = "Terminer l’étage <H>130</> de la Faille de gloire",
     ContentJP = "「栄光の迷境」の<H>130</>層をクリアする",
+    ContentKR = "'영광의 아공간' <H>130</>층 클리어",
     ContentTC = "通關「榮耀的迷境」<H>130</>層",
     TextMapContent = "通关“荣耀的迷境”<H>130</>层",
     TextMapId = "Event_TargetDes_1020060501"
@@ -47405,7 +47468,8 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   Event_TargetDes_1020060502 = {
     ContentEN = "Complete Commission: Expulsion or Commission: Hedge a total of <H>50</> times on <H>Extreme Ⅵ</> difficulty or higher",
     ContentFR = "Terminer <H>50</> missions « Expulsion » ou « Précaution » en difficulté <H>« Extrême VI »</> ou supérieure",
-    ContentJP = "難易度<H>「チャレンジⅥ」</>以上で「駆逐」または「サバイバル」の依頼を<H>50</>回クリアする",
+    ContentJP = "難易度<H>「チャレンジⅥ」</>以上で「退治」または「サバイバル」の依頼を<H>50</>回クリアする",
+    ContentKR = "<H>'도전 Ⅵ'</> 이상 난이도에서 '격퇴' 또는 '생존' 의뢰 <H>50</>회 완료",
     ContentTC = "在<H>「挑戰Ⅵ」</>或以上難度下完成<H>50</>次「驅離」或「避險」委託",
     TextMapContent = "在<H>“挑战Ⅵ”</>或以上难度下完成<H>50</>次“驱离”或“避险”委托",
     TextMapId = "Event_TargetDes_1020060502"
@@ -47414,6 +47478,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Obtain <H>1</> <H>Level 5</> gem of any type",
     ContentFR = "Obtenir <H>1</> gemme de <H>niveau 5</>",
     ContentJP = "<H>Lv.5</>の宝石を<H>1</>個獲得する",
+    ContentKR = "<H>Lv.5</> 보석 <H>1</>개 획득",
     ContentTC = "獲得<H>1</>顆任意<H>五級</>寶石",
     TextMapContent = "获得<H>1</>颗<H>五级</>宝石",
     TextMapId = "Event_TargetDes_1020060503"
@@ -47422,15 +47487,17 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Defeat <H>Sibylle</> in the Nocturnal Labyrinth on <H>Extreme Ⅷ</> difficulty or higher",
     ContentFR = "Vaincre <H>Sibylle</> dans la Faille cauchemardesque en difficulté <H>« Extrême VIII »</> ou supérieure",
     ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅧ」</>以上の<H>シビル</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'도전 Ⅷ'</> 이상 난이도의 <H>시빌라</> 처치",
     ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅷ」</>或以上難度的<H>西比爾</>",
     TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅷ”</>或以上难度的<H>西比尔</>",
     TextMapId = "Event_TargetDes_1020060504"
   },
   Event_TargetDes_1020060505 = {
-    ContentEN = "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅸ</> difficulty or higher",
-    ContentFR = "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême IX »</> ou supérieure",
-    ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅨ」</>以上の<H>雪国の野獣</>を倒す",
-    ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅸ」</>或以上難度的<H>雪國的野獸</>",
+    ContentEN = "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅷ</> difficulty or higher",
+    ContentFR = "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême VIII »</> ou supérieure",
+    ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅧ」</>以上の<H>雪国の野獣</>を倒す",
+    ContentKR = "악몽의 아공간에서 <H>'도전 Ⅷ'</> 이상 난이도의 <H>설국의 야수</> 처치",
+    ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅷ」</>或以上難度的<H>雪國的野獸</>",
     TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅷ”</>或以上难度的<H>雪国的野兽</>",
     TextMapId = "Event_TargetDes_1020060505"
   },
@@ -47438,6 +47505,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Socket gems at <H>Level 4</> or above into <H>Blue</>-tier or higher Transcendence Gear a total of <H>10</> times",
     ContentFR = "Effectuer <H>10</> sertissages avec des gemmes de <H>niveau 4</> ou supérieur sur de l’équipement transcendant <H>rare</> ou de rareté supérieure",
     ContentJP = "<H>レア</>以上の昇華装備に、<H>Lv.4</>以上の宝石を<H>10</>回装着する",
+    ContentKR = "<H>파란색</> 이상 등급의 승화 장비에 <H>Lv.4</> 이상의 보석 <H>10</>회 장착",
     ContentTC = "為<H>藍色</>及以上品質的升華裝備鑲嵌<H>10</>次<H>四級</>或以上等級的寶石",
     TextMapContent = "为<H>蓝色</>及以上品质的升华装备镶嵌<H>10</>次<H>四级</>或以上等级的宝石",
     TextMapId = "Event_TargetDes_1020060506"
@@ -47446,6 +47514,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Temper <H>Golden</>-tier or higher Transcendence Gear a total of <H>4</> times",
     ContentFR = "Effectuer <H>4</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に<H>4</>回焼き入れを行う",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 담금질 <H>4</>회",
     ContentTC = "淬鍊<H>4</>次<H>金色</>或以上品質的升華裝備",
     TextMapContent = "淬炼<H>4</>次<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060507"
@@ -47454,6 +47523,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Enchant <H>Golden</>-tier or higher Transcendence Gear a total of <H>8</> times",
     ContentFR = "Effectuer <H>8</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備に<H>8</>回エンチャントを行う",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 마법 부여 <H>8</>회",
     ContentTC = "附魔<H>8</>次<H>金色</>或以上品質的升華裝備",
     TextMapContent = "附魔<H>8</>次<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060508"
@@ -47462,6 +47532,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Disassemble <H>200</> pieces of <H>Golden</>-tier or higher Transcendence Gear",
     ContentFR = "Démanteler <H>200</> équipements transcendants <H>légendaires</> ou de rareté supérieure",
     ContentJP = "<H>エピック</>以上の昇華装備を<H>200</>個分解する",
+    ContentKR = "<H>금색</> 이상 등급의 승화 장비 <H>200</>개 분해",
     ContentTC = "分解<H>200</>件<H>金色</>或以上品質的升華裝備",
     TextMapContent = "分解<H>200</>件<H>金色</>或以上品质的升华装备",
     TextMapId = "Event_TargetDes_1020060509"
@@ -47470,6 +47541,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Reach Transcendence Level <H>100</>",
     ContentFR = "Atteindre le niveau de transcendance <H>100</>",
     ContentJP = "昇華レベルがLv.<H>100</>に到達する",
+    ContentKR = "승화 레벨 Lv.<H>100</> 달성",
     ContentTC = "升華等級達到<H>100</>級",
     TextMapContent = "升华等级达到<H>100</>级",
     TextMapId = "Event_TargetDes_1020060510"
@@ -48612,6 +48684,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "A Star for the Moon",
     ContentFR = "Vœux aux astres",
     ContentJP = "星月奇譚",
+    ContentKR = "별 헤는 달밤에",
     ContentTC = "摘星祈月",
     TextMapContent = "摘星祈月",
     TextMapId = "Event_Title_10302105"
@@ -48638,6 +48711,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Vibrant Strokes",
     ContentFR = "Fresques chatoyantes",
     ContentJP = "彩りの絵とき",
+    ContentKR = "수려한 화폭",
     ContentTC = "華彩圖記",
     TextMapContent = "华彩图记",
     TextMapId = "Event_Title_10302404"
@@ -48826,7 +48900,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentEN = "Consuming ammo grants the same number of [Mark 1] stacks. Multiple copies of this effect do not stack. Dealing Ranged Weapon DMG consumes all [Mark 1] stacks to deal additional AoE damage, with the number of hits equal to the number of stacks consumed. This damage scales with Ranged Weapon ATK.",
     ContentFR = "Chaque munition consommée confère un nombre de cumuls de [Marque 1] égal au nombre de munitions consommées (non cumulable). Lorsque vous infligez des DGT d’arme à distance, tous les cumuls de [Marque 1] sont consommés et infligent des dégâts de zone un nombre de fois égal au nombre de cumuls consommés. Ces dégâts augmentent en fonction de l’ATQ de l’arme à distance.",
     ContentJP = "予備弾を消費した時、消費した予備弾数と同じスタック数の[シジル・1]を獲得する（累積不可）。遠隔武器ダメージを与えた時、[シジル・1]のスタック数をすべて消費し、消費したスタック数の回数分、範囲ダメージを与える。このダメージは遠隔武器攻撃力が高いほどアップする。",
-    ContentKR = "탄약 소모 시 소모한 탄약 수량과 같은 중첩수의 [인장·1]을 획득한다(누적 불가). 원거리 무기로 대미지를 입힐 때, [인장·1]의 모든 중첩 단계를 소모하고, 소모한 중첩수만큼 범위 대미지를 입힌다. 원거리 무기의 공격력이 상승하면 해당 대미지도 상승한다.",
+    ContentKR = "탄환 소모 시 소모한 탄환 수량과 같은 중첩수의 [인장·1]을 획득한다(누적 불가). 원거리 무기로 대미지를 입힐 때, [인장·1]의 모든 중첩 단계를 소모하고, 소모한 중첩수만큼 범위 대미지를 입힌다. 원거리 무기의 공격력이 상승하면 해당 대미지도 상승한다.",
     ContentTC = "消耗備彈時，獲得層數等於消耗備彈數的[印記·1]（不可累計）。造成遠端武器傷害時，消耗全部層數的[印記·1]，並造成等於消耗層數次數的範圍傷害，該傷害隨遠端武器攻擊力提高而提高。",
     TextMapContent = "消耗备弹时，获得层数等于消耗备弹数的[印记·1]（不可累计）。造成远程武器伤害时，消耗全部层数的[印记·1]，并造成等于消耗层数次数的范围伤害，该伤害随远程武器攻击力提高而提高。",
     TextMapId = "Event_WV_CiTiaoDes_02"
@@ -51718,12 +51792,12 @@ The transferred [Electric Charge] retains its remaining duration, allowing the e
     TextMapId = "GRADEUP_4103_02"
   },
   GRADEUP_4103_03 = {
-    ContentEN = "[Surge Strike] Level +2; [Vortex Shot] Level +1.",
-    ContentFR = "[Tir fulgurant] niveau +2 ; [Tir vortex] niveau +1.",
-    ContentJP = "[バースト射撃]のLv.+2、[渦流狙撃]のLv.+1。",
-    ContentKR = "[전광 일격] 레벨+2, [와전류 저격] 레벨+1.",
-    ContentTC = "[迸發射擊]等級+2，[渦流狙擊]等級+1。",
-    TextMapContent = "[迸发射击]等级+2，[涡流狙击]等级+1。",
+    ContentEN = "[Surge Strike] Level +2; [Electro Coordination] Level +1.",
+    ContentFR = "[Tir fulgurant] niveau +2 ; [Synergie électrique] niveau +1.",
+    ContentJP = "[バースト射撃]のLv.+2、[電能連携]のLv.+1。",
+    ContentKR = "[전광 일격] 레벨+2, [에너지 시너지] 레벨+1.",
+    ContentTC = "[迸發射擊]等級+2，[電能協同]等級+1。",
+    TextMapContent = "[迸发射击]等级+2，[电能协同]等级+1。",
     TextMapId = "GRADEUP_4103_03"
   },
   GRADEUP_4103_04 = {
@@ -51736,12 +51810,12 @@ The transferred [Electric Charge] retains its remaining duration, allowing the e
     TextMapId = "GRADEUP_4103_04"
   },
   GRADEUP_4103_05 = {
-    ContentEN = "[Electro Coordination] Level +2; [Vortex Shot] Level +1.",
-    ContentFR = "[Synergie électrique] niveau +2 ; [Tir vortex] niveau +1.",
-    ContentJP = "[電能連携]のLv.+2、[渦流狙撃]のLv.+1。",
-    ContentKR = "[에너지 시너지] 레벨+2, [와전류 저격] 레벨+1.",
-    ContentTC = "[電能協同]等級+2，[渦流狙擊]等級+1。",
-    TextMapContent = "[电能协同]等级+2，[涡流狙击]等级+1。",
+    ContentEN = "[Vortex Shot] Level +2; [Electro Coordination] Level +1.",
+    ContentFR = "[Tir vortex] niveau +2 ; [Synergie électrique] niveau +1.",
+    ContentJP = "[渦流狙撃]のLv.+2、[電能連携]のLv.+1。",
+    ContentKR = "[와전류 저격] 레벨+2, [에너지 시너지] 레벨+1.",
+    ContentTC = "[渦流狙擊]等級+2，[電能協同]等級+1。",
+    TextMapContent = "[涡流狙击]等级+2，[电能协同]等级+1。",
     TextMapId = "GRADEUP_4103_05"
   },
   GRADEUP_4103_06 = {
@@ -58160,7 +58234,7 @@ Current Guild Level Cap: Lv. 10]],
     TextMapId = "Join_Team"
   },
   Kajia_Observe_enterstation = {
-    ContentEN = "Fence at the Entrance",
+    ContentEN = "Barrier at the Entrance",
     ContentFR = "Barrière à l’entrée de la pièce",
     ContentJP = "部屋の入口の柵",
     ContentKR = "방 입구 로프 차단봉",
@@ -59778,22 +59852,47 @@ Current Guild Level Cap: Lv. 10]],
     TextMapId = "MAINUIGUIDE_TITLE_Saiqi_2"
   },
   MAINUIGUIDE_TITLE_SeasonAbyss = {
+    ContentEN = "Helix Labyrinth",
+    ContentFR = "Faille en spirale",
+    ContentJP = "螺旋の迷境",
+    ContentKR = "나선의 아공간",
+    ContentTC = "螺旋迷境",
     TextMapContent = "螺旋迷境",
     TextMapId = "MAINUIGUIDE_TITLE_SeasonAbyss"
   },
   MAINUIGUIDE_TITLE_SeasonBagEquipment = {
-    TextMapContent = "赛季背包与装备",
+    ContentEN = "Inventory & Equipment",
+    ContentFR = "Inventaire et équipement",
+    ContentJP = "バックパックと装備",
+    ContentKR = "가방과 장비",
+    ContentTC = "背包與裝備",
+    TextMapContent = "背包与装备",
     TextMapId = "MAINUIGUIDE_TITLE_SeasonBagEquipment"
   },
   MAINUIGUIDE_TITLE_SeasonBoss = {
+    ContentEN = "Nocturnal Labyrinth",
+    ContentFR = "Faille cauchemardesque",
+    ContentJP = "悪夢の迷境",
+    ContentKR = "악몽의 아공간",
+    ContentTC = "夢魘迷境",
     TextMapContent = "梦魇迷境",
     TextMapId = "MAINUIGUIDE_TITLE_SeasonBoss"
   },
   MAINUIGUIDE_TITLE_SeasonQuest = {
+    ContentEN = "Journey Quests",
+    ContentFR = "Quêtes de voyage",
+    ContentJP = "旅路クエスト",
+    ContentKR = "여정 퀘스트",
+    ContentTC = "旅程任務",
     TextMapContent = "旅程任务",
     TextMapId = "MAINUIGUIDE_TITLE_SeasonQuest"
   },
   MAINUIGUIDE_TITLE_SeasonTalent = {
+    ContentEN = "Transcendence Talents",
+    ContentFR = "Talents de transcendance",
+    ContentJP = "昇華天賦",
+    ContentKR = "승화 특성",
+    ContentTC = "升華天賦",
     TextMapContent = "升华天赋",
     TextMapId = "MAINUIGUIDE_TITLE_SeasonTalent"
   },
@@ -71060,21 +71159,21 @@ Each weapon can be assigned to only 1 Combat Partner.]],
     TextMapId = "Message_Guide_ChangeColor_1_Pad"
   },
   Message_Guide_ChangeColor_2 = {
-    ContentEN = "Select <H>Skin</>",
-    ContentFR = "Sélectionner <H>Cosmétique</>.",
-    ContentJP = "<H>スキン</>をクリックしてください。",
-    ContentKR = "<H>코스튬</>을 클릭하세요.",
-    ContentTC = "點擊<H>形象</>",
-    TextMapContent = "点击<H>形象</>",
+    ContentEN = "Select <H>Cosmetics</>",
+    ContentFR = "Sélectionner <H>Apparence</>.",
+    ContentJP = "<H>外見</>をクリックしてください。",
+    ContentKR = "<H>외형</>을 클릭하세요.",
+    ContentTC = "點擊<H>外觀</>",
+    TextMapContent = "点击<H>外观</>",
     TextMapId = "Message_Guide_ChangeColor_2"
   },
   Message_Guide_ChangeColor_2_Pad = {
-    ContentEN = "Press to enter the <H>Skin</> screen",
-    ContentFR = "Appuyer pour ouvrir l’onglet <H>Cosmétique</>",
-    ContentJP = "タップして、<H>スキン</>を開いてください。",
-    ContentKR = "버튼을 눌러 <H>코스튬</> 화면으로 들어가세요.",
-    ContentTC = "按下進入<H>形象</>",
-    TextMapContent = "按下进入<H>形象</>",
+    ContentEN = "Press to enter the <H>Cosmetics</> screen",
+    ContentFR = "Appuyer pour ouvrir l’onglet <H>Apparence</>",
+    ContentJP = "タップして、<H>外見</>を開いてください。",
+    ContentKR = "버튼을 눌러 <H>외형</> 화면으로 들어가세요.",
+    ContentTC = "按下進入<H>外觀</>",
+    TextMapContent = "按下进入<H>外观</>",
     TextMapId = "Message_Guide_ChangeColor_2_Pad"
   },
   Message_Guide_ChangeColor_3 = {
@@ -77679,7 +77778,7 @@ They can leave Landmines behind to disrupt enemies while escaping hunt.]],
     TextMapId = "Mon_DesDetail_8006001"
   },
   Mon_DesDetail_8007001 = {
-    ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a violin. Its lilting music once flowed beneath the monastery's pristine white dome, bringing comfort and peace to those tormented in their sleep. That music has now become a shrill nightmare, as if intent on piercing that hollow illusion.",
+    ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a violin. Its lilting music once flowed beneath the convent's pristine white dome, bringing comfort and peace to those tormented in their sleep. That music has now become a shrill nightmare, as if intent on piercing that hollow illusion.",
     ContentFR = "Cauchemar venu du plus profond de la mémoire de quelqu’un, dont la forme évoque un violon. Sa douce mélodie résonnait jadis sous les voûtes immaculées du monastère, apportant réconfort et sérénité à ceux prisonniers de leurs cauchemars. Aujourd’hui, elle s’est muée en un cauchemar strident, comme si elle cherchait à transpercer cette illusion mensongère.",
     ContentJP = "誰かの記憶の奥底から生まれた、ヴァイオリンのような姿の悪夢。かつてその悠々たる調べは修道院の白いドームの下に流れ、悪夢に囚われた人々に慰めと安らぎをもたらした。今やそれは鋭い悪夢へと変わり、虚ろな幻想を突き破ろうとしているかのようだ。",
     ContentKR = "누군가의 기억 깊은 곳에서 비롯된, 바이올린을 닮은 악몽. 한때 수도원의 새하얀 돔 아래 울려 퍼지며 악몽에 시달리는 이들에게 위안과 평온을 안겨 주던 선율은 이제 날카로운 악몽으로 변해, 금방이라도 허상을 깨뜨릴 것만 같다.",
@@ -90460,6 +90559,11 @@ Defeat 120 enemies: Damage dealt by summons +500%.]],
     TextMapId = "Pack_Des_MainChar_General_5"
   },
   Pack_Des_MainChar_General_6 = {
+    ContentEN = "Contains The Pale Reaper skins of Starlit theme.",
+    ContentFR = "Contient une apparence {性别:du Faucheur Pâle|de la Faucheuse Pâle} sur le thème Lueur astrale.",
+    ContentJP = "蒼白の死神の「スターライト」テーマ外見を獲得できます。",
+    ContentKR = "창백한 사신의 별빛 테마 코스튬을 획득할 수 있다.",
+    ContentTC = "可獲得蒼白死神的星芒主題形象。",
     TextMapContent = "可获得苍白死神的星芒主题形象。",
     TextMapId = "Pack_Des_MainChar_General_6"
   },
@@ -90872,14 +90976,29 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
     TextMapId = "Pack_Desc_PopupPack1"
   },
   Pack_Desc_PopupPack10 = {
+    ContentEN = "Already performed 60 Weaves in [Frightful Grins]",
+    ContentFR = "Débloqué après 60 Évocations dans « Nuit du sourire macabre »",
+    ContentJP = "【怪笑の宵】で60回探求済み",
+    ContentKR = "[섬뜩한 웃음의 밤]에서 탐색 60회 완료",
+    ContentTC = "已在【詭笑驚魂夜】尋覓60次",
     TextMapContent = "已在【诡笑惊魂夜】寻觅60次",
     TextMapId = "Pack_Desc_PopupPack10"
   },
   Pack_Desc_PopupPack11 = {
+    ContentEN = "Already performed 120 Weaves in [Frightful Grins]",
+    ContentFR = "Débloqué après 120 Évocations dans « Nuit du sourire macabre »",
+    ContentJP = "【怪笑の宵】で120回探求済み",
+    ContentKR = "[섬뜩한 웃음의 밤]에서 탐색 120회 완료",
+    ContentTC = "已在【詭笑驚魂夜】尋覓120次",
     TextMapContent = "已在【诡笑惊魂夜】寻觅120次",
     TextMapId = "Pack_Desc_PopupPack11"
   },
   Pack_Desc_PopupPack12 = {
+    ContentEN = "Already performed 180 Weaves in [Frightful Grins]",
+    ContentFR = "Débloqué après 180 Évocations dans « Nuit du sourire macabre »",
+    ContentJP = "【怪笑の宵】で180回探求済み",
+    ContentKR = "[섬뜩한 웃음의 밤]에서 탐색 180회 완료",
+    ContentTC = "已在【詭笑驚魂夜】尋覓180次",
     TextMapContent = "已在【诡笑惊魂夜】寻觅180次",
     TextMapId = "Pack_Desc_PopupPack12"
   },
@@ -91958,6 +92077,7 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
     ContentEN = "Steamwhistle Myriad Support Chest Ⅰ",
     ContentFR = "Coffret de soutien de Myriade – Sifflet I",
     ContentJP = "汽笛の万華支援ボックス・Ⅰ",
+    ContentKR = "기적 소리 광채 지원 패키지 Ⅰ",
     ContentTC = "汽笛萬華支援禮箱·一",
     TextMapContent = "汽笛万华支援礼箱·一",
     TextMapId = "Pack_Name_18_WhistleKaleidoscopeSupportGiftBox1"
@@ -91966,6 +92086,7 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
     ContentEN = "Steamwhistle Myriad Support Chest Ⅱ",
     ContentFR = "Coffret de soutien de Myriade – Sifflet II",
     ContentJP = "汽笛の万華支援ボックス・Ⅱ",
+    ContentKR = "기적 소리 광채 지원 패키지 Ⅱ",
     ContentTC = "汽笛萬華支援禮箱·二",
     TextMapContent = "汽笛万华支援礼箱·二",
     TextMapId = "Pack_Name_18_WhistleKaleidoscopeSupportGiftBox2"
@@ -91974,6 +92095,7 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
     ContentEN = "Steamwhistle Myriad Support Chest Ⅲ",
     ContentFR = "Coffret de soutien de Myriade – Sifflet III",
     ContentJP = "汽笛の万華支援ボックス・Ⅲ",
+    ContentKR = "기적 소리 광채 지원 패키지 Ⅲ",
     ContentTC = "汽笛萬華支援禮箱·三",
     TextMapContent = "汽笛万华支援礼箱·三",
     TextMapId = "Pack_Name_18_WhistleKaleidoscopeSupportGiftBox3"
@@ -92719,10 +92841,20 @@ The pack may contain:
     TextMapId = "Pack_Name_MainChar_General_1"
   },
   Pack_Name_MainChar_General_181 = {
+    ContentEN = "Phoxhunter Skin Chest - Starlit",
+    ContentFR = "Coffret d’apparence du Chasseur de Phoxène – Lueur astrale",
+    ContentJP = "月狩り人外見ボックス・スターライト",
+    ContentKR = "월석 사냥꾼 코스튬 패키지·별빛",
+    ContentTC = "狩月人形象禮箱·星芒",
     TextMapContent = "狩月人形象礼箱·星芒",
     TextMapId = "Pack_Name_MainChar_General_181"
   },
   Pack_Name_MainChar_General_182 = {
+    ContentEN = "Pale Reaper Skin Selection – Starlit",
+    ContentFR = "Coffret d’apparence du Faucheur Pâle – Lueur astrale",
+    ContentJP = "蒼白の死神外見ボックス・スターライト",
+    ContentKR = "창백한 사신 코스튬 패키지·별빛",
+    ContentTC = "蒼白死神形象禮箱·星芒",
     TextMapContent = "苍白死神形象礼箱·星芒",
     TextMapId = "Pack_Name_MainChar_General_182"
   },
@@ -99865,6 +99997,11 @@ The pack may contain:
     TextMapId = "PhantomTalk_3202_Chest"
   },
   PhantomTalk_3203_Chest = {
+    ContentEN = "Ooh, a treasure chest! Hehe, don't mind if I do~",
+    ContentFR = "Un coffre ? Hé hé, alors je ne vais pas me gêner~",
+    ContentJP = "宝箱があるの？ふふっ、それじゃ遠慮なくいただいちゃおう～",
+    ContentKR = "보물 상자잖아? 히히, 이건 사양할 수 없지~",
+    ContentTC = "有寶箱？嘻嘻，那我就不客氣了～",
     TextMapContent = "有宝箱？嘻嘻，那我就不客气了～",
     TextMapId = "PhantomTalk_3203_Chest"
   },
@@ -116824,15 +116961,17 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
     ContentEN = "A Hydro character's Summons ignore part of the target's DEF when dealing damage.",
     ContentFR = "Lorsque les invocations des personnages Hydro infligent des dégâts, elles ignorent une partie de la DÉF de la cible.",
     ContentJP = "水属性キャラクターの召喚ユニットがダメージを与える際、対象の防御を一部無視する。",
+    ContentKR = "물 속성 캐릭터의 소환물이 대미지를 입힐 때, 대상의 방어력을 일부 무시한다.",
     ContentTC = "水屬性角色的召喚物造成傷害時，無視目標部分防禦。",
     TextMapContent = "水属性角色的召唤物造成伤害时，无视目标部分防御。",
     TextMapId = "RESOURCE_DESC_7001003"
   },
   RESOURCE_DESC_7001004 = {
-    ContentEN = "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Vulnerability to the target for a limited time.",
-    ContentFR = "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont une chance d’appliquer une Faiblesse Pyro à la cible pendant un certain temps.",
-    ContentJP = "火属性キャラクターがスキルダメージを与えると、一定の確率で対象に火耐性ダウンを付加する。一定時間持続する。",
-    ContentTC = "火屬性角色造成技能傷害時，概率為目標附加火弱，持續一段時間。",
+    ContentEN = "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Weakness (increased Pyro DMG taken) to the target for a limited time.",
+    ContentFR = "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont une chance d’appliquer une Faiblesse Pyro (Dégâts Pyro reçus augmentés) à la cible pendant un certain temps.",
+    ContentJP = "火属性キャラクターがスキルダメージを与えた時、確率で対象に火属性弱点を付与する（受ける火属性ダメージが増加）。一定時間持続する。",
+    ContentKR = "불 속성 캐릭터가 스킬 대미지를 입힐 때, 일정 확률로 대상에게 불 속성 약점(받는 불 속성 대미지 상승)을 부여한다. 일정 시간 지속.",
+    ContentTC = "火屬性角色造成技能傷害時，概率為目標附加火屬性弱點（受到的火屬性傷害提升），持續一段時間。",
     TextMapContent = "火属性角色造成技能伤害时，概率为目标附加火属性弱点（受到的火属性伤害提升），持续一段时间。",
     TextMapId = "RESOURCE_DESC_7001004"
   },
@@ -116840,6 +116979,7 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
     ContentEN = "Anemo characters gain a Weapon DMG bonus equal to a percentage of their Overflow Intensity.",
     ContentFR = "Les DGT d’arme des personnages Anémo augmentent d’une valeur correspondant à un certain pourcentage de leur Puissance de Surabondance.",
     ContentJP = "風属性キャラクターの武器与ダメージが、チャージ威力の一定割合分アップする。",
+    ContentKR = "바람 속성 캐릭터가 입히는 무기 대미지가 상승하며, 상승 수치는 오버차지 위력의 일정 비율이다.",
     ContentTC = "風屬性角色造成的武器傷害提高，數值為充盈威力的一定比例。",
     TextMapContent = "风属性角色造成的武器伤害提高，数值为充盈威力的一定比例。",
     TextMapId = "RESOURCE_DESC_7001005"
@@ -116848,6 +116988,7 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
     ContentEN = "When an Electro character deals Skill DMG, they have a chance to deal that damage again.",
     ContentFR = "Lorsque les personnages Électro infligent des Dégâts de compétence, ils ont une chance de répéter ces dégâts.",
     ContentJP = "雷属性キャラクターがスキルダメージを与えると、一定の確率でそのダメージがもう一度発生する。",
+    ContentKR = "번개 속성 캐릭터가 스킬 대미지를 입힐 때, 일정 확률로 해당 대미지가 한 번 더 발생한다.",
     ContentTC = "雷屬性角色造成技能傷害時，概率重複此次傷害。",
     TextMapContent = "雷属性角色造成技能伤害时，概率重复此次伤害。",
     TextMapId = "RESOURCE_DESC_7001006"
@@ -116856,6 +116997,7 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
     ContentEN = "When a Lumino character triggers Element Disruption, their Skill DMG increases for a limited time.",
     ContentFR = "Lorsqu’un personnage Lumino déclenche un Désordre, ses Dégâts de compétence augmentent pendant un certain temps.",
     ContentJP = "光属性キャラクターが乱調を発動すると、スキル与ダメージがアップする。一定時間持続する。",
+    ContentKR = "빛 속성 캐릭터가 혼돈을 발동한 후, 입히는 스킬 대미지가 상승한다. 일정 시간 지속.",
     ContentTC = "光屬性角色觸發紊亂後，造成的技能傷害提高，持續一段時間。",
     TextMapContent = "光属性角色触发紊乱后，造成的技能伤害提高，持续一段时间。",
     TextMapId = "RESOURCE_DESC_7001007"
@@ -116864,6 +117006,7 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
     ContentEN = "When an Umbro character deals Weapon DMG, they have a chance to gain Additional Damage of any element for a limited time. This effect stacks up to 10 times per element.",
     ContentFR = "Lorsque les personnages Umbro infligent des DGT d’arme, ils ont une chance d’obtenir 1 cumul de Dégâts supplémentaires d’un attribut aléatoire pendant un certain temps, jusqu’à 10 cumuls par attribut.",
     ContentJP = "闇属性キャラクターが武器ダメージを与えると、一定の確率でランダムな属性の追撃ダメージを獲得する。一定時間持続し、各属性の追撃ダメージは最大10回まで重ねがけできる。",
+    ContentKR = "어둠 속성 캐릭터가 무기 대미지를 입힐 때, 일정 확률로 무작위 속성의 추가 대미지를 획득한다. 일정 시간 지속. 속성별 추가 대미지 최대 10회 중첩.",
     ContentTC = "暗屬性角色造成武器傷害時，概率獲得任意屬性追傷，持續一段時間，每種屬性追傷最多可疊加10次。",
     TextMapContent = "暗属性角色造成武器伤害时，概率获得任意属性追伤，持续一段时间，每种属性追伤最多可叠加10次。",
     TextMapId = "RESOURCE_DESC_7001008"
@@ -116875,6 +117018,7 @@ When socketed into a Chestguard or Boots: +12% Max HP.
 When socketed into Earrings, a Necklace or a Ring: +15% Overflow Intensity.]],
     ContentFR = "Casque ou gants : ATQ Pyro +1 %.\nPlastron ou bottes : PV max +12 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +15 %.",
     ContentJP = "兜または手袋に装着時、火属性攻撃 +1%。\n胸当てまたは靴に装着時、最大HP +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +15%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 불 속성 공격 +1%.\n흉갑 또는 장화에 보석 장착 시 최대 HP +12%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 오버차지 위력 +15%.",
     ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大生命 +12%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +15%。",
     TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +1%。\n镶嵌于护胸或靴子时，最大生命 +12%。\n镶嵌于耳环、项链或戒指时，充盈威力 +15%。",
     TextMapId = "RESOURCE_DESC_7001101"
@@ -116886,6 +117030,7 @@ When socketed into a Chestguard or Boots: +24% Max HP.
 When socketed into Earrings, a Necklace or a Ring: +30% Overflow Intensity.]],
     ContentFR = "Casque ou gants : ATQ Pyro +2 %.\nPlastron ou bottes : PV max +24 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +30 %.",
     ContentJP = "兜または手袋に装着時、火属性攻撃 +2%。\n胸当てまたは靴に装着時、最大HP +24%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +30%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 불 속성 공격 +2%.\n흉갑 또는 장화에 보석 장착 시 최대 HP +24%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 오버차지 위력 +30%.",
     ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大生命 +24%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +30%。",
     TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +2%。\n镶嵌于护胸或靴子时，最大生命 +24%。\n镶嵌于耳环、项链或戒指时，充盈威力 +30%。",
     TextMapId = "RESOURCE_DESC_7001102"
@@ -116897,6 +117042,7 @@ When socketed into a Chestguard or Boots: +36% Max HP.
 When socketed into Earrings, a Necklace or a Ring: +45% Overflow Intensity.]],
     ContentFR = "Casque ou gants : ATQ Pyro +3 %.\nPlastron ou bottes : PV max +36 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +45 %.",
     ContentJP = "兜または手袋に装着時、火属性攻撃 +3%。\n胸当てまたは靴に装着時、最大HP +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +45%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 불 속성 공격 +3%.\n흉갑 또는 장화에 보석 장착 시 최대 HP +36%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 오버차지 위력 +45%.",
     ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大生命 +36%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +45%。",
     TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +3%。\n镶嵌于护胸或靴子时，最大生命 +36%。\n镶嵌于耳环、项链或戒指时，充盈威力 +45%。",
     TextMapId = "RESOURCE_DESC_7001103"
@@ -116908,6 +117054,7 @@ When socketed into a Chestguard or Boots: +48% Max HP.
 When socketed into Earrings, a Necklace or a Ring: +60% Overflow Intensity.]],
     ContentFR = "Casque ou gants : ATQ Pyro +4 %.\nPlastron ou bottes : PV max +48 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +60 %.",
     ContentJP = "兜または手袋に装着時、火属性攻撃 +4%。\n胸当てまたは靴に装着時、最大HP +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +60%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 불 속성 공격 +4%.\n흉갑 또는 장화에 보석 장착 시 최대 HP +48%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 오버차지 위력 +60%.",
     ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大生命 +48%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +60%。",
     TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +4%。\n镶嵌于护胸或靴子时，最大生命 +48%。\n镶嵌于耳环、项链或戒指时，充盈威力 +60%。",
     TextMapId = "RESOURCE_DESC_7001104"
@@ -116919,6 +117066,7 @@ When socketed into a Chestguard or Boots: +60% Max HP.
 When socketed into Earrings, a Necklace or a Ring: +75% Overflow Intensity.]],
     ContentFR = "Casque ou gants : ATQ Pyro +5 %.\nPlastron ou bottes : PV max +60 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +75 %.",
     ContentJP = "兜または手袋に装着時、火属性攻撃 +5%。\n胸当てまたは靴に装着時、最大HP +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +75%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 불 속성 공격 +5%.\n흉갑 또는 장화에 보석 장착 시 최대 HP +60%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 오버차지 위력 +75%.",
     ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大生命 +60%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +75%。",
     TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +5%。\n镶嵌于护胸或靴子时，最大生命 +60%。\n镶嵌于耳环、项链或戒指时，充盈威力 +75%。",
     TextMapId = "RESOURCE_DESC_7001105"
@@ -116930,6 +117078,7 @@ When socketed into a Chestguard or Boots: +12 HP Restoration per second.
 When socketed into Earrings, a Necklace or a Ring: +5% Summon DMG.]],
     ContentFR = "Casque ou gants : ATQ Hydro +1 %.\nPlastron ou bottes : Régénération de PV +12.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +5 %.",
     ContentJP = "兜または手袋に装着時、水属性攻撃 +1%。\n胸当てまたは靴に装着時、毎秒HP回復 +12。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +5%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 물 속성 공격 +1%.\n흉갑 또는 장화에 보석 장착 시 초당 HP 회복 +12.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 소환물 대미지 +5%.",
     ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，每秒生命回復 +12。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +5%。",
     TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +1%。\n镶嵌于护胸或靴子时，每秒生命回复 +12。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +5%。",
     TextMapId = "RESOURCE_DESC_7001201"
@@ -116941,6 +117090,7 @@ When socketed into a Chestguard or Boots: +24 HP Restoration per second.
 When socketed into Earrings, a Necklace or a Ring: +10% Summon DMG.]],
     ContentFR = "Casque ou gants : ATQ Hydro +2 %.\nPlastron ou bottes : Régénération de PV +24.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +10 %.",
     ContentJP = "兜または手袋に装着時、水属性攻撃 +2%。\n胸当てまたは靴に装着時、毎秒HP回復 +24。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +10%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 물 속성 공격 +2%.\n흉갑 또는 장화에 보석 장착 시 초당 HP 회복 +24.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 소환물 대미지 +10%.",
     ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，每秒生命回復 +24。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +10%。",
     TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +2%。\n镶嵌于护胸或靴子时，每秒生命回复 +24。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +10%。",
     TextMapId = "RESOURCE_DESC_7001202"
@@ -116952,6 +117102,7 @@ When socketed into a Chestguard or Boots: +36 HP Restoration per second.
 When socketed into Earrings, a Necklace or a Ring: +15% Summon DMG.]],
     ContentFR = "Casque ou gants : ATQ Hydro +3 %.\nPlastron ou bottes : Régénération de PV +36.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +15 %.",
     ContentJP = "兜または手袋に装着時、水属性攻撃 +3%。\n胸当てまたは靴に装着時、毎秒HP回復 +36。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +15%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 물 속성 공격 +3%.\n흉갑 또는 장화에 보석 장착 시 초당 HP 회복 +36.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 소환물 대미지 +15%.",
     ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，每秒生命回復 +36。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +15%。",
     TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +3%。\n镶嵌于护胸或靴子时，每秒生命回复 +36。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +15%。",
     TextMapId = "RESOURCE_DESC_7001203"
@@ -116963,6 +117114,7 @@ When socketed into a Chestguard or Boots: +48 HP Restoration per second.
 When socketed into Earrings, a Necklace or a Ring: +20% Summon DMG.]],
     ContentFR = "Casque ou gants : ATQ Hydro +4 %.\nPlastron ou bottes : Régénération de PV +48.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +20 %.",
     ContentJP = "兜または手袋に装着時、水属性攻撃 +4%。\n胸当てまたは靴に装着時、毎秒HP回復 +48。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +20%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 물 속성 공격 +4%.\n흉갑 또는 장화에 보석 장착 시 초당 HP 회복 +48.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 소환물 대미지 +20%.",
     ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，每秒生命回復 +48。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +20%。",
     TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +4%。\n镶嵌于护胸或靴子时，每秒生命回复 +48。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +20%。",
     TextMapId = "RESOURCE_DESC_7001204"
@@ -116974,6 +117126,7 @@ When socketed into a Chestguard or Boots: +60 HP Restoration per second.
 When socketed into Earrings, a Necklace or a Ring: +25% Summon DMG.]],
     ContentFR = "Casque ou gants : ATQ Hydro +5 %.\nPlastron ou bottes : Régénération de PV +60.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +25 %.",
     ContentJP = "兜または手袋に装着時、水属性攻撃 +5%。\n胸当てまたは靴に装着時、毎秒HP回復 +60。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +25%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 물 속성 공격 +5%.\n흉갑 또는 장화에 보석 장착 시 초당 HP 회복 +60.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 소환물 대미지 +25%.",
     ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，每秒生命回復 +60。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +25%。",
     TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +5%。\n镶嵌于护胸或靴子时，每秒生命回复 +60。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +25%。",
     TextMapId = "RESOURCE_DESC_7001205"
@@ -116985,6 +117138,7 @@ When socketed into a Chestguard or Boots: +1 Natural Sanity Recovery Rate.
 When socketed into Earrings, a Necklace or a Ring: +5% Ranged Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Anémo +1 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +1.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +5 %.",
     ContentJP = "兜または手袋に装着時、風属性攻撃 +1%。\n胸当てまたは靴に装着時、SP自然回復速度 +1。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +5%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 바람 속성 공격 +1%.\n흉갑 또는 장화에 보석 장착 시 정신력 자동 회복 속도 +1.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 원거리 무기 대미지 +5%.",
     ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +1。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +5%。",
     TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +1%。\n镶嵌于护胸或靴子时，神智自然回复速度 +1。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +5%。",
     TextMapId = "RESOURCE_DESC_7001301"
@@ -116996,6 +117150,7 @@ When socketed into a Chestguard or Boots: +2 Natural Sanity Recovery Rate.
 When socketed into Earrings, a Necklace or a Ring: +10% Ranged Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Anémo +2 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +2.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +10 %.",
     ContentJP = "兜または手袋に装着時、風属性攻撃 +2%。\n胸当てまたは靴に装着時、SP自然回復速度 +2。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +10%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 바람 속성 공격 +2%.\n흉갑 또는 장화에 보석 장착 시 정신력 자동 회복 속도 +2.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 원거리 무기 대미지 +10%.",
     ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +2。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +10%。",
     TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +2%。\n镶嵌于护胸或靴子时，神智自然回复速度 +2。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +10%。",
     TextMapId = "RESOURCE_DESC_7001302"
@@ -117007,6 +117162,7 @@ When socketed into a Chestguard or Boots: +3 Natural Sanity Recovery Rate.
 When socketed into Earrings, a Necklace or a Ring: +15% Ranged Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Anémo +3 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +3.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +15 %.",
     ContentJP = "兜または手袋に装着時、風属性攻撃 +3%。\n胸当てまたは靴に装着時、SP自然回復速度 +3。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +15%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 바람 속성 공격 +3%.\n흉갑 또는 장화에 보석 장착 시 정신력 자동 회복 속도 +3.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 원거리 무기 대미지 +15%.",
     ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +3。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +15%。",
     TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +3%。\n镶嵌于护胸或靴子时，神智自然回复速度 +3。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +15%。",
     TextMapId = "RESOURCE_DESC_7001303"
@@ -117018,6 +117174,7 @@ When socketed into a Chestguard or Boots: +4 Natural Sanity Recovery Rate.
 When socketed into Earrings, a Necklace or a Ring: +20% Ranged Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Anémo +4 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +4.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +20 %.",
     ContentJP = "兜または手袋に装着時、風属性攻撃 +4%。\n胸当てまたは靴に装着時、SP自然回復速度 +4。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +20%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 바람 속성 공격 +4%.\n흉갑 또는 장화에 보석 장착 시 정신력 자동 회복 속도 +4.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 원거리 무기 대미지 +20%.",
     ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +4。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +20%。",
     TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +4%。\n镶嵌于护胸或靴子时，神智自然回复速度 +4。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +20%。",
     TextMapId = "RESOURCE_DESC_7001304"
@@ -117029,6 +117186,7 @@ When socketed into a Chestguard or Boots: +5 Natural Sanity Recovery Rate.
 When socketed into Earrings, a Necklace or a Ring: +25% Ranged Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Anémo +5 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +5.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +25 %.",
     ContentJP = "兜または手袋に装着時、風属性攻撃 +5%。\n胸当てまたは靴に装着時、SP自然回復速度 +5。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +25%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 바람 속성 공격 +5%.\n흉갑 또는 장화에 보석 장착 시 정신력 자동 회복 속도 +5.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 원거리 무기 대미지 +25%.",
     ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +5。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +25%。",
     TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +5%。\n镶嵌于护胸或靴子时，神智自然回复速度 +5。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +25%。",
     TextMapId = "RESOURCE_DESC_7001305"
@@ -117040,6 +117198,7 @@ When socketed into a Chestguard or Boots: +12% Max Shield.
 When socketed into Earrings, a Necklace or a Ring: +5% Skill DMG.]],
     ContentFR = "Casque ou gants : ATQ Électro +1 %.\nPlastron ou bottes : Bouclier max +12 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +5 %.",
     ContentJP = "兜または手袋に装着時、雷属性攻撃 +1%。\n胸当てまたは靴に装着時、最大シールド +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +5%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 번개 속성 공격 +1%.\n흉갑 또는 장화에 보석 장착 시 최대 실드 +12%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 대미지 +5%.",
     ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大護盾 +12%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +5%。",
     TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +1%。\n镶嵌于护胸或靴子时，最大护盾 +12%。\n镶嵌于耳环、项链或戒指时，技能伤害 +5%。",
     TextMapId = "RESOURCE_DESC_7001401"
@@ -117051,6 +117210,7 @@ When socketed into a Chestguard or Boots: +24% Max Shield.
 When socketed into Earrings, a Necklace or a Ring: +10% Skill DMG.]],
     ContentFR = "Casque ou gants : ATQ Électro +2 %.\nPlastron ou bottes : Bouclier max +24 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +10 %.",
     ContentJP = "兜または手袋に装着時、雷属性攻撃 +2%。\n胸当てまたは靴に装着時、最大シールド +24%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +10%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 번개 속성 공격 +2%.\n흉갑 또는 장화에 보석 장착 시 최대 실드 +24%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 대미지 +10%.",
     ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大護盾 +24%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +10%。",
     TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +2%。\n镶嵌于护胸或靴子时，最大护盾 +24%。\n镶嵌于耳环、项链或戒指时，技能伤害 +10%。",
     TextMapId = "RESOURCE_DESC_7001402"
@@ -117062,6 +117222,7 @@ When socketed into a Chestguard or Boots: +36% Max Shield.
 When socketed into Earrings, a Necklace or a Ring: +15% Skill DMG.]],
     ContentFR = "Casque ou gants : ATQ Électro +3 %.\nPlastron ou bottes : Bouclier max +36 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +15 %.",
     ContentJP = "兜または手袋に装着時、雷属性攻撃 +3%。\n胸当てまたは靴に装着時、最大シールド +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +15%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 번개 속성 공격 +3%.\n흉갑 또는 장화에 보석 장착 시 최대 실드 +36%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 대미지 +15%.",
     ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大護盾 +36%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +15%。",
     TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +3%。\n镶嵌于护胸或靴子时，最大护盾 +36%。\n镶嵌于耳环、项链或戒指时，技能伤害 +15%。",
     TextMapId = "RESOURCE_DESC_7001403"
@@ -117073,6 +117234,7 @@ When socketed into a Chestguard or Boots: +48% Max Shield.
 When socketed into Earrings, a Necklace or a Ring: +20% Skill DMG.]],
     ContentFR = "Casque ou gants : ATQ Électro +4 %.\nPlastron ou bottes : Bouclier max +48 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +20 %.",
     ContentJP = "兜または手袋に装着時、雷属性攻撃 +4%。\n胸当てまたは靴に装着時、最大シールド +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +20%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 번개 속성 공격 +4%.\n흉갑 또는 장화에 보석 장착 시 최대 실드 +48%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 대미지 +20%.",
     ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大護盾 +48%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +20%。",
     TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +4%。\n镶嵌于护胸或靴子时，最大护盾 +48%。\n镶嵌于耳环、项链或戒指时，技能伤害 +20%。",
     TextMapId = "RESOURCE_DESC_7001404"
@@ -117084,6 +117246,7 @@ When socketed into a Chestguard or Boots: +60% Max Shield.
 When socketed into Earrings, a Necklace or a Ring: +25% Skill DMG.]],
     ContentFR = "Casque ou gants : ATQ Électro +5 %.\nPlastron ou bottes : Bouclier max +60 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +25 %.",
     ContentJP = "兜または手袋に装着時、雷属性攻撃 +5%。\n胸当てまたは靴に装着時、最大シールド +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +25%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 번개 속성 공격 +5%.\n흉갑 또는 장화에 보석 장착 시 최대 실드 +60%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 대미지 +25%.",
     ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大護盾 +60%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +25%。",
     TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +5%。\n镶嵌于护胸或靴子时，最大护盾 +60%。\n镶嵌于耳环、项链或戒指时，技能伤害 +25%。",
     TextMapId = "RESOURCE_DESC_7001405"
@@ -117095,6 +117258,7 @@ When socketed into a Chestguard or Boots: +12% DEF.
 When socketed into Earrings, a Necklace or a Ring: +8% Skill Intensity.]],
     ContentFR = "Casque ou gants : ATQ Lumino +1 %.\nPlastron ou bottes : DÉF +12 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +8 %.",
     ContentJP = "兜または手袋に装着時、光属性攻撃 +1%。\n胸当てまたは靴に装着時、防御 +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +8%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 빛 속성 공격 +1%.\n흉갑 또는 장화에 보석 장착 시 방어 +12%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 위력 +8%.",
     ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，防禦 +12%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +8%。",
     TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +1%。\n镶嵌于护胸或靴子时，防御 +12%。\n镶嵌于耳环、项链或戒指时，技能威力 +8%。",
     TextMapId = "RESOURCE_DESC_7001501"
@@ -117106,6 +117270,7 @@ When socketed into a Chestguard or Boots: +24% DEF.
 When socketed into Earrings, a Necklace or a Ring: +16% Skill Intensity.]],
     ContentFR = "Casque ou gants : ATQ Lumino +2 %.\nPlastron ou bottes : DÉF +24 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +16 %.",
     ContentJP = "兜または手袋に装着時、光属性攻撃 +2%。\n 胸当てまたは靴に装着時、防御 +24%。\n 耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +16%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 빛 속성 공격 +2%.\n흉갑 또는 장화에 보석 장착 시 방어 +24%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 위력 +16%.",
     ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，防禦 +24%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +16%。",
     TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +2%。\n镶嵌于护胸或靴子时，防御 +24%。\n镶嵌于耳环、项链或戒指时，技能威力 +16%。",
     TextMapId = "RESOURCE_DESC_7001502"
@@ -117117,6 +117282,7 @@ When socketed into a Chestguard or Boots: +36% DEF.
 When socketed into Earrings, a Necklace or a Ring: +24% Skill Intensity.]],
     ContentFR = "Casque ou gants : ATQ Lumino +3 %.\nPlastron ou bottes : DÉF +36 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +24 %.",
     ContentJP = "兜または手袋に装着時、光属性攻撃 +3%。\n胸当てまたは靴に装着時、防御 +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +24%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 빛 속성 공격 +3%.\n흉갑 또는 장화에 보석 장착 시 방어 +36%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 위력 +24%.",
     ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，防禦 +36%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +24%。",
     TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +3%。\n镶嵌于护胸或靴子时，防御 +36%。\n镶嵌于耳环、项链或戒指时，技能威力 +24%。",
     TextMapId = "RESOURCE_DESC_7001503"
@@ -117128,6 +117294,7 @@ When socketed into a Chestguard or Boots: +48% DEF.
 When socketed into Earrings, a Necklace or a Ring: +32% Skill Intensity.]],
     ContentFR = "Casque ou gants : ATQ Lumino +4 %.\nPlastron ou bottes : DÉF +48 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +32 %.",
     ContentJP = "兜または手袋に装着時、光属性攻撃 +4%。\n胸当てまたは靴に装着時、防御 +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +32%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 빛 속성 공격 +4%.\n흉갑 또는 장화에 보석 장착 시 방어 +48%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 위력 +32%.",
     ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，防禦 +48%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +32%。",
     TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +4%。\n镶嵌于护胸或靴子时，防御 +48%。\n镶嵌于耳环、项链或戒指时，技能威力 +32%。",
     TextMapId = "RESOURCE_DESC_7001504"
@@ -117139,6 +117306,7 @@ When socketed into a Chestguard or Boots: +60% DEF.
 When socketed into Earrings, a Necklace or a Ring: +40% Skill Intensity.]],
     ContentFR = "Casque ou gants : ATQ Lumino +5 %.\nPlastron ou bottes : DÉF +60 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +40 %.",
     ContentJP = "兜または手袋に装着時、光属性攻撃 +5%。\n胸当てまたは靴に装着時、防御 +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +40%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 빛 속성 공격 +5%.\n흉갑 또는 장화에 보석 장착 시 방어 +60%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 스킬 위력 +40%.",
     ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，防禦 +60%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +40%。",
     TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +5%。\n镶嵌于护胸或靴子时，防御 +60%。\n镶嵌于耳环、项链或戒指时，技能威力 +40%。",
     TextMapId = "RESOURCE_DESC_7001505"
@@ -117150,6 +117318,7 @@ When socketed into a Chestguard or Boots: +12% Max Sanity.
 When socketed into Earrings, a Necklace or a Ring: +5% Melee Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Umbro +1 %.\nPlastron ou bottes : Lucidité max +12 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +5 %.",
     ContentJP = "兜または手袋に装着時、闇属性攻撃 +1%。\n胸当てまたは靴に装着時、最大SP +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +5%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 어둠 속성 공격 +1%.\n흉갑 또는 장화에 보석 장착 시 최대 정신력 +12%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 근접 무기 대미지 +5%.",
     ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大神智 +12%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +5%。",
     TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +1%。\n镶嵌于护胸或靴子时，最大神智 +12%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +5%。",
     TextMapId = "RESOURCE_DESC_7001601"
@@ -117161,6 +117330,7 @@ When socketed into a Chestguard or Boots: +24% Max Sanity.
 When socketed into Earrings, a Necklace or a Ring: +10% Melee Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Umbro +2 %.\nPlastron ou bottes : Lucidité max +24 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +10 %.",
     ContentJP = "兜または手袋に装着時、闇属性攻撃 +2%。\n胸当てまたは靴に装着時、最大SP +24%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +10%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 어둠 속성 공격 +2%.\n흉갑 또는 장화에 보석 장착 시 최대 정신력 +24%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 근접 무기 대미지 +10%.",
     ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大神智 +24%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +10%。",
     TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +2%。\n镶嵌于护胸或靴子时，最大神智 +24%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +10%。",
     TextMapId = "RESOURCE_DESC_7001602"
@@ -117172,6 +117342,7 @@ When socketed into a Chestguard or Boots: +36% Max Sanity.
 When socketed into Earrings, a Necklace or a Ring: +15% Melee Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Umbro +3 %.\nPlastron ou bottes : Lucidité max +36 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +15 %.",
     ContentJP = "兜または手袋に装着時、闇属性攻撃 +3%。\n胸当てまたは靴に装着時、最大SP +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +15%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 어둠 속성 공격 +3%.\n흉갑 또는 장화에 보석 장착 시 최대 정신력 +36%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 근접 무기 대미지 +15%.",
     ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大神智 +36%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +15%。",
     TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +3%。\n镶嵌于护胸或靴子时，最大神智 +36%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +15%。",
     TextMapId = "RESOURCE_DESC_7001603"
@@ -117183,6 +117354,7 @@ When socketed into a Chestguard or Boots: +48% Max Sanity.
 When socketed into Earrings, a Necklace or a Ring: +20% Melee Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Umbro +4 %.\nPlastron ou bottes : Lucidité max +48 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +20 %.",
     ContentJP = "兜または手袋に装着時、闇属性攻撃 +4%。\n胸当てまたは靴に装着時、最大SP +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +20%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 어둠 속성 공격 +4%.\n흉갑 또는 장화에 보석 장착 시 최대 정신력 +48%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 근접 무기 대미지 +20%.",
     ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大神智 +48%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +20%。",
     TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +4%。\n镶嵌于护胸或靴子时，最大神智 +48%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +20%。",
     TextMapId = "RESOURCE_DESC_7001604"
@@ -117194,6 +117366,7 @@ When socketed into a Chestguard or Boots: +60% Max Sanity.
 When socketed into Earrings, a Necklace or a Ring: +25% Melee Weapon DMG.]],
     ContentFR = "Casque ou gants : ATQ Umbro +5 %.\nPlastron ou bottes : Lucidité max +60 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +25 %.",
     ContentJP = "兜または手袋に装着時、闇属性攻撃 +5%。\n胸当てまたは靴に装着時、最大SP +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +25%。",
+    ContentKR = "헬멧 또는 장갑에 보석 장착 시 어둠 속성 공격 +5%.\n흉갑 또는 장화에 보석 장착 시 최대 정신력 +60%.\n귀걸이, 목걸이 또는 반지에 보석 장착 시 근접 무기 대미지 +25%.",
     ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大神智 +60%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +25%。",
     TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +5%。\n镶嵌于护胸或靴子时，最大神智 +60%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +25%。",
     TextMapId = "RESOURCE_DESC_7001605"
@@ -117569,6 +117742,7 @@ Can be used to enter Abyssal Commissions.]],
     ContentEN = "Offers a discounted price on Headpiece and Bodypiece from \"Where the Whistle Calls\" and past versions.",
     ContentFR = "Permet d’acheter à prix réduit des accessoires de tête et de corps issus de « Pour qui retentit le sifflet ? » ainsi que des versions précédentes.",
     ContentJP = "この券を所持していると、「汽笛は誰のために鳴る」および過去のバージョンのアクセサリー（ヘッド）とボディ装飾をお得な価格で購入できます。",
+    ContentKR = "쿠폰 보유 시 할인된 가격으로 '누구를 위하여 기적은 울리나' 및 이전 버전의 머리 장식과 몸 장식을 구매할 수 있다.",
     ContentTC = "持有此券，即可以優惠的價格，購買「汽笛為誰而鳴」及過往版本的頭部裝飾與軀體裝飾。",
     TextMapContent = "持有此券，即可以优惠的价格，购买“汽笛为谁而鸣”及过往版本的头部装饰与躯体装饰。",
     TextMapId = "RESOURCE_DESC_VOUCHER_120009"
@@ -117610,12 +117784,12 @@ Can be used to enter Abyssal Commissions.]],
     TextMapId = "RESOURCE_DESC_VOUCHER_5"
   },
   RESOURCE_DESC_VOUCHER_6 = {
-    ContentEN = "Offers a discounted price on weapon skins from the Verdant Finale series.",
-    ContentFR = "Permet d’acheter à prix réduit des apparences d’armes de la série « Chant du Firmament ».",
+    ContentEN = "Spend 1280 Phoxene Plumules to save 300",
+    ContentFR = "Réduction de 300 Gemmes de Phoxène pour tout achat d’au moins 1 280 Gemmes de Phoxène",
     ContentJP = "1280月ノ核以上の商品が300月ノ核引きになる",
-    ContentKR = "쿠폰 보유 시 할인된 가격으로 푸른 하늘의 노래 시리즈 무기 코스튬을 구매할 수 있다.",
-    ContentTC = "持有此券，即可以優惠的價格，購買碧霄吟系列的武器形象。",
-    TextMapContent = "持有此券，即可以优惠的价格，购买碧霄吟系列的武器形象。",
+    ContentKR = "월석의 싹x1280 이상 상품 구매 시 월석의 싹x300 할인",
+    ContentTC = "商品滿1280月石晶胚減300月石晶胚",
+    TextMapContent = "商品满1280月石晶胚减300月石晶胚",
     TextMapId = "RESOURCE_DESC_VOUCHER_6"
   },
   RESOURCE_DESC_WEAPONPIECE = {
@@ -118494,10 +118668,11 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapId = "RESOURCE_FUNCTION_DYE"
   },
   RESOURCE_FUNCTION_EQUIP_PREVIEW = {
-    ContentEN = "Transcendence Gear",
-    ContentFR = "Équipement transcendant",
-    ContentJP = "昇華装備",
-    ContentTC = "升華裝備",
+    ContentEN = "Random Transcendence Gear",
+    ContentFR = "Équipement transcendant aléatoire",
+    ContentJP = "ランダム昇華装備",
+    ContentKR = "랜덤 승화 장비",
+    ContentTC = "隨機升華裝備",
     TextMapContent = "随机升华装备",
     TextMapId = "RESOURCE_FUNCTION_EQUIP_PREVIEW"
   },
@@ -118937,6 +119112,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Source: Purchase from the Material Exchange shop",
     ContentFR = "Disponible dans la boutique d’échange de matériaux",
     ContentJP = "素材交換ショップで購入",
+    ContentKR = "재료 교환 상점에서 구매",
     ContentTC = "材料兌換商店中購買",
     TextMapContent = "材料兑换商店中购买",
     TextMapId = "RESOURCE_FUNCTION_SEASONGEM"
@@ -118945,6 +119121,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Source: Disassembling gems",
     ContentFR = "S’obtient en démantelant des gemmes",
     ContentJP = "宝石を分解すると獲得できる",
+    ContentKR = "보석 분해로 획득",
     ContentTC = "可透過分解寶石獲得",
     TextMapContent = "可通过分解宝石获得",
     TextMapId = "RESOURCE_FUNCTION_SEASONGEM0"
@@ -119016,6 +119193,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Dark Golden-tier Transcendence Gear",
     ContentFR = "Équipement transcendant mythique",
     ContentJP = "ミシック昇華装備",
+    ContentKR = "앤티크 골드 승화 장비",
     ContentTC = "暗金升華裝備",
     TextMapContent = "暗金升华装备",
     TextMapId = "RESOURCE_FUNCTION_UNIEQUIP_PREVIEW"
@@ -120480,7 +120658,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
   },
   RESOURCE_NAME_110015 = {
     ContentEN = "Glimmer Character Skin Selection – Fleeting Traces",
-    ContentFR = "Coffret d’apparence (Sélection) – En fuite",
+    ContentFR = "Coffret de sélection d’apparence – En fuite",
     ContentJP = "歳月のスキン選択ボックス・青き日々",
     ContentKR = "세월 선택 코스튬 패키지·청춘",
     ContentTC = "流年自選形象禮箱·匆匆",
@@ -120489,7 +120667,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
   },
   RESOURCE_NAME_110016 = {
     ContentEN = "Glimmer Character Skin Selection – Frosty",
-    ContentFR = "Coffret d’apparence (Sélection) – Hivernal",
+    ContentFR = "Coffret de sélection d’apparence – Hivernal",
     ContentJP = "歳月のスキン選択ボックス・冬の日",
     ContentKR = "세월 선택 코스튬 패키지·겨울",
     ContentTC = "流年自選形象禮箱·冬日",
@@ -121229,6 +121407,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Where the Whistle Calls Coupon",
     ContentFR = "Bon du Sifflet",
     ContentJP = "汽笛は誰のために鳴る割引券",
+    ContentKR = "누구를 위하여 기적은 울리나 쿠폰",
     ContentTC = "汽笛為誰而鳴代金券",
     TextMapContent = "汽笛为谁而鸣代金券",
     TextMapId = "RESOURCE_NAME_120009"
@@ -128923,11 +129102,17 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Gem Fragment",
     ContentFR = "Fragment de gemme",
     ContentJP = "宝石の欠片",
+    ContentKR = "보석 조각",
     ContentTC = "寶石碎片",
     TextMapContent = "宝石碎片",
     TextMapId = "RESOURCE_NAME_7001001"
   },
   RESOURCE_NAME_7001002 = {
+    ContentEN = "Transcendence Gear",
+    ContentFR = "Équipement transcendant",
+    ContentJP = "昇華装備",
+    ContentKR = "승화 장비",
+    ContentTC = "升華裝備",
     TextMapContent = "升华装备",
     TextMapId = "RESOURCE_NAME_7001002"
   },
@@ -128935,6 +129120,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Etched Ring of the Vortex",
     ContentFR = "Anneau au vortex gravé",
     ContentJP = "渦流を刻む指輪",
+    ContentKR = "소용돌이를 새긴 반지",
     ContentTC = "蝕刻渦流之戒",
     TextMapContent = "蚀刻涡流之戒",
     TextMapId = "RESOURCE_NAME_7001003"
@@ -128943,6 +129129,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Etched Ring of the Brand",
     ContentFR = "Anneau à la marque gravée",
     ContentJP = "スティグマを刻む指輪",
+    ContentKR = "낙인을 새긴 반지",
     ContentTC = "蝕刻烙印之戒",
     TextMapContent = "蚀刻烙印之戒",
     TextMapId = "RESOURCE_NAME_7001004"
@@ -128951,6 +129138,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Etched Ring of the Tempest",
     ContentFR = "Anneau à la tempête gravée",
     ContentJP = "嵐を刻む指輪",
+    ContentKR = "폭풍을 새긴 반지",
     ContentTC = "蝕刻風暴之戒",
     TextMapContent = "蚀刻风暴之戒",
     TextMapId = "RESOURCE_NAME_7001005"
@@ -128959,6 +129147,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Etched Ring of the Roar",
     ContentFR = "Anneau au grondement gravé",
     ContentJP = "轟鳴を刻む指輪",
+    ContentKR = "굉음을 새긴 반지",
     ContentTC = "蝕刻轟鳴之戒",
     TextMapContent = "蚀刻轰鸣之戒",
     TextMapId = "RESOURCE_NAME_7001006"
@@ -128967,6 +129156,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Etched Ring of Radiance",
     ContentFR = "Anneau à l’éclat gravé",
     ContentJP = "光輝を刻む指輪",
+    ContentKR = "광휘를 새긴 반지",
     ContentTC = "蝕刻光耀之戒",
     TextMapContent = "蚀刻光耀之戒",
     TextMapId = "RESOURCE_NAME_7001007"
@@ -128975,6 +129165,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Etched Ring of Metaphor",
     ContentFR = "Anneau à la métaphore gravée",
     ContentJP = "暗喩を刻む指輪",
+    ContentKR = "은유를 새긴 반지",
     ContentTC = "蝕刻暗喻之戒",
     TextMapContent = "蚀刻暗喻之戒",
     TextMapId = "RESOURCE_NAME_7001008"
@@ -128983,6 +129174,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Ruby Ⅰ",
     ContentFR = "Rubis – Niv. 1",
     ContentJP = "Lv.1 ルビー",
+    ContentKR = "Lv.1 루비",
     ContentTC = "一級紅寶石",
     TextMapContent = "一级红宝石",
     TextMapId = "RESOURCE_NAME_7001101"
@@ -128991,6 +129183,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Ruby Ⅱ",
     ContentFR = "Rubis – Niv. 2",
     ContentJP = "Lv.2 ルビー",
+    ContentKR = "Lv.2 루비",
     ContentTC = "二級紅寶石",
     TextMapContent = "二级红宝石",
     TextMapId = "RESOURCE_NAME_7001102"
@@ -128999,6 +129192,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Ruby Ⅲ",
     ContentFR = "Rubis – Niv. 3",
     ContentJP = "Lv.3 ルビー",
+    ContentKR = "Lv.3 루비",
     ContentTC = "三級紅寶石",
     TextMapContent = "三级红宝石",
     TextMapId = "RESOURCE_NAME_7001103"
@@ -129007,6 +129201,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Ruby Ⅳ",
     ContentFR = "Rubis – Niv. 4",
     ContentJP = "Lv.4 ルビー",
+    ContentKR = "Lv.4 루비",
     ContentTC = "四級紅寶石",
     TextMapContent = "四级红宝石",
     TextMapId = "RESOURCE_NAME_7001104"
@@ -129015,6 +129210,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Ruby Ⅴ",
     ContentFR = "Rubis – Niv. 5",
     ContentJP = "Lv.5 ルビー",
+    ContentKR = "Lv.5 루비",
     ContentTC = "五級紅寶石",
     TextMapContent = "五级红宝石",
     TextMapId = "RESOURCE_NAME_7001105"
@@ -129023,6 +129219,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Sapphire Ⅰ",
     ContentFR = "Saphir – Niv. 1",
     ContentJP = "Lv.1 サファイア",
+    ContentKR = "Lv.1 사파이어",
     ContentTC = "一級藍寶石",
     TextMapContent = "一级蓝宝石",
     TextMapId = "RESOURCE_NAME_7001201"
@@ -129031,6 +129228,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Sapphire Ⅱ",
     ContentFR = "Saphir – Niv. 2",
     ContentJP = "Lv.2 サファイア",
+    ContentKR = "Lv.2 사파이어",
     ContentTC = "二級藍寶石",
     TextMapContent = "二级蓝宝石",
     TextMapId = "RESOURCE_NAME_7001202"
@@ -129039,6 +129237,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Sapphire Ⅲ",
     ContentFR = "Saphir – Niv. 3",
     ContentJP = "Lv.3 サファイア",
+    ContentKR = "Lv.3 사파이어",
     ContentTC = "三級藍寶石",
     TextMapContent = "三级蓝宝石",
     TextMapId = "RESOURCE_NAME_7001203"
@@ -129047,6 +129246,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Sapphire Ⅳ",
     ContentFR = "Saphir – Niv. 4",
     ContentJP = "Lv.4 サファイア",
+    ContentKR = "Lv.4 사파이어",
     ContentTC = "四級藍寶石",
     TextMapContent = "四级蓝宝石",
     TextMapId = "RESOURCE_NAME_7001204"
@@ -129055,6 +129255,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Sapphire Ⅴ",
     ContentFR = "Saphir – Niv. 5",
     ContentJP = "Lv.5 サファイア",
+    ContentKR = "Lv.5 사파이어",
     ContentTC = "五級藍寶石",
     TextMapContent = "五级蓝宝石",
     TextMapId = "RESOURCE_NAME_7001205"
@@ -129063,6 +129264,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Emerald Ⅰ",
     ContentFR = "Émeraude – Niv. 1",
     ContentJP = "Lv.1 エメラルド",
+    ContentKR = "Lv.1 에메랄드",
     ContentTC = "一級綠寶石",
     TextMapContent = "一级绿宝石",
     TextMapId = "RESOURCE_NAME_7001301"
@@ -129071,6 +129273,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Emerald Ⅱ",
     ContentFR = "Émeraude – Niv. 2",
     ContentJP = "Lv.2 エメラルド",
+    ContentKR = "Lv.2 에메랄드",
     ContentTC = "二級綠寶石",
     TextMapContent = "二级绿宝石",
     TextMapId = "RESOURCE_NAME_7001302"
@@ -129079,6 +129282,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Emerald Ⅲ",
     ContentFR = "Émeraude – Niv. 3",
     ContentJP = "Lv.3 エメラルド",
+    ContentKR = "Lv.3 에메랄드",
     ContentTC = "三級綠寶石",
     TextMapContent = "三级绿宝石",
     TextMapId = "RESOURCE_NAME_7001303"
@@ -129087,6 +129291,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Emerald Ⅳ",
     ContentFR = "Émeraude – Niv. 4",
     ContentJP = "Lv.4 エメラルド",
+    ContentKR = "Lv.4 에메랄드",
     ContentTC = "四級綠寶石",
     TextMapContent = "四级绿宝石",
     TextMapId = "RESOURCE_NAME_7001304"
@@ -129095,6 +129300,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Emerald Ⅴ",
     ContentFR = "Émeraude – Niv. 5",
     ContentJP = "Lv.5 エメラルド",
+    ContentKR = "Lv.5 에메랄드",
     ContentTC = "五級綠寶石",
     TextMapContent = "五级绿宝石",
     TextMapId = "RESOURCE_NAME_7001305"
@@ -129103,6 +129309,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Amethyst Ⅰ",
     ContentFR = "Améthyste – Niv. 1",
     ContentJP = "Lv.1 アメジスト",
+    ContentKR = "Lv.1 아메시스트",
     ContentTC = "一級紫寶石",
     TextMapContent = "一级紫宝石",
     TextMapId = "RESOURCE_NAME_7001401"
@@ -129111,6 +129318,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Amethyst Ⅱ",
     ContentFR = "Améthyste – Niv. 2",
     ContentJP = "Lv.2 アメジスト",
+    ContentKR = "Lv.2 아메시스트",
     ContentTC = "二級紫寶石",
     TextMapContent = "二级紫宝石",
     TextMapId = "RESOURCE_NAME_7001402"
@@ -129119,6 +129327,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Amethyst Ⅲ",
     ContentFR = "Améthyste – Niv. 3",
     ContentJP = "Lv.3 アメジスト",
+    ContentKR = "Lv.3 아메시스트",
     ContentTC = "三級紫寶石",
     TextMapContent = "三级紫宝石",
     TextMapId = "RESOURCE_NAME_7001403"
@@ -129127,6 +129336,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Amethyst Ⅳ",
     ContentFR = "Améthyste – Niv. 4",
     ContentJP = "Lv.4 アメジスト",
+    ContentKR = "Lv.4 아메시스트",
     ContentTC = "四級紫寶石",
     TextMapContent = "四级紫宝石",
     TextMapId = "RESOURCE_NAME_7001404"
@@ -129135,6 +129345,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Amethyst Ⅴ",
     ContentFR = "Améthyste – Niv. 5",
     ContentJP = "Lv.5 アメジスト",
+    ContentKR = "Lv.5 아메시스트",
     ContentTC = "五級紫寶石",
     TextMapContent = "五级紫宝石",
     TextMapId = "RESOURCE_NAME_7001405"
@@ -129143,6 +129354,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Topaz Ⅰ",
     ContentFR = "Topaze – Niv. 1",
     ContentJP = "Lv.1 トパーズ",
+    ContentKR = "Lv.1 토파즈",
     ContentTC = "一級黃寶石",
     TextMapContent = "一级黄宝石",
     TextMapId = "RESOURCE_NAME_7001501"
@@ -129151,6 +129363,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Topaz Ⅱ",
     ContentFR = "Topaze – Niv. 2",
     ContentJP = "Lv.2 トパーズ",
+    ContentKR = "Lv.2 토파즈",
     ContentTC = "二級黃寶石",
     TextMapContent = "二级黄宝石",
     TextMapId = "RESOURCE_NAME_7001502"
@@ -129159,6 +129372,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Topaz Ⅲ",
     ContentFR = "Topaze – Niv. 3",
     ContentJP = "Lv.3 トパーズ",
+    ContentKR = "Lv.3 토파즈",
     ContentTC = "三級黃寶石",
     TextMapContent = "三级黄宝石",
     TextMapId = "RESOURCE_NAME_7001503"
@@ -129167,6 +129381,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Topaz Ⅳ",
     ContentFR = "Topaze – Niv. 4",
     ContentJP = "Lv.4 トパーズ",
+    ContentKR = "Lv.4 토파즈",
     ContentTC = "四級黃寶石",
     TextMapContent = "四级黄宝石",
     TextMapId = "RESOURCE_NAME_7001504"
@@ -129175,6 +129390,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Topaz Ⅴ",
     ContentFR = "Topaze – Niv. 5",
     ContentJP = "Lv.5 トパーズ",
+    ContentKR = "Lv.5 토파즈",
     ContentTC = "五級黃寶石",
     TextMapContent = "五级黄宝石",
     TextMapId = "RESOURCE_NAME_7001505"
@@ -129183,6 +129399,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Onyx Ⅰ",
     ContentFR = "Onyx – Niv. 1",
     ContentJP = "Lv.1 オニキス",
+    ContentKR = "Lv.1 오닉스",
     ContentTC = "一級黑寶石",
     TextMapContent = "一级黑宝石",
     TextMapId = "RESOURCE_NAME_7001601"
@@ -129191,6 +129408,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Onyx Ⅱ",
     ContentFR = "Onyx – Niv. 2",
     ContentJP = "Lv.2 オニキス",
+    ContentKR = "Lv.2 오닉스",
     ContentTC = "二級黑寶石",
     TextMapContent = "二级黑宝石",
     TextMapId = "RESOURCE_NAME_7001602"
@@ -129199,6 +129417,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Onyx Ⅲ",
     ContentFR = "Onyx – Niv. 3",
     ContentJP = "Lv.3 オニキス",
+    ContentKR = "Lv.3 오닉스",
     ContentTC = "三級黑寶石",
     TextMapContent = "三级黑宝石",
     TextMapId = "RESOURCE_NAME_7001603"
@@ -129207,6 +129426,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Onyx Ⅳ",
     ContentFR = "Onyx – Niv. 4",
     ContentJP = "Lv.4 オニキス",
+    ContentKR = "Lv.4 오닉스",
     ContentTC = "四級黑寶石",
     TextMapContent = "四级黑宝石",
     TextMapId = "RESOURCE_NAME_7001604"
@@ -129215,6 +129435,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentEN = "Onyx Ⅴ",
     ContentFR = "Onyx – Niv. 5",
     ContentJP = "Lv.5 オニキス",
+    ContentKR = "Lv.5 오닉스",
     ContentTC = "五級黑寶石",
     TextMapContent = "五级黑宝石",
     TextMapId = "RESOURCE_NAME_7001605"
@@ -141861,6 +142082,7 @@ When the character applies Element Disruption matching their own element, their 
     ContentEN = "Level up characters and weapons.",
     ContentFR = "Augmenter le niveau des armes du personnage",
     ContentJP = "キャラクターと武器のレベルを上げる",
+    ContentKR = "캐릭터 무기 레벨업",
     ContentTC = "提升角色武器等級",
     TextMapContent = "提升角色武器等级",
     TextMapId = "Raid_Season_Rift_Lost_Tips1"
@@ -141869,6 +142091,7 @@ When the character applies Element Disruption matching their own element, their 
     ContentEN = "Optimize your Demon Wedge Set.",
     ContentFR = "Optimiser la configuration des Sceaux démoniaques",
     ContentJP = "魔の楔の組み合わせを見直す",
+    ContentKR = "악마의 쐐기 조합 최적화",
     ContentTC = "最佳化魔之楔搭配",
     TextMapContent = "优化魔之楔搭配",
     TextMapId = "Raid_Season_Rift_Lost_Tips2"
@@ -141877,6 +142100,7 @@ When the character applies Element Disruption matching their own element, their 
     ContentEN = "Choose characters suited to the stage effects.",
     ContentFR = "Choisir des personnages adaptés aux effets de l’étage",
     ContentJP = "ステージ効果に適したキャラクターを選ぶ",
+    ContentKR = "스테이지 효과에 적합한 캐릭터 선택하세요.",
     ContentTC = "選擇適合關卡效果的角色",
     TextMapContent = "选择适合关卡效果的角色",
     TextMapId = "Raid_Season_Rift_Lost_Tips3"
@@ -141885,6 +142109,7 @@ When the character applies Element Disruption matching their own element, their 
     ContentEN = "Get stronger Transcendence Gear.",
     ContentFR = "Obtenir de puissants équipements transcendants",
     ContentJP = "強力な昇華装備を獲得する",
+    ContentKR = "강력한 승화 장비 획득",
     ContentTC = "獲取強力升華裝備",
     TextMapContent = "获取强力升华装备",
     TextMapId = "Raid_Season_Rift_Lost_Tips4"
@@ -145393,41 +145618,42 @@ Civil & Martial Tokens were issued to contestants as a way to record their score
     TextMapId = "Rule_Describe"
   },
   S01_110201_DESC = {
-    ContentEN = "While <H>Flora</> has more than {int}#1 stacks of [Reprise], she gains 1 stack of [Symphony] every #2 seconds. When [Symphony]'s Damage effect hits fewer than {int}#3 targets, she gains {int}#4 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes.",
-    ContentFR = "Lorsque <H>Flora</> a plus de {int}#1 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les #2 s. Lorsque les dégâts de [Symphonie] touchent moins de {int}#3 cibles, elle obtient {int}#4 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
-    ContentJP = "<H>フローラ</>の[アンサンブル]が{int}#1スタックを超えている場合、#2秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象が{int}#3体未満なら、コンボポイントを追加で{int}#4獲得する。<H>1stルート</>の効果が、[シンフォニー]を1スタック消費するごとに[花のトゲ]を1スタック獲得する効果に変化する。",
-    ContentKR = "<H>플로라</>의 [앙상블]이 {int}#1단계를 초과하면 #2초마다 [심포니] 1단계를 획득한다. [심포니]의 대미지 효과가 적중할 시 대상 수가 {int}#3 미만이면 콤보 포인트를 {int}#4 추가로 획득한다. <H>제1근원</> 효과가 [심포니] 1단계를 소모할 때마다 [꽃가시] 1단계를 획득하도록 변경된다.",
-    ContentTC = "<H>芙羅拉</>的[重奏]大於{int}#1層時，每#2秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於{int}#3，額外獲得{int}#4點連擊點數；<H>第一根源</>效果變化為每消耗1層[交響]，獲得1層[花刺]。",
-    TextMapContent = "<H>芙罗拉</>的[重奏]大于{int}#1层时，每#2秒获得1层[交响]；[交响]的伤害效果命中时，如果目标数量少于{int}#3，额外获得{int}#4点连击点数；<H>第一根源</>效果变化为每消耗1层[交响]，获得1层[花刺]。",
+    ContentEN = "<H>Flora</>'s Combat Skill Level +10. While she has more than {int}#1 stacks of [Reprise], she gains 1 stack of [Symphony] every #2 seconds. When [Symphony]'s Damage effect hits fewer than {int}#3 targets, she gains {int}#4 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes.",
+    ContentFR = "Le niveau de la compétence de combat de <H>Flora</> augmente de 10. Lorsque Flora a plus de {int}#1 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les #2 s. Lorsque les dégâts de [Symphonie] touchent moins de {int}#3 cibles, elle obtient {int}#4 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
+    ContentJP = "<H>フローラ</>バトルスキルLv.+10。[アンサンブル]が{int}#1スタックを超えている場合、#2秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象が{int}#3体未満なら、コンボポイントを追加で{int}#4獲得する。<H>1stルート</>の効果が、[シンフォニー]を1スタック消費するごとに[花のトゲ]を1スタック獲得する効果に変化する。",
+    ContentKR = "<H>플로라</>의 전투 스킬 레벨+10, [앙상블]이 {int}#1단계를 초과하면 #2초마다 [심포니] 1단계를 획득한다. [심포니]의 대미지 효과가 적중할 시 대상 수가 {int}#3 미만이면 콤보 포인트를 {int}#4 추가로 획득한다. <H>제1근원</> 효과가 [심포니] 1단계를 소모할 때마다 [꽃가시] 1단계를 획득하도록 변경된다.",
+    ContentTC = "<H>芙羅拉</>戰技等級+10，[重奏]大於{int}#1層時，每#2秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於{int}#3，額外獲得{int}#4點連擊點數；<H>第一根源</>效果變化為每消耗1層[交響]，獲得1層[花刺]。",
+    TextMapContent = "<H>芙罗拉</>战技等级+10，[重奏]大于{int}#1层时，每#2秒获得1层[交响]；[交响]的伤害效果命中时，如果目标数量少于{int}#3，额外获得{int}#4点连击点数；<H>第一根源</>效果变化为每消耗1层[交响]，获得1层[花刺]。",
     TextMapId = "S01_110201_DESC"
   },
   S01_1801_Skill01 = {
-    ContentEN = "<H>Fina's</> [\"On a Warm Afternoon\"] now consumes ammo equal to #1 of your ranged weapon's Max Ammo (up to {int}#6 rounds). It deals [Ammo Consumed×#2] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent #4 damage bonus that stacks up to {int}#5 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every #3 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again.",
-    ContentFR = "L’effet de [« Par une belle journée »] de <H>Fina</> est modifié : consomme une quantité de munitions du chargeur correspondant à #1 des [Munitions max] de l’arme à distance (maximum {int}#6 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × #2]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de #4 (bonus indépendant), jusqu’à {int}#5 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les #3 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide, et le bonus de dégâts est alors réinitialisé.",
-    ContentJP = "<H>フィーナ</>の[「あるうららかな午後のこと」]の効果が変化する。遠隔武器の[最大弾薬数]の#1に相当する弾薬を弾倉から消費し（上限{int}#6発）、前方範囲内の敵に[消費量×#2]の光属性ダメージを与える。このダメージは遠隔武器ダメージとみなされる。また、このスキルの与ダメージが独立して#4アップし、最大{int}#5回まで重ねがけできる。その後、[ナイチンゲール]がその場に残り、#3秒ごとに上記の効果を繰り返す。このスキルを長押しで発動するか、弾倉の残弾数が0になると終了し、与ダメージアップ効果がリセットされる。",
-    ContentKR = "<H>피나</>의 ['어느 따뜻한 오후에'] 효과 변경: 원거리 무기 [최대 탄약량]의 #1만큼 탄약을 소모한다(최대 {int}#6발). 전방 범위 내의 적에게 [소모량×#2]의 빛 속성 대미지를 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, 이번 스킬로 입히는 대미지를 #4 상승시킨다(독립). 최대 {int}#5회 중첩된다.\n이후 [나이팅게일]이 제자리에 남아 #3초마다 위 효과를 반복한다. 이 스킬을 길게 눌러 시전하거나 탄창에 남은 탄약이 0이 되면 해당 효과가 종료되며, 대미지 상승 효과도 초기화된다.",
-    ContentTC = "\n<H>菲娜</>的[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的#1的彈夾彈藥（上限{int}#6發），對前方範圍內的敵人造成[消耗量×#2]光屬性傷害，視為遠端武器傷害，並使此次技能造成的傷害提高#4（獨立），最多疊加{int}#5次。\n隨後[夜鶯]留在原地，每#3秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束並重置傷害提高效果。",
-    TextMapContent = "<H>菲娜</>的[“在一个暖和的午后”]效果变化：消耗相等于远程武器[最大弹药量]#1的弹夹弹药（上限{int}#6发），对前方范围内的敌人造成[消耗量×#2]光属性伤害，视为远程武器伤害，并使此次技能造成的伤害提高#4（独立），最多叠加{int}#5次。随后[夜莺]留在原地，每#3秒重复上述效果，长按释放此技能或弹夹内剩余弹药为0时结束并重置伤害提高效果。",
+    ContentEN = "<H>Fina</>'s Combat Skill Level +10. [\"On a Warm Afternoon\"] now consumes ammo equal to #1 of your ranged weapon's Max Ammo (up to {int}#6 rounds). It deals [Ammo Consumed×#2] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent #4 damage bonus that stacks up to {int}#5 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every #3 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again. ",
+    ContentFR = "Le niveau de la compétence de combat de <H>Fina</> augmente de 10. L’effet de [« Par une belle journée »] est modifié : consomme une quantité de munitions du chargeur correspondant à #1 des [Munitions max] de l’arme à distance (maximum {int}#6 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × #2]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de #4 (bonus indépendant), jusqu’à {int}#5 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les #3 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide, et le bonus de dégâts est alors réinitialisé.",
+    ContentJP = "<H>フィーナ</>バトルスキルLv.+10。[「あるうららかな午後のこと」]の効果が変化する。遠隔武器の[最大弾薬数]の#1に相当する弾薬を弾倉から消費し（上限{int}#6発）、前方範囲内の敵に[消費量×#2]の光属性ダメージを与える。このダメージは遠隔武器ダメージとみなされる。また、このスキルの与ダメージが独立して#4アップし、最大{int}#5回まで重ねがけできる。その後、[ナイチンゲール]がその場に残り、#3秒ごとに上記の効果を繰り返す。このスキルを長押しで発動するか、弾倉の残弾数が0になると終了し、与ダメージアップ効果がリセットされる。",
+    ContentKR = "<H>피나</>의 전투 스킬 레벨+10, ['어느 따뜻한 오후에'] 효과 변경: 원거리 무기 [최대 탄약량]의 #1만큼 탄약을 소모한다(최대 {int}#6발). 전방 범위 내의 적에게 [소모량×#2]의 빛 속성 대미지를 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, 이번 스킬로 입히는 대미지를 #4 상승시킨다(독립). 최대 {int}#5회 중첩된다.\n이후 [나이팅게일]이 제자리에 남아 #3초마다 위 효과를 반복한다. 이 스킬을 길게 눌러 시전하거나 탄창에 남은 탄약이 0이 되면 해당 효과가 종료되며, 대미지 상승 효과도 초기화된다.",
+    ContentTC = "<H>菲娜</>戰技等級+10，[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的#1的彈夾彈藥（上限{int}#6發），對前方範圍內的敵人造成[消耗量×#2]光屬性傷害，視為遠端武器傷害，並使此次技能造成的傷害提高#4（獨立），最多疊加{int}#5次。隨後[夜鶯]留在原地，每#3秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束並重置傷害提高效果。",
+    TextMapContent = "<H>菲娜</>战技等级+10，[“在一个暖和的午后”]效果变化：消耗相等于远程武器[最大弹药量]#1的弹夹弹药（上限{int}#6发），对前方范围内的敌人造成[消耗量×#2]光属性伤害，视为远程武器伤害，并使此次技能造成的伤害提高#4（独立），最多叠加{int}#5次。随后[夜莺]留在原地，每#3秒重复上述效果，长按释放此技能或弹夹内剩余弹药为0时结束并重置伤害提高效果。",
     TextMapId = "S01_1801_Skill01"
   },
   S01_1801_Skill02 = {
-    ContentEN = "<H>Fina's</> [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides #3 additional damage of each of the four summons' respective elements. Each deals #2 damage of that element to enemies within the field once every #1 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects.",
-    ContentFR = "L’effet de [Goûter endiablé] de <H>Fina</> est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, #3 de Dégâts supplémentaires pour chacun des quatre attributs correspondants, sous la forme d’un bonus unique. Toutes les #1 s, chacun inflige #2 Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
-    ContentJP = "<H>フィーナ</>の[にぎやかなお茶会]の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に登場し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを#3付加する（単一の強化効果）。#1秒ごとに領域内の敵に、各属性のダメージをそれぞれ#2ずつ1回与える。このダメージは遠隔武器ダメージとみなされ、[「物語はまだ続く」]が1回発動する（解放が必要）。領域の持続中は、ダメージを受けてものけ反らなくなる。また、領域の切り替え効果と[「あるうららかな午後のこと」]の変化効果は無効になる。",
-    ContentKR = "<H>피나</>의 [떠들썩한 티타임] 효과 강화: [나이팅게일], [사냥개], [유니콘], [나비]가 동시에 등장한다. 자신과 팀원에게 각 속성에 해당하는 4종의 속성 추가 대미지를 부여하고(단일 버프), #1초마다 영역 내의 적에게 각 속성으로 #2의 대미지를 1회씩 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, ['이야기는 끝나지 않았다']를 1회 발동한다(해제 필요).\n영역 지속 중에는 대미지를 받아도 경직되지 않으며, 영역 효과를 전환할 수 없고 ['어느 따뜻한 오후에']의 효과가 더 이상 변경되지 않는다.",
-    ContentTC = "<H>菲娜</>的[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的#3追加傷害（單一增益），每#1秒對領域內敵人造成#2對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。",
-    TextMapContent = "<H>菲娜</>的[喧闹下午茶]效果强化：[夜莺][猎犬][独角兽][蝴蝶]同时出场，为自身和队友附加4种对应属性的#3追加伤害（单一增益），每#1秒对领域内敌人造成#2对应属性伤害各1次，视为远程武器伤害，并触发1次[“故事还没有结束”]（需解锁）。领域持续期间，受到伤害时不会产生僵直，取消领域切换及[“在一个暖和的午后”]的变化效果。",
+    ContentEN = "<H>Fina</>'s Ultimate Skill Level +10. [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides #3 additional damage of each of the four summons' respective elements. Each deals #2 damage of that element to enemies within the field once every #1 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects. ",
+    ContentFR = "Le niveau de la compétence ultime de <H>Fina</> augmente de 10. L’effet de [Goûter endiablé] est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, #3 de Dégâts supplémentaires pour chacun des quatre attributs correspondants, sous la forme d’un bonus unique. Toutes les #1 s, chacun inflige #2 Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
+    ContentJP = "<H>フィーナ</>必殺技Lv.+10。[にぎやかなお茶会]の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に登場し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを#3付加する（単一の強化効果）。#1秒ごとに領域内の敵に、各属性のダメージをそれぞれ#2ずつ1回与える。このダメージは遠隔武器ダメージとみなされ、[「物語はまだ続く」]が1回発動する（解放が必要）。領域の持続中は、ダメージを受けてものけ反らなくなる。また、領域の切り替え効果と[「あるうららかな午後のこと」]の変化効果は無効になる。",
+    ContentKR = "<H>피나</>의 종결 스킬 레벨+10, [떠들썩한 티타임] 효과 강화: [나이팅게일], [사냥개], [유니콘], [나비]가 동시에 등장한다. 자신과 팀원에게 각 속성에 해당하는 4종의 속성 추가 대미지를 #3 부여하고(단일 버프), #1초마다 영역 내의 적에게 각 속성으로 #2의 대미지를 1회씩 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, ['이야기는 끝나지 않았다']를 1회 발동한다(해제 필요).\n영역 지속 중에는 대미지를 받아도 경직되지 않으며, 영역 효과를 전환할 수 없고 ['어느 따뜻한 오후에']의 효과가 더 이상 변경되지 않는다.",
+    ContentTC = "<H>菲娜</>終結技等級+10，[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的#3追加傷害（單一增益），每#1秒對領域內敵人造成#2對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。",
+    TextMapContent = "<H>菲娜</>终结技等级+10，[喧闹下午茶]效果强化：[夜莺][猎犬][独角兽][蝴蝶]同时出场，为自身和队友附加4种对应属性的#3追加伤害（单一增益），每#1秒对领域内敌人造成#2对应属性伤害各1次，视为远程武器伤害，并触发1次[“故事还没有结束”]（需解锁）。领域持续期间，受到伤害时不会产生僵直，取消领域切换及[“在一个暖和的午后”]的变化效果。",
     TextMapId = "S01_1801_Skill02"
   },
   S01_4201_HeavyAttack01 = {
     ContentEN = [[
-<H>Yuming</>'s casting [Starlight Descent] or [Starstorm Descent] costs {int}#1 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].
-At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealing DMG and consumes all Combo Points.]],
-    ContentFR = "Lorsque <H>Yuming</> utilise [Fracas étoilé] ou [Fracas astral], {int}#1 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent #2 de la DÉF de la cible et tous les points de Combo sont consommés.",
-    ContentJP = "[流星群]および[星川凋零]の発動時、SPを#1消費する必要がある。発動後に空中へ戻り、[玉山崩れ]を1回発動したものとみなされる。\nコンボLvSで[星川凋零]を発動すると、与えるダメージが対象の防御を#2無視し、すべてのコンボポイントを消費する。",
-    ContentKR = "<H>욱명</>의 [별의 추락]과 [적막한 은하수] 시전 시 정신력을 {int}#1 소모하고, 시전 후 다시 공중으로 돌아간다. 해당 시전은 [옥산붕]을 1회 시전한 것으로 간주한다.\n콤보 레벨이 S인 상태에서 [적막한 은하수]를 시전하면 대상의 방어력을 #2 무시하는 대미지를 입히고 모든 콤보 포인트를 소모한다.",
-    ContentTC = "<H>煜明</>釋放[疑星落]及[星河寥落]時，需消耗{int}#1點神智，並在釋放後回到空中，視為釋放了1次[玉山崩]。\n連擊等級S釋放[星河寥落]時，造成的傷害無視目標#2防禦，並消耗所有連擊點數。",
-    TextMapContent = "<H>煜明</>释放[疑星落]及[星河寥落]时，需消耗{int}#1点神智，并在释放后回到空中，视为释放了1次[玉山崩]。\n连击等级S释放[星河寥落]时，造成的伤害无视目标#2防御，并消耗所有连击点数。",
+<H>Yuming</>'s Combat Skill Level +10. Casting [Starlight Descent] or [Starstorm Descent] costs {int}#1 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].
+At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealing DMG and consumes all Combo Points.
+]],
+    ContentFR = "Le niveau de la compétence de combat de <H>Yuming</> augmente de 10. Lorsque Yuming utilise [Fracas étoilé] ou [Fracas astral], {int}#1 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent #2 de la DÉF de la cible et tous les points de Combo sont consommés.",
+    ContentJP = "<H>ユーミン</>バトルスキルLv.+10。[流星群]および[星川凋零]の発動時、SPを#1消費する必要がある。発動後に空中へ戻り、[玉山崩れ]を1回発動したものとみなされる。\nコンボLvSで[星川凋零]を発動すると、与えるダメージが対象の防御を#2無視し、すべてのコンボポイントを消費する。",
+    ContentKR = "<H>욱명</>의 전투 스킬 레벨+10, [별의 추락]과 [적막한 은하수] 시전 시 정신력을 {int}#1 소모하고, 시전 후 다시 공중으로 돌아간다. 해당 시전은 [옥산붕]을 1회 시전한 것으로 간주한다.\n콤보 레벨이 S인 상태에서 [적막한 은하수]를 시전하면 대상의 방어력을 #2 무시하는 대미지를 입히고 모든 콤보 포인트를 소모한다.",
+    ContentTC = "<H>煜明</>戰技等級+10，釋放[疑星落]及[星河寥落]時，需消耗{int}#1點神智，並在釋放後回到空中，視為釋放了1次[玉山崩]。\n連擊等級S釋放[星河寥落]時，造成的傷害無視目標#2防禦，並消耗所有連擊點數。",
+    TextMapContent = "<H>煜明</>战技等级+10，释放[疑星落]及[星河寥落]时，需消耗{int}#1点神智，并在释放后回到空中，视为释放了1次[玉山崩]。\n连击等级S释放[星河寥落]时，造成的伤害无视目标#2防御，并消耗所有连击点数。",
     TextMapId = "S01_4201_HeavyAttack01"
   },
   SCEREAD_NAME_1000001 = {
@@ -145436,6 +145662,7 @@ At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealin
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
+    TextMapContent = " ",
     TextMapId = "SCEREAD_NAME_1000001"
   },
   SCEREAD_NAME_1000002 = {
@@ -145444,6 +145671,7 @@ At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealin
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
+    TextMapContent = " ",
     TextMapId = "SCEREAD_NAME_1000002"
   },
   SCEREAD_TEXT_1000001 = {
@@ -146389,12 +146617,12 @@ When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of 
     TextMapId = "SKILL_10699_02_Name"
   },
   SKILL_10699_03_DESC = {
-    ContentEN = "Dealing damage with a ranged weapon grants you <H>#1</> Calamity.",
-    ContentFR = "Lorsqu’un effet est déclenché par les dégâts d’une arme à distance, vous obtenez <H>#1</> points de calamité.",
-    ContentJP = "遠隔武器のダメージで効果が発動した時、災厄値を<H>#1</>獲得する。",
-    ContentKR = "원거리 무기로 대미지를 입힐 시 재앙도를 <H>#1</> 획득한다.",
-    ContentTC = "遠端武器造成的傷害觸發時，獲得<H>#1</>點災厄值。",
-    TextMapContent = "远程武器造成的伤害触发时，获得<H>#1</>点灾厄值。",
+    ContentEN = "When Ranged Weapon damage triggers a bonus effect, gains <H>#1</> Calamity.",
+    ContentFR = "Lorsqu’un Effet supplémentaire est déclenché par les dégâts d’une arme à distance, vous obtenez <H>#1</> points de calamité.",
+    ContentJP = "遠隔武器のダメージで追加効果が発動した時、災厄値を<H>#1</>獲得する。",
+    ContentKR = "원거리 무기로 대미지를 입혀 추가 효과 발동 시 재앙도를 <H>#1</> 획득한다.",
+    ContentTC = "遠端武器造成的傷害觸發額外效果時，獲得<H>#1</>點災厄值。",
+    TextMapContent = "远程武器造成的伤害触发额外效果时，获得<H>#1</>点灾厄值。",
     TextMapId = "SKILL_10699_03_DESC"
   },
   SKILL_10699_03_Name = {
@@ -146425,11 +146653,11 @@ When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of 
     TextMapId = "SKILL_10699_04_Name"
   },
   SKILL_10699_05_DESC = {
-    ContentEN = "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Beam Length also increases by <H>#1</>.",
-    ContentFR = "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Longueur du rayon des armes à distance +<H>#1</>.",
-    ContentJP = "[研鑽]に追加効果：スタック数の上限+5。さらに、遠隔武器の射線の長さが<H>#1</>延長される。",
-    ContentKR = "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 원거리 무기의 광선 길이가 <H>#1</> 증가한다.",
-    ContentTC = "[磨礪]額外獲得效果：層數上限+5。且遠端武器射線長度增加<H>#1</>。",
+    ContentEN = "[Tempered] gains additional effects: Its stack cap increases by 5. Standard Ranged Weapon Beam Length also increases by <H>#1</>.",
+    ContentFR = "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Longueur du rayon des armes à distance standards +<H>#1</>.",
+    ContentJP = "[研鑽]に追加効果：スタック数の上限+5。さらに、通常遠隔武器の射線の長さが<H>#1</>延長される。",
+    ContentKR = "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 일반 원거리 무기의 광선 길이가 <H>#1</> 증가한다.",
+    ContentTC = "[磨礪]額外獲得效果：層數上限+5。且普通遠端武器射線長度增加<H>#1</>。",
     TextMapContent = "[磨砺]额外获得效果：层数上限+5。且普通远程武器射线长度增加<H>#1</>。",
     TextMapId = "SKILL_10699_05_DESC"
   },
@@ -146445,13 +146673,13 @@ When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of 
   SKILL_10699_06_DESC = {
     ContentEN = [[
 Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.
-When [Tempered] reaches 5 stacks, the ATK of ranged weapons (excluding Consonance Weapons) increases by <H>#1</> of Unfathomed Zenith's ATK.
-When [Tempered] reaches 10 stacks, ranged weapon CRIT Damage increases by <H>#2</> of Unfathomed Zenith's CRIT Damage.
-When [Tempered] reaches 15 stacks, ranged weapon CRIT Chance increases by <H>#3</> of Unfathomed Zenith's CRIT Chance.]],
-    ContentFR = "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à <H>#1</> de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les DGT CRIT des armes à distance augmentent d’une valeur correspondant à <H>#2</> de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à <H>#3</> de la stat correspondante d’Ignorance des limites.",
-    ContentJP = "[研鑽]を獲得するたびに弾倉を補充し、弾薬箱を1個生成する。\n[研鑽]が5スタックに達すると、遠隔武器の攻撃力がアップする（同調武器を除く）。上昇量は限界無明の対応するステータスの<H>#1</>。\n[研鑽]が10スタックに達すると、遠隔武器のクリティカルダメージがアップする。上昇量は限界無明の対応するステータスの<H>#2</>。\n[研鑽]が15スタックに達すると、遠隔武器のクリティカル率がアップする。上昇量は限界無明の対応するステータスの<H>#3</>。",
-    ContentKR = "[연마]를 획득할 때마다 탄창을 채우고 탄약 상자 1개를 생성한다.\n[연마]가 5단계에 도달하면 원거리 무기의 공격력이 상승한다(동조 무기 제외). 상승 수치: 미답의 경지의 대응 속성 <H>#1</>.\n[연마]가 10단계에 도달하면 원거리 무기의 크리티컬 대미지가 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#2</>.\n[연마]가 15단계에 도달하면 원거리 무기의 크리티컬 확률이 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#3</>.",
-    ContentTC = "每次獲得[磨礪]時，填充彈匣，並生成一個彈藥箱；\n[磨礪]層數達到5層時，遠端武器攻擊力提高（不包含同律武器），提高值為限界無明的對應屬性的<H>#1</>；\n[磨礪]層數達到10層時，遠端武器的暴擊傷害提高，提高值為限界無明的對應屬性的<H>#2</>；\n[磨礪]層數達到15層時，遠端武器的暴擊率提高，提高值為限界無明的對應屬性的<H>#3</>。",
+When [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by <H>#1</> of Unfathomed Zenith's ATK.
+When [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by <H>#2</> of Unfathomed Zenith's CRIT Damage.
+When [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by <H>#3</> of Unfathomed Zenith's CRIT Chance.]],
+    ContentFR = "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance standards augmente (hors Armes de Consonance), d’une valeur correspondant à <H>#1</> de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les DGT CRIT des armes à distance standards augmentent d’une valeur correspondant à <H>#2</> de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance standards augmente d’une valeur correspondant à <H>#3</> de la stat correspondante d’Ignorance des limites.",
+    ContentJP = "[研鑽]を獲得するたびに、弾倉を補充し、弾薬箱を1つ生成する。\n[研鑽]のスタック数が5に達すると、通常遠距離武器の攻撃力が上昇する（同調武器を除く）。上昇量は限界無明の該当ステータスの<H>#1</>となる。\n[研鑽]のスタック数が10に達すると、通常遠距離武器のクリティカルダメージが上昇する。上昇量は限界無明の該当ステータスの<H>#2</>となる。\n[研鑽]のスタック数が15に達すると、通常遠距離武器のクリティカル率が上昇する。上昇量は限界無明の該当ステータスの<H>#3</>となる。",
+    ContentKR = "[연마]를 획득할 때마다 탄창을 채우고 탄약 상자 1개를 생성한다.\n[연마]가 5단계에 도달하면 일반 원거리 무기의 공격력이 상승한다(동조 무기 제외). 상승 수치: 미답의 경지의 대응 속성 <H>#1</>.\n[연마]가 10단계에 도달하면 일반 원거리 무기의 크리티컬 대미지가 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#2</>.\n[연마]가 15단계에 도달하면 일반 원거리 무기의 크리티컬 확률이 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#3</>.",
+    ContentTC = "每次獲得[磨礪]時，填充彈匣，並生成一個彈藥箱；\n[磨礪]層數達到5層時，普通遠端武器攻擊力提高（不包含同律武器），提高值為限界無明的對應屬性的<H>#1</>；\n[磨礪]層數達到10層時，普通遠端武器的暴擊傷害提高，提高值為限界無明的對應屬性的<H>#2</>；\n[磨礪]層數達到15層時，普通遠端武器的暴擊率提高，提高值為限界無明的對應屬性的<H>#3</>。",
     TextMapContent = "每次获得[磨砺]时，填充弹匣，并生成一个弹药箱；\n[磨砺]层数达到5层时，普通远程武器攻击力提高（不包含同律武器），提高值为限界无明的对应属性的<H>#1</>；\n[磨砺]层数达到10层时，普通远程武器的暴击伤害提高，提高值为限界无明的对应属性的<H>#2</>；\n[磨砺]层数达到15层时，普通远程武器的暴击率提高，提高值为限界无明的对应属性的<H>#3</>。",
     TextMapId = "SKILL_10699_06_DESC"
   },
@@ -147448,12 +147676,12 @@ Increases Weapon DMG for self and allies proficient in Swords or Assault Rifles.
     TextMapId = "SKILL_20104_DESC"
   },
   SKILL_20105_DESC = {
-    ContentEN = "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. Triggering this effect grants you and your teammates 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks.",
-    ContentFR = "Tir multiple +<H>#1</>. Lorsqu’un personnage Pyro tire avec cette arme, chaque tir a une probabilité (selon sa Chance de déclenchement) de tirer un projectile supplémentaire sans consommer de munitions, infligeant à l’impact des Dégâts de zone équivalents à <H>#2</> de l’ATQ de cette arme. Lorsque cet effet se déclenche, vous et vos alliés gagnez 1 cumul conférant +<H>#3</> Tir multiple pendant <H>#4</> s, jusqu’à <H>#5</> cumuls.",
-    ContentJP = "多重射撃+<H>#1</>。火属性キャラクターがこの武器で射撃する際、この武器の発動確率に基づき、予備弾薬を消費せずに弾丸を1発追加で発射する。命中時、この武器の攻撃力の<H>#2</>の範囲ダメージを与える。この効果が発動すると、自身と味方は多重射撃が<H>#3</>アップする効果を1スタック獲得する。<H>#4</>秒間持続し、最大<H>#5</>スタックまで重ねがけできる。",
-    ContentKR = "다중 사격+<H>#1</>. 불 속성 캐릭터가 해당 무기로 사격 시, 무기의 발동 확률에 따라 탄약 소모 없이 탄환 1발을 추가로 발사한다. 추가 탄환이 명중하면 해당 무기 공격력 <H>#2</>의 범위 대미지를 입힌다. 이 효과가 발동하면 자신과 팀원이 다중 사격 <H>#3</> 상승 효과 1단계를 획득한다. 지속 시간 <H>#4</>초, 최대 <H>#5</>단계 중첩.",
-    ContentTC = "多重射擊+<H>#1</>。火屬性角色使用此武器射擊時，基於該武器觸發概率，額外發射1枚子彈，不消耗備彈，命中時造成此武器攻擊<H>#2</>的範圍傷害。觸發此效果時自身和隊友獲得1層多重射擊提高<H>#3</>，持續<H>#4</>秒，最多疊加<H>#5</>層。",
-    TextMapContent = "多重射击+<H>#1</>。火属性角色使用此武器射击时，基于该武器触发概率，额外发射1枚子弹，不消耗备弹，命中时造成此武器攻击<H>#2</>的范围伤害。触发此效果时自身和队友获得1层多重射击提高<H>#3</>，持续<H>#4</>秒，最多叠加<H>#5</>层。",
+    ContentEN = "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. When Skill DMG triggers a bonus effect, you and your teammates gain 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. ",
+    ContentFR = "Tir multiple +<H>#1</>. Lorsqu’un personnage Pyro tire avec cette arme, chaque tir a une probabilité (selon sa Chance de déclenchement) de tirer un projectile supplémentaire sans consommer de munitions, infligeant à l’impact des Dégâts de zone équivalents à <H>#2</> de l’ATQ de cette arme. Lorsque des Dégâts de compétence déclenchent un Effet supplémentaire, vous et vos alliés gagnez 1 cumul conférant +<H>#3</> Tir multiple pendant <H>#4</> s, jusqu’à <H>#5</> cumuls.",
+    ContentJP = "多重射撃+<H>#1</>。火属性キャラクターがこの武器で射撃する際、この武器の発動確率に基づき、予備弾薬を消費せずに弾丸を1発追加で発射する。命中時、この武器の攻撃力の<H>#2</>の範囲ダメージを与える。スキルダメージで追加効果が発動すると、自身と味方は多重射撃が<H>#3</>アップする効果を1スタック獲得する。<H>#4</>秒間持続し、最大<H>#5</>スタックまで重ねがけできる。",
+    ContentKR = "다중 사격+<H>#1</>. 불 속성 캐릭터가 해당 무기로 사격 시, 무기의 발동 확률에 따라 기존 탄환 소모 없이 탄환 1발을 추가로 발사한다. 추가 탄환이 명중하면 해당 무기 공격력 <H>#2</>의 범위 대미지를 입힌다. 스킬 대미지로 추가 효과가 발동하면 자신과 팀원이 다중 사격 <H>#3</> 상승 효과 1단계를 획득한다. 지속 시간 <H>#4</>초, 최대 <H>#5</>단계 중첩.",
+    ContentTC = "多重射擊+<H>#1</>。火屬性角色使用此武器射擊時，基於該武器觸發概率，額外發射1枚子彈，不消耗備彈，命中時造成此武器攻擊<H>#2</>的範圍傷害，技能傷害觸發額外效果時自身和隊友獲得1層多重射擊提高<H>#3</>，持續<H>#4</>秒，最多疊加<H>#5</>層。",
+    TextMapContent = "多重射击+<H>#1</>。火属性角色使用此武器射击时，基于该武器触发概率，额外发射1枚子弹，不消耗备弹，命中时造成此武器攻击<H>#2</>的范围伤害，技能伤害触发额外效果时自身和队友获得1层多重射击提高<H>#3</>，持续<H>#4</>秒，最多叠加<H>#5</>层。",
     TextMapId = "SKILL_20105_DESC"
   },
   SKILL_20201_DESC = {
@@ -147817,7 +148045,7 @@ This effect is removed when switching to another weapon.]],
     ContentEN = "CRIT Damage +<H>#1</>. Projectiles that hit the environment or travel a certain distance return to the user's position and increase the Ammo count by 1. For each additional Ammo count gained, the damage dealt by this weapon is increased by <H>#2</>, up to a maximum increase of <H>#3</>.",
     ContentFR = "DGT CRIT +<H>#1</>. Lorsque les projectiles touchent le décor ou parcourent une certaine distance, ils reviennent vers l’utilisateur et ajoutent 1 munition.\nChaque augmentation de la munition maximale augmente les dégâts de <H>#2</>, jusqu’à un maximum de <H>#3</>.",
     ContentJP = "クリティカルダメージ+<H>#1</>。弾丸が障害物に命中または一定距離飛行後、自分の元に戻る。戻ると弾薬+1。武器の最大弾薬が増えるたびに与ダメージ＋<H>#2</>（最大<H>#3</>増加可能）。",
-    ContentKR = "크리티컬 대미지+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄약 1개를 추가한다. 무기의 최대 탄약이 1개 증가할 때마다, 입힌 대미지가 <H>#2</>만큼 상승한다. 최대 <H>#3</> 상승.",
+    ContentKR = "크리티컬 대미지+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄환 1개를 추가한다. 무기의 최대 탄약이 1개 증가할 때마다, 입힌 대미지가 <H>#2</>만큼 상승한다. 최대 <H>#3</> 상승.",
     ContentTC = "暴擊傷害+<H>#1</>。子彈命中場景或飛行一段距離後，向自身位置返回，返回後增加1枚備彈。武器的最大彈藥每增加1枚，造成的傷害提高<H>#2</>，最大提高<H>#3</>。",
     TextMapContent = "暴击伤害+<H>#1</>。子弹命中场景或飞行一段距离后，向自身位置返回，返回后增加1枚备弹。武器的最大弹药每增加1枚，造成的伤害提高<H>#2</>，最大提高<H>#3</>。",
     TextMapId = "SKILL_20507_DESC"
@@ -147835,7 +148063,7 @@ This effect is removed when switching to another weapon.]],
     ContentEN = "Skill Duration +<H>#1</>. Projectiles that hit the environment or travel a certain distance return to the user's position and increase the Ammo count by 1. When a Lumino character triggers Bonus Effect, grants 1 stack that increases ATK by <H>#2</> for <H>#3</>s, up to <H>#4</> stacks. Using an Ultimate Skill refreshes the duration of all stacks to <H>#3</>s.",
     ContentFR = "Durée de compétence +<H>#1</>. Les projectiles reviennent après impact ou distance parcourue, ajoutant 1 munition. Lorsqu’un personnage Lumino déclenche un Effet supplémentaire, il obtient 1 cumul d’ATQ +<H>#2</> pendant <H>#3</> s, jusqu’à <H>#4 cumuls</>. L’utilisation de la compétence ultime réinitialise la durée de tous les cumuls à <H>#3</> s.",
     ContentJP = "スキル耐久+<H>#1</>。弾丸が障害物に命中または一定距離飛行後、自分の元に戻る。戻ると弾薬+1。光属性キャラがダメージを与えて追加効果を発動すると、<H>#3</>秒間攻撃力が<H>#2</>アップする（最大<H>#4</>回まで重ねがけ可）。必殺技を発動する時、各スタックの持続時間を<H>#3</>秒にリセットする。",
-    ContentKR = "스킬 지속+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄약 1개를 추가한다. 빛 속성 캐릭터가 대미지를 입힐 때 추가 효과를 발동하면, 1단계의 공격 <H>#2</> 상승 효과를 획득한다. 지속 시간 <H>#3초</>. 최대 <H>#4</>단계 중첩. 종결 스킬을 사용할 때 모든 단계의 지속 시간을 <H>#3</>초로 리셋한다.",
+    ContentKR = "스킬 지속+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄환 1개를 추가한다. 빛 속성 캐릭터가 대미지를 입힐 때 추가 효과를 발동하면, 1단계의 공격 <H>#2</> 상승 효과를 획득한다. 지속 시간 <H>#3초</>. 최대 <H>#4</>단계 중첩. 종결 스킬을 사용할 때 모든 단계의 지속 시간을 <H>#3</>초로 리셋한다.",
     ContentTC = "技能耐久+<H>#1</>。子彈命中場景或飛行一段距離後，向自身位置返回，返回後增加1枚備彈。光屬性角色造成傷害觸發額外效果時，獲得1層攻擊提高<H>#2</>，持續<H>#3</>秒，最多疊加<H>#4</>層；釋放終結技時，將所有層的持續時間刷新至<H>#3</>秒。",
     TextMapContent = "技能耐久+<H>#1</>。子弹命中场景或飞行一段距离后，向自身位置返回，返回后增加1枚备弹。光属性角色造成伤害触发额外效果时，获得1层攻击提高<H>#2</>，持续<H>#3</>秒，最多叠加<H>#4</>层；释放终结技时，将所有层的持续时间刷新至<H>#3</>秒。",
     TextMapId = "SKILL_20510_DESC"
@@ -154856,33 +155084,37 @@ per stack of [Poison of Love]]=],
     TextMapId = "SearchChannel"
   },
   SeasonBuff_EquipMaterial = {
-    ContentEN = "Increased Equipment Material and Iridescent Wedge Gains",
+    ContentEN = "Equipment Material & Iridescent Wedge Gains",
     ContentFR = "Gain de matériaux d’équipement\net de Sceaux iridescents",
     ContentJP = "装備素材と流光の楔の獲得量アップ",
+    ContentKR = "장비 재료 및 유광의 쐐기 획득량 증가",
     ContentTC = "裝備材料及流光之楔獲取量提升",
     TextMapContent = "装备材料及流光之楔获取量提升",
     TextMapId = "SeasonBuff_EquipMaterial"
   },
   SeasonBuff_GemPiece = {
-    ContentEN = "Increased Gem Fragment Gains",
+    ContentEN = "Gem Fragment Gains",
     ContentFR = "Gain de fragments de gemme",
     ContentJP = "宝石の欠片の獲得量アップ",
+    ContentKR = "보석 조각 획득량 증가",
     ContentTC = "寶石碎片獲取量提升",
     TextMapContent = "宝石碎片获取量提升",
     TextMapId = "SeasonBuff_GemPiece"
   },
   SeasonBuff_SeasonCoin = {
-    ContentEN = "Increased Labyrinth Coin Gains",
+    ContentEN = "Labyrinth Coin Gains",
     ContentFR = "Gain de Pièces de la Faille",
     ContentJP = "迷境古銭の獲得量アップ",
+    ContentKR = "아공간 주화 획득량 증가",
     ContentTC = "迷境古幣獲取量提升",
     TextMapContent = "迷境古币获取量提升",
     TextMapId = "SeasonBuff_SeasonCoin"
   },
   SeasonBuff_SeasonExp = {
-    ContentEN = "Increased Transcendence EXP Gains",
+    ContentEN = "Transcendence EXP Gains",
     ContentFR = "Gain d’EXP de transcendance",
     ContentJP = "昇華経験値の獲得量アップ",
+    ContentKR = "승화 경험치 획득량 증가",
     ContentTC = "升華經驗獲取量提升",
     TextMapContent = "升华经验获取量提升",
     TextMapId = "SeasonBuff_SeasonExp"
@@ -170780,74 +171012,174 @@ The Mechanical Puzzle Board consists of pivots and platforms.
     TextMapId = "UIGuide_Saiqi_2_Phone"
   },
   UIGuide_SeasonAbyss_1 = {
+    ContentEN = [[
+Helix Labyrinth is divided into <H>Realm of Plenty</>, where you can obtain resources, and <H>Realm of Glory</>, where you compete for leaderboard rankings.
+Clearing either Realm unlocks higher Stages. The more time you have remaining, the more Stages you unlock, up to <H>Stage 250</>.]],
+    ContentFR = "La Faille en spirale se divise en la <H>Faille d’abondance</>, où vous obtenez des ressources, et la <H>Faille de gloire</>, où vous concourez au classement.\nTerminer n’importe quelle faille permet de débloquer des étages supérieurs. Plus il reste de temps, plus vous débloquez d’étages, jusqu’à l’<H>étage 250</>.",
+    ContentJP = "螺旋の迷境には、資源を獲得できる<H>豊穣の迷境</>と、ランキングタイムアタックに挑戦する<H>栄光の迷境</>がある。\n いずれかの迷境をクリアすると、より高い階層が解放される。残り時間が多いほど、より多くの階層が解放され、最大<H>250階層</>まで挑戦できる。",
+    ContentKR = "나선의 아공간은 자원을 획득하는 <H>풍요의 아공간</>과 순위를 겨루는 <H>영광의 아공간</>으로 구성됩니다.\n임의의 아공간을 클리어하면 더 높은 층을 해제할 수 있으며, 남은 시간이 많을수록 더 많은 층이 해제됩니다. 최대 <H>250층</>까지 도전할 수 있습니다.",
+    ContentTC = "螺旋迷境分為獲取資源的<H>豐饒的迷境</>和排行競速的<H>榮耀的迷境</>。\n通關任意迷境可解鎖更高層數，剩餘時間越多，解鎖的層數越多，最高可挑戰<H>250層</>。",
     TextMapContent = "螺旋迷境分为获取资源的<H>丰饶的迷境</>和排行竞速的<H>荣耀的迷境</>。\n通关任意迷境可解锁更高层数，剩余时间越多，解锁的层数越多，最高可挑战<H>250层</>。",
     TextMapId = "UIGuide_SeasonAbyss_1"
   },
   UIGuide_SeasonAbyss_2 = {
+    ContentEN = [[
+Complete challenges in Realm of Plenty to gain bonus item drops.
+Defeat enemies to earn points. Reach the required point total to unlock the next area.
+Once you accumulate enough points to fill the progress bar, a boss will appear. Defeat the boss to clear the current Stage.]],
+    ContentFR = "Terminez les défis de la Faille d’abondance pour obtenir un bonus de butin supplémentaire.\nÉliminez des monstres pour obtenir des points. Atteignez le nombre de points requis pour débloquer la zone suivante.\nLorsque vous atteignez le nombre de points requis par la jauge de progression, un boss apparaît. Battez-le pour terminer l’étage.",
+    ContentJP = "豊穣の迷境では、ステージ内の追加チャレンジを達成すると、追加ドロップボーナスを獲得できる。\n  敵を倒すとポイントを獲得でき、一定ポイントに達すると次のエリアが解放される。\n  累計ポイントが進行ゲージの必要値に達するとボスが出現し、ボスを倒すとその階層のチャレンジクリアとなる。",
+    ContentKR = "풍요의 아공간 내 도전을 완료하면 추가 드롭 보너스를 획득할 수 있습니다.\n몬스터를 처치하면 점수를 획득하며, 일정 점수에 도달하면 다음 구역이 해제됩니다.\n누적 점수가 목표치에 도달하면 보스가 등장하며, 보스를 처치하면 해당 층의 도전이 완료됩니다.",
+    ContentTC = "完成豐饒的迷境中的局內挑戰，可獲得額外掉落加成。\n擊敗怪物可獲得積分，達到指定積分後解鎖下一區域。\n累計積分達到進度槽要求值後會出現首領，擊敗首領即可完成本層挑戰。",
     TextMapContent = "完成丰饶的迷境中的局内挑战，可获得额外掉落加成。\n击败怪物可获得积分，达到指定积分后解锁下一区域。\n累计积分达到进度槽要求值后会出现首领，击败首领即可完成本层挑战。",
     TextMapId = "UIGuide_SeasonAbyss_2"
   },
   UIGuide_SeasonAbyss_3 = {
-    TextMapContent = "完成荣耀的迷境，可获得排行成绩。\n单人挑战可参与总榜，并根据使用角色参与角色分组排名；多人挑战可参与多人排名。\n总榜和角色A组榜的玩家，还有机会获得周期奖励。",
+    ContentEN = [[
+Clear Realm of Glory to earn a leaderboard ranking.
+Solo challenges count toward both the Overall Ranking and the Character Group Ranking based on the character used. Multiplayer challenges count toward the Multiplayer Ranking.
+Players who rank in the top 1,000 on the Overall Ranking or the top 200 on any character group Ranking may also receive periodic rewards.]],
+    ContentFR = "Terminez la Faille de gloire pour obtenir un résultat au classement.  \nEn solo, vous participez au classement général ainsi qu’au classement du groupe correspondant au personnage utilisé. En multijoueur, vous participez au classement multijoueur.  \nLes 1 000 premiers du classement général ou les 200 premiers de chaque classement par groupe de personnages peuvent obtenir des récompenses de classement.",
+    ContentJP = "栄光の迷境をクリアすると、ランキングスコアを獲得できる。\n ソロでは総合ランキングに参加でき、使用キャラクターに応じたキャラクター別ランキングにも参加できる。マルチプレイではマルチランキングに参加できる。\n総合ランキングで1000位以内、またはいずれかのキャラクター別ランキングで200位以内に入賞すると、シーズン報酬を獲得できます。",
+    ContentKR = "영광의 아공간을 완료하면 랭킹에 기록이 등록됩니다.\n싱글 도전 결과는 종합 랭킹에 등록되며, 사용한 캐릭터에 해당하는 그룹 랭킹에도 반영됩니다. 파티 도전 결과는 파티 랭킹에 등록됩니다.\n종합 랭킹 상위 1000명 이내 또는 캐릭터별 랭킹 중 하나에서 상위 200명 이내 달성하면 주기 보상을 획득할 수 있습니다.",
+    ContentTC = "完成榮耀的迷境，可獲得排行成績。\n單人挑戰可參與總榜，並根據使用角色參與角色分組排名；多人挑戰可參與多人排名。\n總榜前1000名或任一角色分組榜前200名，還有機會獲得週期獎勵。",
+    TextMapContent = "完成荣耀的迷境，可获得排行成绩。\n单人挑战可参与总榜，并根据使用角色参与角色分组排名；多人挑战可参与多人排名。\n总榜前1000名或任一角色分组榜前200名，可获得周期奖励。",
     TextMapId = "UIGuide_SeasonAbyss_3"
   },
   UIGuide_SeasonBag_1 = {
+    ContentEN = "Equipment and items obtained through the journey are stored in your Inventory.",
+    ContentFR = "Les équipements et objets obtenus au cours du voyage sont stockés dans l’inventaire.",
+    ContentJP = "旅路で獲得した装備やアイテムはすべてバッグに保管される",
+    ContentKR = "여정에서 획득한 장비와 아이템은 모두 가방에 보관됩니다.",
+    ContentTC = "旅程中獲得的裝備與道具均存放於背包中",
     TextMapContent = "旅程中获得的装备与道具均存放于背包中",
     TextMapId = "UIGuide_SeasonBag_1"
   },
   UIGuide_SeasonBag_2 = {
+    ContentEN = "Inventory has limited capacity. Items exceeding the limit will be stored in your Temporary Inventory.",
+    ContentFR = "La capacité de l’inventaire est limitée. Les objets en surplus sont placés dans l’inventaire temporaire.",
+    ContentJP = "バッグには容量制限があり、上限を超えたアイテムは一時バッグに保管される",
+    ContentKR = "가방 용량에 제한이 있으며, 초과한 아이템은 임시 가방에 보관됩니다.",
+    ContentTC = "背包容量有上限，超過上限的物品存放於臨時背包中",
     TextMapContent = "背包容量有上限，超过上限的物品存放于临时背包中",
     TextMapId = "UIGuide_SeasonBag_2"
   },
   UIGuide_SeasonBoss_1 = {
+    ContentEN = "Click the difficulty button in the bottom-left corner to change the difficulty. The higher the difficulty, the stronger the boss and the better the chest rewards.",
+    ContentFR = "Appuyez sur le bouton de difficulté en bas à gauche pour changer de difficulté. Plus la difficulté est élevée, plus le boss est puissant et meilleures sont les récompenses du coffre.",
+    ContentJP = "左下の難易度ボタンをタップすると挑戦する難易度を切り替えられる。難易度が高いほどボスが強くなり、宝箱の報酬も豪華になる。",
+    ContentKR = "왼쪽 하단의 난이도 버튼을 눌러 도전 난이도를 선택할 수 있습니다. 난이도가 높을수록 더 강력한 보스가 등장하며, 보물 상자 보상도 좋아집니다.",
+    ContentTC = "點擊左下角難度按鈕切換挑戰難度，難度越高，首領越強，寶箱獎勵越好。",
     TextMapContent = "点击左下角难度按钮切换挑战难度，难度越高，首领越强，宝箱奖励越好。",
     TextMapId = "UIGuide_SeasonBoss_1"
   },
   UIGuide_SeasonBoss_2 = {
+    ContentEN = [[
+The corresponding chest will appear after you defeat the boss.
+Use the corresponding key to unlock the chest and claim your rewards before the countdown ends.]],
+    ContentFR = "Après avoir vaincu le boss, le coffre correspondant apparaît.\nUtilisez la clé correspondante avant la fin du compte à rebours pour l’ouvrir et récupérer les récompenses.",
+    ContentJP = "ボスを倒すと対応する宝箱が出現する。\n カウントダウンが終了する前に、対応する鍵を消費して宝箱を開け、報酬を受け取ろう。",
+    ContentKR = "보스를 처치하면 해당 보물 상자가 나타납니다.\n카운트다운이 종료되기 전에 해당 열쇠를 소모해 상자를 열어 보상을 수령하세요.",
+    ContentTC = "擊敗首領後會出現對應寶箱。\n請在倒計時結束前，消耗對應鑰匙開啟寶箱，領取獎勵。",
     TextMapContent = "击败首领后会出现对应宝箱。\n请在倒计时结束前，消耗对应钥匙开启宝箱，领取奖励。",
     TextMapId = "UIGuide_SeasonBoss_2"
   },
   UIGuide_SeasonEquipment_1 = {
+    ContentEN = "Select equipment to view its details.",
+    ContentFR = "Sélectionnez un équipement pour afficher ses détails.",
+    ContentJP = "装備を選択すると詳細情報を確認できる",
+    ContentKR = "장비를 선택하면 자세한 정보를 확인할 수 있습니다.",
+    ContentTC = "選中裝備查看詳細資訊",
     TextMapContent = "选中装备查看详细信息",
     TextMapId = "UIGuide_SeasonEquipment_1"
   },
   UIGuide_SeasonEquipment_2 = {
+    ContentEN = "Upgrade equipment in Equipment Modification.",
+    ContentFR = "Améliorez votre équipement dans l’écran Modification d’équipement.",
+    ContentJP = "装備改造画面で装備を強化できる",
+    ContentKR = "장비 개조 화면에서 장비를 강화할 수 있습니다.",
+    ContentTC = "可在裝備改造介面中提升裝備",
     TextMapContent = "可在装备改造界面中提升装备",
     TextMapId = "UIGuide_SeasonEquipment_2"
   },
   UIGuide_SeasonEquipment_4 = {
+    ContentEN = "Salvage: Disassemble items for materials or sell them for resources.",
+    ContentFR = "Recyclage — Permet de démanteler des objets pour obtenir des matériaux ou de les vendre pour obtenir des ressources.",
+    ContentJP = "回収：アイテムを分解して素材を獲得するか、売却して資源を獲得できる",
+    ContentKR = "처분: 아이템을 분해해 재료를 획득하거나 판매해 자원을 획득할 수 있습니다.",
+    ContentTC = "回收——可以分解物品獲得材料，或出售物品獲得資源",
     TextMapContent = "回收——可以分解物品获得材料，或出售物品获得资源",
     TextMapId = "UIGuide_SeasonEquipment_4"
   },
   UIGuide_SeasonEquipment_5 = {
+    ContentEN = "Socket: Add sockets to the equipment placed here, socket gems or remove socketed gems.",
+    ContentFR = "Sertissage — Permet d’ajouter des châsses à l’équipement, de sertir des gemmes ou de retirer les gemmes serties.",
+    ContentJP = "ソケット加工：セットした装備にスロットを追加したり、宝石を装着・取り外したりできる。",
+    ContentKR = "보석 장착: 투입한 장비에 소켓을 추가하고, 보석을 장착하거나 제거할 수 있습니다.",
+    ContentTC = "鑲嵌——可為放入的裝備添加鑲孔、鑲嵌寶石、拆取鑲嵌的寶石",
     TextMapContent = "镶嵌——可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石",
     TextMapId = "UIGuide_SeasonEquipment_5"
   },
   UIGuide_SeasonEquipment_6 = {
+    ContentEN = "Masterworking: Increase an item's affix values.",
+    ContentFR = "Perfectionnement — Augmente la valeur des affixes de l’objet.",
+    ContentJP = "精鍛：精鍛すると、アイテムの追加効果の数値が上昇します",
+    ContentKR = "재련: 아이템의 옵션 수치를 높입니다.",
+    ContentTC = "精鍛——提升物品的詞綴數值",
     TextMapContent = "精锻——提升物品的词缀数值",
     TextMapId = "UIGuide_SeasonEquipment_6"
   },
   UIGuide_SeasonEquipment_7 = {
+    ContentEN = "Enchanting: Replace one existing affix with a new one.",
+    ContentFR = "Enchantement — Remplace un affixe existant par un nouvel affixe.",
+    ContentJP = "エンチャント：エンチャントすると、既存の追加効果1つが新しい追加効果に置き換わります",
+    ContentKR = "마법 부여: 기존 옵션 중 하나를 새로운 옵션으로 교체합니다.",
+    ContentTC = "附魔——用新的詞綴替換一條已有的詞綴",
     TextMapContent = "附魔——用新的词缀替换一条已有的词缀",
     TextMapId = "UIGuide_SeasonEquipment_7"
   },
   UIGuide_SeasonEquipment_8 = {
+    ContentEN = "Tempering: Add a new affix to equipment.",
+    ContentFR = "Trempe — Ajoute un nouvel affixe à l’équipement.",
+    ContentJP = "焼き入れ：焼き入れすると、装備に追加効果を1つ付与できます",
+    ContentKR = "담금질: 장비에 옵션을 1개 추가할 수 있습니다.",
+    ContentTC = "淬鍊——為裝備新增一條詞綴",
     TextMapContent = "淬炼——为装备新增一条词缀",
     TextMapId = "UIGuide_SeasonEquipment_8"
   },
   UIGuide_SeasonQuest_1 = {
+    ContentEN = "Complete key Journey quests and claim their rewards to unlock quests in the next phase.",
+    ContentFR = "Terminez les quêtes de voyage clés et récupérez leurs récompenses pour débloquer les quêtes de l’étape suivante.",
+    ContentJP = "旅路の重要クエストをクリアして報酬を受け取り、次の段階のクエストを解放しよう",
+    ContentKR = "핵심 여정 퀘스트를 완료하고 보상을 수령해 다음 단계 퀘스트를 해제하세요.",
+    ContentTC = "完成旅程關鍵任務並領取獎勵，以解鎖下一階段任務",
     TextMapContent = "完成旅程关键任务并领取奖励，以解锁下一阶段任务",
     TextMapId = "UIGuide_SeasonQuest_1"
   },
   UIGuide_SeasonQuest_2 = {
+    ContentEN = "Complete Journey quests to earn Journey Log, then use it to upgrade Journey Buffs and increase the amount of various items obtained.",
+    ContentFR = "Les bonus de voyage peuvent être améliorés à l’aide de Carnets de voyage obtenus en accomplissant des quêtes de voyage, afin d’augmenter les quantités obtenues de différents objets.",
+    ContentJP = "旅路ボーナスは、旅路クエストの達成で獲得できる旅路記録を使って強化でき、各種アイテムの獲得量を増やせる",
+    ContentKR = "여정 퀘스트를 완료해 획득한 여정 기록으로 여정 버프 레벨을 올리면 각종 아이템을 더 많이 획득할 수 있습니다.",
+    ContentTC = "旅程增益可透過完成旅程任務獲得的旅程記錄升級，以提升各類物品的獲取量",
     TextMapContent = "旅程增益可通过完成旅程任务获得的旅程记录升级，以提升各类物品的获取量",
     TextMapId = "UIGuide_SeasonQuest_2"
   },
   UIGuide_SeasonTalent_1 = {
+    ContentEN = "Complete Commissions and challenges in Helix Labyrinth and Nocturnal Labyrinth to earn Transcendence EXP. Increase your Transcendence Level to obtain Talent Keys, unlock talents, and gain substantial stat bonuses.",
+    ContentFR = "Terminez des missions et relevez les défis de la Faille en spirale et de la Faille cauchemardesque pour obtenir de l’EXP de transcendance.\nAugmentez votre niveau de transcendance pour obtenir des Clés de talent, débloquer des talents et bénéficier d’importants bonus de stats.",
+    ContentJP = "依頼、螺旋の迷境、悪夢の迷境をクリアすると昇華経験値を獲得できる。昇華レベルを上げると天賦の鍵を獲得でき、天賦を解放することで大幅なステータスボーナスを得られる",
+    ContentKR = "의뢰, 나선의 아공간, 악몽의 아공간을 완료하면 승화 경험치를 획득할 수 있으며, 승화 경험치를 모아 승화 레벨을 올리면 특성 비밀키를 획득할 수 있습니다. 특성 비밀키를 사용해 특성을 해제하면 대량의 속성 보너스를 획득할 수 있습니다.",
+    ContentTC = "完成委託、螺旋迷境、夢魘迷境可獲得升華經驗，提升升華等級，可獲得天賦密鑰，以解鎖天賦，獲得大量屬性加成",
     TextMapContent = "完成委托、螺旋迷境、梦魇迷境可获得升华经验，提升升华等级，可获得天赋密钥，以解锁天赋，获得大量属性加成",
     TextMapId = "UIGuide_SeasonTalent_1"
   },
   UIGuide_SeasonTalent_2 = {
+    ContentEN = "After activating a High-Tier Node, use upgrade keys obtained from Helix Labyrinth to level it up. Reaching certain levels unlocks additional stat bonuses.",
+    ContentFR = "Après avoir activé un nœud avancé, utilisez les Clés d’amélioration obtenues dans la Faille en spirale pour améliorer ce nœud. Lorsqu’il atteint certains niveaux, des bonus de stats supplémentaires sont débloqués.",
+    ContentJP = "上級ノードを解放すると、螺旋の迷境で獲得した天賦の鍵を使ってノードを強化できる。ノードが特定のレベルに達すると、追加のステータスボーナスが解放される",
+    ContentKR = "고급 노드를 활성화하면 나선의 아공간에서 획득한 레벨업 비밀키를 사용해 노드를 레벨업할 수 있습니다. 노드 레벨이 일정 레벨에 도달하면 추가 속성 보너스가 해제됩니다.",
+    ContentTC = "激活高級節點後，可使用螺旋迷境獲得的升級密鑰升級節點。節點達到特定等級後，可解鎖額外屬性加成",
     TextMapContent = "激活高级节点后，可使用螺旋迷境获得的升级密钥升级节点。节点达到特定等级后，可解锁额外属性加成",
     TextMapId = "UIGuide_SeasonTalent_2"
   },
@@ -171933,23 +172265,48 @@ Rain also marks the match entering a faster phase, so keep an eye on the remaini
     TextMapId = "UIGuide_Title_Run"
   },
   UIGuide_Title_SeasonAbyss_2 = {
+    ContentEN = "Realm of Plenty",
+    ContentFR = "Faille d’abondance",
+    ContentJP = "豊穣の迷境",
+    ContentKR = "풍요의 아공간",
+    ContentTC = "豐饒的迷境",
     TextMapContent = "丰饶的迷境",
     TextMapId = "UIGuide_Title_SeasonAbyss_2"
   },
   UIGuide_Title_SeasonAbyss_3 = {
+    ContentEN = "Realm of Glory",
+    ContentFR = "Faille de gloire",
+    ContentJP = "栄光の迷境",
+    ContentKR = "영광의 아공간",
+    ContentTC = "榮耀的迷境",
     TextMapContent = "荣耀的迷境",
     TextMapId = "UIGuide_Title_SeasonAbyss_3"
   },
   UIGuide_Title_SeasonBag = {
-    TextMapContent = "赛季背包",
+    ContentEN = "Inventory",
+    ContentFR = "Inventaire",
+    ContentJP = "バックパック",
+    ContentKR = "가방",
+    ContentTC = "背包",
+    TextMapContent = "背包",
     TextMapId = "UIGuide_Title_SeasonBag"
   },
   UIGuide_Title_SeasonBoss_2 = {
+    ContentEN = "Chest Rewards",
+    ContentFR = "Récompenses du coffre",
+    ContentJP = "宝箱報酬",
+    ContentKR = "상자 보상",
+    ContentTC = "寶箱獎勵",
     TextMapContent = "宝箱奖励",
     TextMapId = "UIGuide_Title_SeasonBoss_2"
   },
   UIGuide_Title_SeasonEquipment = {
-    TextMapContent = "赛季装备",
+    ContentEN = "Equipment",
+    ContentFR = "Équipement",
+    ContentJP = "装備",
+    ContentKR = "장비",
+    ContentTC = "裝備",
+    TextMapContent = "装备",
     TextMapId = "UIGuide_Title_SeasonEquipment"
   },
   UIGuide_Title_Shadow_1 = {
@@ -174653,6 +175010,7 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentEN = "Etch your trail into the hearts of your enemies.",
     ContentFR = "Gravez votre trace dans le cœur de vos ennemis.",
     ContentJP = "敵の心に、自分の軌跡を刻み込む。",
+    ContentKR = "적의 마음속에 자기만의 궤적을 새겨라.",
     ContentTC = "在敵人的心頭，刻入自己的軌跡。",
     TextMapContent = "在敌人的心头，刻入自己的轨迹。",
     TextMapId = "UI_Accessory_Desc_21021"
@@ -174661,6 +175019,7 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentEN = "Stardust and fallen feathers scatter behind — embers left behind as faith drifts through the world.",
     ContentFR = "La poussière d’étoiles et les plumes semées dans son sillage sont les braises laissées par une foi répandue à travers le monde.",
     ContentJP = "背後に降り注ぐ星屑と飛羽は、信仰が人の世に広まった時に残されたエンバー。",
+    ContentKR = "등 뒤에 흩날리는 별빛과 깃털은 신앙이 인간 세상에 퍼질 때 남긴 잿불이다.",
     ContentTC = "身後灑落的星塵與飛羽，是信仰播散人間時留下的餘燼。",
     TextMapContent = "身后洒落的星尘与飞羽，是信仰播散人间时留下的余烬。",
     TextMapId = "UI_Accessory_Desc_21022"
@@ -175166,6 +175525,7 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
+    TextMapContent = " ",
     TextMapId = "UI_Accessory_Desc_50004"
   },
   UI_Accessory_Desc_60001 = {
@@ -175174,6 +175534,7 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
+    TextMapContent = " ",
     TextMapId = "UI_Accessory_Desc_60001"
   },
   UI_Accessory_Desc_60002 = {
@@ -179556,6 +179917,7 @@ Lynn's Headpiece
     ContentEN = "Trail of Trouble",
     ContentFR = "Sillage envoûtant",
     ContentJP = "魔女の軌跡",
+    ContentKR = "사악한 궤적",
     ContentTC = "邪魅軌跡",
     TextMapContent = "邪魅轨迹",
     TextMapId = "UI_Accessory_Name_21021"
@@ -179564,6 +179926,7 @@ Lynn's Headpiece
     ContentEN = "Sacred Wake: Opaque White",
     ContentFR = "Sillage sacré – Blanc ivoire",
     ContentJP = "聖潔の軌跡・アイボリー",
+    ContentKR = "성결한 궤적·아이보리",
     ContentTC = "聖潔軌跡·涅白",
     TextMapContent = "圣洁轨迹·涅白",
     TextMapId = "UI_Accessory_Name_21022"
@@ -199502,6 +199865,7 @@ Lynn's Headpiece
     ContentEN = "A Star for the Moon",
     ContentFR = "Vœux aux astres",
     ContentJP = "星月奇譚",
+    ContentKR = "별 헤는 달밤에",
     ContentTC = "摘星祈月",
     TextMapContent = "摘星祈月",
     TextMapId = "UI_Background_Name_7"
@@ -199510,6 +199874,7 @@ Lynn's Headpiece
     ContentEN = "Resonant Orisons",
     ContentFR = "Cloître des prières",
     ContentJP = "祈りの反響",
+    ContentKR = "성음의 회랑",
     ContentTC = "禱音迴廊",
     TextMapContent = "祷音回廊",
     TextMapId = "UI_Background_Name_8"
@@ -200214,10 +200579,20 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
     TextMapId = "UI_Banner_Get_17_2"
   },
   UI_Banner_Get_18_1 = {
+    ContentEN = "Source: A Star for the Moon",
+    ContentFR = "Disponible via « Vœux aux astres »",
+    ContentJP = "イベント「星月奇譚」で獲得",
+    ContentKR = "별 헤는 달밤에 이벤트로 획득",
+    ContentTC = "摘星祈月活動獲取",
     TextMapContent = "摘星祈月活动获取",
     TextMapId = "UI_Banner_Get_18_1"
   },
   UI_Banner_Get_18_2 = {
+    ContentEN = "Source: Resonant Orisons",
+    ContentFR = "Disponible via « Cloître des prières »",
+    ContentJP = "イベント「祈りの反響」で入手",
+    ContentKR = "성음의 회랑 이벤트로 획득",
+    ContentTC = "禱音迴廊活動獲取",
     TextMapContent = "祷音回廊活动获取",
     TextMapId = "UI_Banner_Get_18_2"
   },
@@ -200357,6 +200732,11 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
     TextMapId = "UI_Banner_SubMachinegun"
   },
   UI_Banner_SubPistol = {
+    ContentEN = "Pistol Skin",
+    ContentFR = "Apparence d’arme – Pistolet",
+    ContentJP = "ピストル武器スキン",
+    ContentKR = "권총 코스튬",
+    ContentTC = "手槍武器形象",
     TextMapContent = "手枪武器形象",
     TextMapId = "UI_Banner_SubPistol"
   },
@@ -200388,6 +200768,11 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
     TextMapId = "UI_Banner_SwitchWeapon"
   },
   UI_Banner_Tab_HotSale = {
+    ContentEN = "Popular",
+    ContentFR = "Meilleures ventes",
+    ContentJP = "人気商品",
+    ContentKR = "인기",
+    ContentTC = "熱銷",
     TextMapContent = "热销",
     TextMapId = "UI_Banner_Tab_HotSale"
   },
@@ -200482,6 +200867,11 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
     TextMapId = "UI_Banner_Tab_ReGacha"
   },
   UI_Banner_Tab_ReNew = {
+    ContentEN = "Limited-Time Rerun",
+    ContentFR = "Retour limité",
+    ContentJP = "期間限定復刻",
+    ContentKR = "기간 한정 복각",
+    ContentTC = "限時返場",
     TextMapContent = "限时返场",
     TextMapId = "UI_Banner_Tab_ReNew"
   },
@@ -220707,6 +221097,11 @@ Proceed with the purchase?]],
     TextMapId = "UI_Controller_Go"
   },
   UI_Controller_HideDetails = {
+    ContentEN = "Close Details",
+    ContentFR = "Masquer les détails",
+    ContentJP = "詳細を閉じる",
+    ContentKR = "상세 닫기",
+    ContentTC = "關閉詳情",
     TextMapContent = "关闭详情",
     TextMapId = "UI_Controller_HideDetails"
   },
@@ -221719,18 +222114,38 @@ Proceed with the purchase?]],
     TextMapId = "UI_DGNpc_Name_bodyguard"
   },
   UI_DNASEASONDUNGEON_TYPE_DEFENCE = {
+    ContentEN = "Defence (+Labyrinth Coins)",
+    ContentFR = "Défense (+ de Pièces de la Faille)",
+    ContentJP = "ガード／迷境古銭をより多く獲得",
+    ContentKR = "방어/더 많은 아공간 주화",
+    ContentTC = "扼守/更多迷境古幣",
     TextMapContent = "扼守/更多迷境古币",
     TextMapId = "UI_DNASEASONDUNGEON_TYPE_DEFENCE"
   },
   UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE = {
+    ContentEN = "Expulsion (+Transcendence Gear)",
+    ContentFR = "Expulsion (+ d’équipement transcendant)",
+    ContentJP = "退治／昇華装備をより多く獲得",
+    ContentKR = "격퇴/더 많은 승화 장비",
+    ContentTC = "驅離/更多升華裝備",
     TextMapContent = "驱离/更多升华装备",
     TextMapId = "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE"
   },
   UI_DNASEASONDUNGEON_TYPE_SURVIVAL = {
+    ContentEN = "Expedition (+Transcendence EXP)",
+    ContentFR = "Exploration (+ d’EXP de transcendance)",
+    ContentJP = "探検／昇華経験値をより多く獲得",
+    ContentKR = "탐험/더 많은 승화 경험치",
+    ContentTC = "探險/更多升華經驗",
     TextMapContent = "探险/更多升华经验",
     TextMapId = "UI_DNASEASONDUNGEON_TYPE_SURVIVAL"
   },
   UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO = {
+    ContentEN = "Hedge (+Masterworking Materials)",
+    ContentFR = "Précaution (+ de matériaux de perfectionnement)",
+    ContentJP = "サバイバル／精錬素材をより多く獲得",
+    ContentKR = "생존/더 많은 재련 재료",
+    ContentTC = "避險/更多精鍛材料",
     TextMapContent = "避险/更多精锻材料",
     TextMapId = "UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO"
   },
@@ -221907,7 +222322,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipBaseName_1019 = {
     ContentEN = "Tideworn Earrings",
-    ContentFR = "Boucles d’oreilles d’érosion marine",
+    ContentFR = "Boucles d’érosion marine",
     ContentJP = "海蝕の耳飾り",
     ContentKR = "해식 귀걸이",
     ContentTC = "海蝕耳環",
@@ -221916,7 +222331,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipBaseName_1020 = {
     ContentEN = "Seamist Earrings",
-    ContentFR = "Boucles d’oreilles de brume marine",
+    ContentFR = "Boucles de brume marine",
     ContentJP = "海霧の耳飾り",
     ContentKR = "해무 귀걸이",
     ContentTC = "海霧耳環",
@@ -221925,7 +222340,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipBaseName_1021 = {
     ContentEN = "Siren Earrings",
-    ContentFR = "Boucles d’oreilles de sirène",
+    ContentFR = "Boucles de sirène",
     ContentJP = "セイレーンの耳飾り",
     ContentKR = "세이렌 귀걸이",
     ContentTC = "海妖耳環",
@@ -222042,7 +222457,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1001 = {
     ContentEN = ": Powerful",
-    ContentFR = "– Puissance",
+    ContentFR = "{空格}– Puissance",
     ContentJP = "ハイパワー",
     ContentKR = "강력",
     ContentTC = "強力",
@@ -222051,7 +222466,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1002 = {
     ContentEN = ": Exquisite",
-    ContentFR = "– Raffinement",
+    ContentFR = "{空格}– Raffinement",
     ContentJP = "精巧",
     ContentKR = "정교",
     ContentTC = "精緻",
@@ -222060,7 +222475,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1003 = {
     ContentEN = ": Robust",
-    ContentFR = "– Robustesse",
+    ContentFR = "{空格}– Robustesse",
     ContentJP = "耐摩耗",
     ContentKR = "견실",
     ContentTC = "耐磨",
@@ -222069,7 +222484,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1004 = {
     ContentEN = ": Sharp",
-    ContentFR = "– Tranchant",
+    ContentFR = "{空格}– Tranchant",
     ContentJP = "鋭利",
     ContentKR = "예리",
     ContentTC = "鋒利",
@@ -222078,7 +222493,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1005 = {
     ContentEN = ": Perfect",
-    ContentFR = "– Perfection",
+    ContentFR = "{空格}– Perfection",
     ContentJP = "完璧",
     ContentKR = "완벽",
     ContentTC = "完美",
@@ -222087,7 +222502,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1006 = {
     ContentEN = ": Noble",
-    ContentFR = "– Prestige",
+    ContentFR = "{空格}– Prestige",
     ContentJP = "高貴",
     ContentKR = "고귀",
     ContentTC = "尊貴",
@@ -222096,7 +222511,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1007 = {
     ContentEN = ": Antique",
-    ContentFR = "– Antique",
+    ContentFR = "{空格}– Antique",
     ContentJP = "古代",
     ContentKR = "고대",
     ContentTC = "古老",
@@ -222105,7 +222520,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1008 = {
     ContentEN = ": Exceptional",
-    ContentFR = "– Excellence",
+    ContentFR = "{空格}– Excellence",
     ContentJP = "卓越",
     ContentKR = "탁월",
     ContentTC = "卓越",
@@ -222114,7 +222529,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1009 = {
     ContentEN = ": Massive",
-    ContentFR = "– Massif",
+    ContentFR = "{空格}– Massif",
     ContentJP = "重量",
     ContentKR = "중후",
     ContentTC = "厚重",
@@ -222123,7 +222538,7 @@ Proceed with the purchase?]],
   },
   UI_DNASeasonEquipName_1010 = {
     ContentEN = ": Mysterious",
-    ContentFR = "– Mystère",
+    ContentFR = "{空格}– Mystère",
     ContentJP = "神秘",
     ContentKR = "신비",
     ContentTC = "神秘",
@@ -222395,6 +222810,7 @@ Proceed with the purchase?]],
     ContentEN = "Pressurised Mist Browguard",
     ContentFR = "Diadème de brume comprimée",
     ContentJP = "水霧加圧の額当て",
+    ContentKR = "고압 미스트 이마 보호대",
     ContentTC = "水霧增壓護額",
     TextMapContent = "水雾增压护额",
     TextMapId = "UI_DNASeasonEquipName_SP110003"
@@ -222403,6 +222819,7 @@ Proceed with the purchase?]],
     ContentEN = "Starfall Cloudstep Armour",
     ContentFR = "Plastron de l’ascension stellaire",
     ContentJP = "星降る雲梯の戦甲",
+    ContentKR = "별구름 전투 갑옷",
     ContentTC = "星落梯雲戰甲",
     TextMapContent = "星落梯云战甲",
     TextMapId = "UI_DNASeasonEquipName_SP120003"
@@ -222411,6 +222828,7 @@ Proceed with the purchase?]],
     ContentEN = "Blast Prodigy's Battle Boots",
     ContentFR = "Bottes du génie explosif",
     ContentJP = "ボムの天才の戦靴",
+    ContentKR = "폭파 천재 전투화",
     ContentTC = "爆破天才戰靴",
     TextMapContent = "爆破天才战靴",
     TextMapId = "UI_DNASeasonEquipName_SP140001"
@@ -222419,6 +222837,7 @@ Proceed with the purchase?]],
     ContentEN = "Melodic Cadence Necklace",
     ContentFR = "Collier des variations",
     ContentJP = "変奏楽章の首飾り",
+    ContentKR = "변주 악장 목걸이",
     ContentTC = "變奏樂章項鍊",
     TextMapContent = "变奏乐章项链",
     TextMapId = "UI_DNASeasonEquipName_SP160003"
@@ -222427,6 +222846,7 @@ Proceed with the purchase?]],
     ContentEN = "Blast Prodigy's Necklace",
     ContentFR = "Collier du génie explosif",
     ContentJP = "ボムの天才の首飾り",
+    ContentKR = "폭파 천재 목걸이",
     ContentTC = "爆破天才項鍊",
     TextMapContent = "爆破天才项链",
     TextMapId = "UI_DNASeasonEquipName_SP160004"
@@ -222435,6 +222855,7 @@ Proceed with the purchase?]],
     ContentEN = "Amulet of Purification",
     ContentFR = "Amulette de purification",
     ContentJP = "浄化の護符",
+    ContentKR = "정화의 물결 아뮬렛",
     ContentTC = "淨化滌盪護符",
     TextMapContent = "净化涤荡护符",
     TextMapId = "UI_DNASeasonEquipName_SP210002"
@@ -222443,24 +222864,27 @@ Proceed with the purchase?]],
     ContentEN = "Amulet of the Rallying Cry",
     ContentFR = "Amulette du commandement exalté",
     ContentJP = "情熱の号令の護符",
+    ContentKR = "드높은 호령의 아뮬렛",
     ContentTC = "激昂號令護符",
     TextMapContent = "激昂号令护符",
     TextMapId = "UI_DNASeasonEquipName_SP210003"
   },
   UI_DNASeasonEquip_CrossSeason = {
     ContentEN = [[
-The event has ended. This item cannot be crafted or disassembled.
+The event has ended. This item cannot be modified or disassembled.
 Sell price: 0]],
     ContentFR = "Événement terminé : impossible de modifier ou démanteler cet équipement.\nPrix de vente : 0",
-    ContentJP = "イベント終了：製造・分解はできません。売却価格は0です",
-    ContentTC = "活動已結束：無法打造或分解，售價為0",
-    TextMapContent = "活动已结束：无法打造或分解，售价为0",
+    ContentJP = "イベント終了：改造・分解はできません。売却価格は0です",
+    ContentKR = "이벤트 종료: 개조 및 분해 불가, 판매 가격 0",
+    ContentTC = "活動已結束：無法改造或分解，售價為0",
+    TextMapContent = "活动已结束：无法改造或分解，售价为0",
     TextMapId = "UI_DNASeasonEquip_CrossSeason"
   },
   UI_DNASeasonEquip_EmptyGroove = {
     ContentEN = "Socket",
     ContentFR = "Châsse",
     ContentJP = "ソケット",
+    ContentKR = "소켓",
     ContentTC = "鑲孔",
     TextMapContent = "镶孔",
     TextMapId = "UI_DNASeasonEquip_EmptyGroove"
@@ -222469,6 +222893,7 @@ Sell price: 0]],
     ContentEN = "Equip",
     ContentFR = "Équiper",
     ContentJP = "装備",
+    ContentKR = "장착",
     ContentTC = "裝備",
     TextMapContent = "装备",
     TextMapId = "UI_DNASeasonEquip_Equip"
@@ -222486,6 +222911,7 @@ Sell price: 0]],
     ContentEN = "Filter applied",
     ContentFR = "Filtres appliqués",
     ContentJP = "フィルターを適用しました",
+    ContentKR = "필터가 적용되었습니다.",
     ContentTC = "篩選已應用",
     TextMapContent = "筛选已应用",
     TextMapId = "UI_DNASeasonEquip_FilterToast"
@@ -222503,13 +222929,14 @@ Sell price: 0]],
     ContentEN = "Equipped",
     ContentFR = "Équipé",
     ContentJP = "装着中",
+    ContentKR = "장착 중",
     ContentTC = "裝備中",
     TextMapContent = "装备中",
     TextMapId = "UI_DNASeasonEquip_Location_Equipped"
   },
   UI_DNASeasonEquip_Location_Stash = {
     ContentEN = "Stash",
-    ContentFR = "Coffre",
+    ContentFR = "Coffre{空格}",
     ContentJP = "倉庫",
     ContentKR = "창고",
     ContentTC = "倉庫",
@@ -222519,15 +222946,17 @@ Sell price: 0]],
   UI_DNASeasonEquip_Lock = {
     ContentEN = "Lock",
     ContentFR = "Verrouiller",
-    ContentJP = "ロック",
-    ContentTC = "鎖定",
+    ContentJP = "お気に入り",
+    ContentKR = "잠금",
+    ContentTC = "收藏",
     TextMapContent = "收藏",
     TextMapId = "UI_DNASeasonEquip_Lock"
   },
   UI_DNASeasonEquip_Masterwork = {
     ContentEN = "Masterworking Level: %d",
-    ContentFR = "Perfectionnement – Niv. %d",
+    ContentFR = "Perfectionnement %d",
     ContentJP = "精鍛 Lv.%d",
+    ContentKR = "재련 Lv.%d",
     ContentTC = "精鍛 %d級",
     TextMapContent = "精锻 %d级",
     TextMapId = "UI_DNASeasonEquip_Masterwork"
@@ -222536,6 +222965,7 @@ Sell price: 0]],
     ContentEN = "Power: %d",
     ContentFR = "Puissance : %d",
     ContentJP = "強度 %d",
+    ContentKR = "위력 %d",
     ContentTC = "強度 %d",
     TextMapContent = "强度 %d",
     TextMapId = "UI_DNASeasonEquip_Power_Default"
@@ -222580,6 +223010,7 @@ Sell price: 0]],
     ContentEN = "Transcendence Gear. %s",
     ContentFR = "Équipement transcendant – %s",
     ContentJP = "昇華装備.%s",
+    ContentKR = "승화 장비.%s",
     ContentTC = "升華裝備.%s",
     TextMapContent = "升华装备.%s",
     TextMapId = "UI_DNASeasonEquip_Season"
@@ -222588,6 +223019,7 @@ Sell price: 0]],
     ContentEN = "Dark Golden-tier Equipment. %s",
     ContentFR = "Équipement mythique – %s",
     ContentJP = "ミシック装備.%s",
+    ContentKR = "앤티크 골드 장비.%s",
     ContentTC = "暗金裝備.%s",
     TextMapContent = "暗金装备.%s",
     TextMapId = "UI_DNASeasonEquip_SeasonUniqupeEquip"
@@ -222596,6 +223028,7 @@ Sell price: 0]],
     ContentEN = "Price: %d",
     ContentFR = "Prix de vente : %d",
     ContentJP = "売却価格 %d",
+    ContentKR = "판매 가격 %d",
     ContentTC = "售價 %d",
     TextMapContent = "售价 %d",
     TextMapId = "UI_DNASeasonEquip_SellPrice"
@@ -222694,6 +223127,7 @@ Sell price: 0]],
     ContentEN = "Slot: %s",
     ContentFR = "Emplacement %s",
     ContentJP = "部位 %s",
+    ContentKR = "부위 %s",
     ContentTC = "部位 %s",
     TextMapContent = "部位 %s",
     TextMapId = "UI_DNASeasonEquip_Slot_Unknown"
@@ -222711,6 +223145,7 @@ Sell price: 0]],
     ContentEN = "Switch to Compare",
     ContentFR = "Changer de comparaison",
     ContentJP = "比較を切り替え",
+    ContentKR = "비교 대상 전환",
     ContentTC = "切換對比",
     TextMapContent = "切换对比",
     TextMapId = "UI_DNASeasonEquip_SwitchTip"
@@ -222753,7 +223188,7 @@ Sell price: 0]],
   },
   UI_DNASeasonQuest_CoreQuestTip = {
     ContentEN = "Claim your current quest reward to unlock the next stage",
-    ContentFR = "Récupérez la récompense de la quête actuelle pour débloquer l’étape suivante",
+    ContentFR = "Récupérez la récompense pour débloquer l’étape suivante",
     ContentJP = "現在のクエスト報酬を受け取ると、次の段階が解放される",
     ContentKR = "현재 퀘스트 보상을 수령해 다음 단계를 해제하세요.",
     ContentTC = "領取當前任務獎勵以解鎖下一階段",
@@ -222808,7 +223243,7 @@ Sell price: 0]],
   UI_DNASeasonTier_Name_1 = {
     ContentEN = "Easy",
     ContentFR = "Facile",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>10</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentJP = "イージー",
     ContentKR = "쉬움",
     ContentTC = "簡單",
     TextMapContent = "简单",
@@ -222817,7 +223252,7 @@ Sell price: 0]],
   UI_DNASeasonTier_Name_2 = {
     ContentEN = "Normal",
     ContentFR = "Normal",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>25</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentJP = "ノーマル",
     ContentKR = "일반",
     ContentTC = "普通",
     TextMapContent = "普通",
@@ -222826,7 +223261,7 @@ Sell price: 0]],
   UI_DNASeasonTier_Name_3 = {
     ContentEN = "Difficult",
     ContentFR = "Difficile",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>45</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentJP = "ハード",
     ContentKR = "어려움",
     ContentTC = "困難",
     TextMapContent = "困难",
@@ -222854,44 +223289,44 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>5</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>5</>",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>5</>",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>5</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>5</>",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>5</>",
     TextMapContent = "·获取升华装备强度上限 <Highlight>5</>",
     TextMapId = "UI_DNASeasonTier_Tips_1"
   },
   UI_DNASeasonTier_Tips_10 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+280%</>\n・迷境古銭獲得量 <Highlight>+210%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+140%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+280%</>\n·아공간 주화 획득량 <Highlight>+210%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+140%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté très exigeante : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "非常に歯ごたえのある難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+280%</>\n・迷境古銭の獲得量 <Highlight>+210%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+140%</>\n ・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "매우 도전적인 난이도에 대비해 승화 장비에 \n<Qua0>「담금질」, 「재련」</> 및 <Qua0>「보석 장착」</>하는 것을 추천합니다.\n승화 특성 <Qua0>고급 노드</> 레벨을 더 올린 후 도전하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+280%</>\n·아공간 주화 획득량 <Highlight>+210%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+140%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "極其富有挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "极其富有挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+280%</>\n·迷境古币获取量 <Highlight>+210%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+140%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_10"
   },
   UI_DNASeasonTier_Tips_11 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+320%</>\n・迷境古銭獲得量 <Highlight>+240%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+320%</>\n·아공간 주화 획득량 <Highlight>+240%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+160%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté très exigeante : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "非常に歯ごたえのある難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+320%</>\n・迷境古銭の獲得量 <Highlight>+240%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "매우 도전적인 난이도에 대비해 승화 장비에 \n<Qua0>「담금질」, 「재련」</> 및 <Qua0>「보석 장착」</>하는 것을 추천합니다.\n승화 특성 <Qua0>고급 노드</> 레벨을 더 올린 후 도전하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+320%</>\n·아공간 주화 획득량 <Highlight>+240%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+160%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "極其富有挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "极其富有挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+320%</>\n·迷境古币获取量 <Highlight>+240%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+160%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_11"
   },
   UI_DNASeasonTier_Tips_12 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+360%</>\n・迷境古銭獲得量 <Highlight>+270%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+360%</>\n·아공간 주화 획득량 <Highlight>+270%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+180%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Nearly insurmountable difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents. We recommend attempting this difficulty \nafter obtaining several pieces of <Qua0>equipment with Transcendence Affixes</>.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté presque insurmontable : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\nTentez cette difficulté après avoir obtenu plusieurs <Qua0>équipements avec des affixes transcendés</>\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "非常に挑戦が難しい難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n <Qua0>「昇華追加効果」付き装備</>を数点入手してから挑戦することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+360%</>\n・迷境古銭の獲得量 <Highlight>+270%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "거의 공략할 수 없는 난이도에 대비해 승화 장비에 \n<Qua0>「담금질」, 「재련」</> 및 <Qua0>「보석 장착」</>하는 것을 추천합니다.\n승화 특성 <Qua0>고급 노드</> 레벨을 더 올린 후 도전하는 것을 추천합니다.\n<Qua0>승화 옵션 장비</>를 여러 개 갖춘 후 도전하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+360%</>\n·아공간 주화 획득량 <Highlight>+270%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+180%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "幾乎無法挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n推薦擁有數件<Qua0>升華詞綴裝備</>後嘗試\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "几乎无法挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n推荐拥有数件<Qua0>升华词缀装备</>后尝试\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+360%</>\n·迷境古币获取量 <Highlight>+270%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+180%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_12"
   },
   UI_DNASeasonTier_Tips_13 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+400%</>\n・迷境古銭獲得量 <Highlight>+300%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+400%</>\n·아공간 주화 획득량 <Highlight>+300%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+200%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Insurmountable difficulty.\nRecommended: <Qua0>Temper</> your Transcendence Gear, complete its <Qua0> final masterworking</>, \n<Qua0>socket gems</> into it, and fully upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents. \nWe recommend attempting this difficulty after obtaining several pieces of <Qua0>equipment with Transcendence Affixes</>.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté insurmontable : il est recommandé de <Qua0>tremper l’équipement transcendant et d’effectuer son perfectionnement final</>, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez au maximum les <Qua0>nœuds avancés</> des talents de transcendance\nTentez cette difficulté après avoir obtenu plusieurs <Qua0>équipements avec des affixes transcendés</>\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "挑戦には十分な準備が必要な難易度です。昇華装備の<Qua0>「焼き入れ」と最終段階の「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をすべて強化することをおすすめします。\n <Qua0>「昇華追加効果」付き装備</>を数点入手してから挑戦することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+400%</>\n・迷境古銭の獲得量 <Highlight>+300%</>\n・昇華素材、精錬素材および流光ノ楔の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "도저히 공략할 수 없는 난이도에 대비해 승화 장비에 \n<Qua0>「담금질」, 최종 「재련」</> 및 <Qua0>「보석 장착」</>하는 것을 추천합니다.\n승화 특성 <Qua0>고급 노드</>를 모두 최대 레벨까지 강화하는 것을 추천합니다.\n<Qua0>승화 옵션 장비</>를 여러 개 갖춘 후 도전하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+400%</>\n·아공간 주화 획득량 <Highlight>+300%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+200%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "完全無法挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」、最終「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦完整升級升華天賦中的<Qua0>高級節點</>\n推薦擁有數件<Qua0>升華詞綴裝備</>後嘗試\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "完全无法挑战的难度，推荐对升华装备进行<Qua0>「淬炼」、最终「精锻」</>和<Qua0>「镶嵌」</>\n推荐完整升级升华天赋中的<Qua0>高级节点</>\n推荐拥有数件<Qua0>升华词缀装备</>后尝试\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+400%</>\n·迷境古币获取量 <Highlight>+300%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+200%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_13"
   },
@@ -222899,7 +223334,7 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>10</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>10</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>10</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>10</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>10</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>10</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "·获取升华装备强度上限 <Highlight>10</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_1_2"
@@ -222908,7 +223343,7 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>15</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>15</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>15</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>15</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>15</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>15</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "·获取升华装备强度上限 <Highlight>15</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_2"
@@ -222917,7 +223352,7 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>25</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>25</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>25</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>25</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>25</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>25</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "·获取升华装备强度上限 <Highlight>25</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_2_2"
@@ -222926,7 +223361,7 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>35</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>35</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>35</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>35</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>35</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>35</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "·获取升华装备强度上限 <Highlight>35</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_3"
@@ -222935,7 +223370,7 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>45</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>45</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>45</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>45</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>45</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "·获取升华装备强度上限 <Highlight>45</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_3_2"
@@ -222944,53 +223379,53 @@ Sell price: 0]],
     ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+40%</>\n· Labyrinth Coins gained: <Highlight>+30%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+20%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
     ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+40 %</>\n– Pièces de la Faille obtenues <Highlight>+30 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+20 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
     ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+40%</>\n・迷境古銭獲得量 <Highlight>+30%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+20%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+40%</>\n·아공간 주화 획득량 <Highlight>+30%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+20%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentKR = "·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+40%</>\n·아공간 주화 획득량 <Highlight>+30%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+20%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
     ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+40%</>\n·迷境古币获取量 <Highlight>+30%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+20%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_4"
   },
   UI_DNASeasonTier_Tips_5 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+80%</>\n・迷境古銭獲得量 <Highlight>+60%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+80%</>\n·아공간 주화 획득량 <Highlight>+60%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+40%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+80%</>\n・迷境古銭の獲得量 <Highlight>+60%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "도전적인 난이도에 대비해 승화 장비에 <Qua0>「재련」</>하는 것을 추천합니다.\n승화 특성의 <Qua0>고급 노드</> 레벨업을 시작하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+80%</>\n·아공간 주화 획득량 <Highlight>+60%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+40%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+80%</>\n·迷境古币获取量 <Highlight>+60%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+40%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_5"
   },
   UI_DNASeasonTier_Tips_6 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+120%</>\n・迷境古銭獲得量 <Highlight>+90%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+60%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+120%</>\n·아공간 주화 획득량 <Highlight>+90%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+60%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+120%</>\n・迷境古銭の獲得量 <Highlight>+90%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+60%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "도전적인 난이도에 대비해 승화 장비에 <Qua0>「재련」</>하는 것을 추천합니다.\n승화 특성의 <Qua0>고급 노드</> 레벨업을 시작하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+120%</>\n·아공간 주화 획득량 <Highlight>+90%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+60%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+120%</>\n·迷境古币获取量 <Highlight>+90%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+60%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_6"
   },
   UI_DNASeasonTier_Tips_7 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+160%</>\n・迷境古銭獲得量 <Highlight>+120%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+160%</>\n·아공간 주화 획득량 <Highlight>+120%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+80%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+160%</>\n・迷境古銭の獲得量 <Highlight>+120%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "도전적인 난이도에 대비해 승화 장비에 <Qua0>「재련」</>하는 것을 추천합니다.\n승화 특성의 <Qua0>고급 노드</> 레벨업을 시작하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+160%</>\n·아공간 주화 획득량 <Highlight>+120%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+80%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+160%</>\n·迷境古币获取量 <Highlight>+120%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+80%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_7"
   },
   UI_DNASeasonTier_Tips_8 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+200%</>\n・迷境古銭獲得量 <Highlight>+150%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+200%</>\n·아공간 주화 획득량 <Highlight>+150%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+100%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+200%</>\n・迷境古銭の獲得量 <Highlight>+150%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "도전적인 난이도에 대비해 승화 장비에 <Qua0>「재련」</>하는 것을 추천합니다.\n승화 특성의 <Qua0>고급 노드</> 레벨업을 시작하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+200%</>\n·아공간 주화 획득량 <Highlight>+150%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+100%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+200%</>\n·迷境古币获取量 <Highlight>+150%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+100%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_8"
   },
   UI_DNASeasonTier_Tips_9 = {
-    ContentEN = "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
-    ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
-    ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+240%</>\n・迷境古銭獲得量 <Highlight>+180%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
-    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+240%</>\n·아공간 주화 획득량 <Highlight>+180%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+120%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
-    ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    ContentEN = "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "Difficulté très exigeante : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+    ContentJP = "非常に歯ごたえのある難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+240%</>\n・迷境古銭の獲得量 <Highlight>+180%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ",
+    ContentKR = "매우 도전적인 난이도에 대비해 승화 장비에 \n<Qua0>「담금질」, 「재련」</> 및 <Qua0>「보석 장착」</>하는 것을 추천합니다.\n승화 특성 <Qua0>고급 노드</> 레벨을 더 올린 후 도전하는 것을 추천합니다.\n·획득 가능한 승화 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+240%</>\n·아공간 주화 획득량 <Highlight>+180%</>\n·승화 재료, 재련 재료 및 유광의 쐐기 획득량 <Highlight>+120%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "極其富有挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
     TextMapContent = "极其富有挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+240%</>\n·迷境古币获取量 <Highlight>+180%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+120%</>\n·<Qua2>高品质装备</>掉落几率提升",
     TextMapId = "UI_DNASeasonTier_Tips_9"
   },
@@ -223056,6 +223491,7 @@ Sell price: 0]],
     ContentEN = "Ruby",
     ContentFR = "Rubis",
     ContentJP = "ルビー",
+    ContentKR = "루비",
     ContentTC = "紅寶石",
     TextMapContent = "红宝石",
     TextMapId = "UI_DNASeason_GemShop_1"
@@ -223064,6 +223500,7 @@ Sell price: 0]],
     ContentEN = "Sapphire",
     ContentFR = "Saphirs",
     ContentJP = "サファイア",
+    ContentKR = "사파이어",
     ContentTC = "藍寶石",
     TextMapContent = "蓝宝石",
     TextMapId = "UI_DNASeason_GemShop_2"
@@ -223072,6 +223509,7 @@ Sell price: 0]],
     ContentEN = "Emerald",
     ContentFR = "Émeraudes",
     ContentJP = "エメラルド",
+    ContentKR = "에메랄드",
     ContentTC = "綠寶石",
     TextMapContent = "绿宝石",
     TextMapId = "UI_DNASeason_GemShop_3"
@@ -223080,6 +223518,7 @@ Sell price: 0]],
     ContentEN = "Amethyst",
     ContentFR = "Améthystes",
     ContentJP = "アメジスト",
+    ContentKR = "아메시스트",
     ContentTC = "紫寶石",
     TextMapContent = "紫宝石",
     TextMapId = "UI_DNASeason_GemShop_4"
@@ -223088,6 +223527,7 @@ Sell price: 0]],
     ContentEN = "Topaz",
     ContentFR = "Topazes",
     ContentJP = "トパーズ",
+    ContentKR = "토파즈",
     ContentTC = "黃寶石",
     TextMapContent = "黄宝石",
     TextMapId = "UI_DNASeason_GemShop_5"
@@ -223096,6 +223536,7 @@ Sell price: 0]],
     ContentEN = "Onyx",
     ContentFR = "Onyx",
     ContentJP = "オニキス",
+    ContentKR = "오닉스",
     ContentTC = "黑寶石",
     TextMapContent = "黑宝石",
     TextMapId = "UI_DNASeason_GemShop_6"
@@ -229758,6 +230199,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "精鍛を確定",
+    ContentKR = "재련 확인",
     ContentTC = "確認精鍛",
     TextMapContent = "确认精锻",
     TextMapId = "UI_EquipCraft_ConfirmCraft1"
@@ -229766,6 +230208,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "最終精鍛を確定",
+    ContentKR = "최종 재련 확인",
     ContentTC = "確認最終精鍛",
     TextMapContent = "确认最终精锻",
     TextMapId = "UI_EquipCraft_ConfirmCraft2"
@@ -229774,6 +230217,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "焼き入れを確定",
+    ContentKR = "담금질 확인",
     ContentTC = "確認淬鍊",
     TextMapContent = "确认淬炼",
     TextMapId = "UI_EquipCraft_ConfirmCraft3"
@@ -229782,6 +230226,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "エンチャントを確定",
+    ContentKR = "마법 부여 확인",
     ContentTC = "確認附魔",
     TextMapContent = "确认附魔",
     TextMapId = "UI_EquipCraft_ConfirmCraft4"
@@ -229790,6 +230235,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "ソケットの追加を確定",
+    ContentKR = "소켓 추가 확인",
     ContentTC = "確認添加鑲孔",
     TextMapContent = "确认添加镶孔",
     TextMapId = "UI_EquipCraft_ConfirmCraft5"
@@ -229798,6 +230244,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "装着を確定",
+    ContentKR = "장착 확인",
     ContentTC = "確認鑲嵌",
     TextMapContent = "确认镶嵌",
     TextMapId = "UI_EquipCraft_ConfirmCraft6"
@@ -229806,6 +230253,7 @@ Sell price: 0]],
     ContentEN = "Confirm",
     ContentFR = "Confirmer",
     ContentJP = "取り外しを確定",
+    ContentKR = "제거 확인",
     ContentTC = "確認拆取",
     TextMapContent = "确认拆取",
     TextMapId = "UI_EquipCraft_ConfirmCraft7"
@@ -229820,6 +230268,11 @@ Sell price: 0]],
     TextMapId = "UI_EquipCraft_ConfirmEnhance"
   },
   UI_EquipCraft_EnchantConfirmPrompt = {
+    ContentEN = "You can choose only one affix to replace per piece of equipment. Proceed with enchanting?",
+    ContentFR = "Un seul affixe peut être remplacé par équipement. Confirmer ?",
+    ContentJP = "装備1個につき、置き換える追加効果は1つだけ選べます。エンチャントしますか？",
+    ContentKR = "장비마다 옵션을 하나만 선택해 교체할 수 있습니다. 마법 부여를 진행하시겠습니까?",
+    ContentTC = "每件裝備只能選擇一條詞綴進行替換，是否確認附魔？",
     TextMapContent = "每件装备只能选择一条词缀进行替换，是否确认附魔？",
     TextMapId = "UI_EquipCraft_EnchantConfirmPrompt"
   },
@@ -229845,6 +230298,7 @@ Sell price: 0]],
     ContentEN = "Keep as Is (No Refund)",
     ContentFR = "Conserver l’affixe actuel (matériaux non remboursés)",
     ContentJP = "現状を維持（消費したものは返却されません）",
+    ContentKR = "원래 상태 유지(소모 재료 반환 불가)",
     ContentTC = "保持原狀（不返還消耗）",
     TextMapContent = "保持原状（不返还消耗）",
     TextMapId = "UI_EquipCraft_EnchantNoChange"
@@ -229895,10 +230349,11 @@ Sell price: 0]],
     TextMapId = "UI_EquipCraft_EnchantSelectAffixTitle"
   },
   UI_EquipCraft_EnchantSelectTip = {
-    ContentEN = "You can choose only one affix to replace per piece of equipment. Proceed with enchanting?",
-    ContentFR = "Un seul affixe peut être remplacé par équipement. Confirmer ?",
-    ContentJP = "装備1個につき、置き換える追加効果は1つだけ選べます。エンチャントしますか？",
-    ContentTC = "每件裝備只能選擇一條詞綴進行替換，是否確認附魔？",
+    ContentEN = "Select a new affix",
+    ContentFR = "Sélectionnez un nouvel affixe",
+    ContentJP = "新しい追加効果を1つ選択する",
+    ContentKR = "새로운 옵션 하나를 선택하세요.",
+    ContentTC = "選擇一條新的詞綴",
     TextMapContent = "选择一条新的词缀",
     TextMapId = "UI_EquipCraft_EnchantSelectTip"
   },
@@ -229933,7 +230388,7 @@ Sell price: 0]],
     ContentEN = "Confirm Disassembly",
     ContentFR = "Confirmer",
     ContentJP = "分解を確定",
-    ContentKR = "처분 확인",
+    ContentKR = "분해 확인",
     ContentTC = "確定分解",
     TextMapContent = "确定分解",
     TextMapId = "UI_EquipCraft_RecycleConfirm"
@@ -229942,6 +230397,7 @@ Sell price: 0]],
     ContentEN = "Confirm Sale",
     ContentFR = "Confirmer",
     ContentJP = "売却を確定",
+    ContentKR = "판매 확인",
     ContentTC = "確定出售",
     TextMapContent = "确定出售",
     TextMapId = "UI_EquipCraft_RecycleConfirm2"
@@ -230004,6 +230460,7 @@ Sell price: 0]],
     ContentEN = "Auto-Select",
     ContentFR = "Tout sélectionner",
     ContentJP = "一括選択",
+    ContentKR = "일괄 선택",
     ContentTC = "一鍵選擇",
     TextMapContent = "一键选择",
     TextMapId = "UI_EquipCraft_RecycleSellAutoSelect"
@@ -230011,8 +230468,9 @@ Sell price: 0]],
   UI_EquipCraft_RecycleSellAutoSelectTip = {
     ContentEN = "Automatically selects all items in your Inventory that are not locked",
     ContentFR = "Sélectionne automatiquement tous les objets non verrouillés de l’inventaire",
-    ContentJP = "現在のバックパック内のロックされていないアイテムをすべて自動選択する",
-    ContentTC = "自動選擇所有當前背包中未鎖定的物品",
+    ContentJP = "現在のバッグ内にある未登録のお気に入りアイテムをすべて自動選択する。",
+    ContentKR = "현재 가방에서 잠기지 않은 아이템을 모두 자동으로 선택합니다.",
+    ContentTC = "自動選擇當前背包中所有未收藏的物品",
     TextMapContent = "自动选择当前背包中所有未收藏的物品",
     TextMapId = "UI_EquipCraft_RecycleSellAutoSelectTip"
   },
@@ -230020,6 +230478,7 @@ Sell price: 0]],
     ContentEN = "Select items to salvage",
     ContentFR = "Sélectionnez les objets à recycler",
     ContentJP = "回収するアイテムを選択してください",
+    ContentKR = "처분할 아이템을 선택하세요.",
     ContentTC = "請選擇要回收的物品",
     TextMapContent = "请选择要回收的物品",
     TextMapId = "UI_EquipCraft_RecycleSellHolder"
@@ -230055,7 +230514,7 @@ Sell price: 0]],
     ContentEN = "Masterworking increases an item's affix values",
     ContentFR = "Le perfectionnement augmente la valeur des affixes de l’objet",
     ContentJP = "精鍛すると、アイテムの追加効果の数値が上昇します",
-    ContentKR = "재련은 아이템의 기본 속성과 옵션 수치를 높입니다.",
+    ContentKR = "재련은 아이템의 옵션 수치를 높입니다.",
     ContentTC = "精鍛會提升物品的詞綴數值",
     TextMapContent = "精锻会提升物品的词缀数值",
     TextMapId = "UI_EquipCraft_RefineDesc"
@@ -230136,6 +230595,7 @@ Sell price: 0]],
     ContentEN = "Remove All",
     ContentFR = "Tout retirer",
     ContentJP = "すべて取り外す",
+    ContentKR = "모두 제거",
     ContentTC = "全部拆取",
     TextMapContent = "全部拆取",
     TextMapId = "UI_EquipCraft_SocketDetachConfirm"
@@ -230144,6 +230604,7 @@ Sell price: 0]],
     ContentEN = "Gem Socketing",
     ContentFR = "Sertissage de gemmes",
     ContentJP = "宝石の装着",
+    ContentKR = "보석 장착",
     ContentTC = "寶石鑲嵌",
     TextMapContent = "宝石镶嵌",
     TextMapId = "UI_EquipCraft_SocketDetachTip"
@@ -230179,6 +230640,7 @@ Sell price: 0]],
     ContentEN = "Not Socketed",
     ContentFR = "Aucune gemme sertie",
     ContentJP = "未装着",
+    ContentKR = "미장착",
     ContentTC = "未鑲嵌",
     TextMapContent = "未镶嵌",
     TextMapId = "UI_EquipCraft_SocketInlayUnavailable"
@@ -230230,7 +230692,7 @@ Sell price: 0]],
   },
   UI_EquipCraft_TabWarehouse = {
     ContentEN = "Stash",
-    ContentFR = "Coffre",
+    ContentFR = "Coffre{空格}",
     ContentJP = "倉庫",
     ContentKR = "창고",
     ContentTC = "倉庫",
@@ -230322,6 +230784,7 @@ Sell price: 0]],
     ContentEN = "Select an affix",
     ContentFR = "Sélectionnez l’affixe souhaité",
     ContentJP = "対象の追加効果を選択してください",
+    ContentKR = "대상 옵션을 선택하세요.",
     ContentTC = "請選擇目標詞綴",
     TextMapContent = "请选择目标词缀",
     TextMapId = "UI_EquipCraft_TemperSelectAffixHint"
@@ -230330,6 +230793,7 @@ Sell price: 0]],
     ContentEN = "Selected",
     ContentFR = "Affixe sélectionné",
     ContentJP = "選択中の追加効果",
+    ContentKR = "선택한 옵션",
     ContentTC = "已選擇詞綴",
     TextMapContent = "已选择词缀",
     TextMapId = "UI_EquipCraft_TemperSelectedAffix"
@@ -230356,7 +230820,7 @@ Sell price: 0]],
     ContentEN = "Technique",
     ContentFR = "Technique",
     ContentJP = "技巧",
-    ContentKR = "범용",
+    ContentKR = "기술",
     ContentTC = "技巧",
     TextMapContent = "技巧",
     TextMapId = "UI_EquipCraft_TemperTabGeneral"
@@ -230365,7 +230829,7 @@ Sell price: 0]],
     ContentEN = "Healing",
     ContentFR = "Soins",
     ContentJP = "治癒",
-    ContentKR = "자원",
+    ContentKR = "치유",
     ContentTC = "治癒",
     TextMapContent = "治愈",
     TextMapId = "UI_EquipCraft_TemperTabResource"
@@ -230374,6 +230838,7 @@ Sell price: 0]],
     ContentEN = "Combat Partners",
     ContentFR = "Partenaire de combat",
     ContentJP = "戦友",
+    ContentKR = "협력",
     ContentTC = "協戰",
     TextMapContent = "协战",
     TextMapId = "UI_EquipCraft_TemperTabSupport"
@@ -230382,7 +230847,7 @@ Sell price: 0]],
     ContentEN = "Tactics",
     ContentFR = "Tactique",
     ContentJP = "戦術",
-    ContentKR = "무기",
+    ContentKR = "전술",
     ContentTC = "戰術",
     TextMapContent = "战术",
     TextMapId = "UI_EquipCraft_TemperTabWeapon"
@@ -238120,6 +238585,11 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     TextMapId = "UI_HeadFrame_Des_10042"
   },
   UI_HeadFrame_Des_10054 = {
+    ContentEN = "Valid until the next Leaderboard Settlement.",
+    ContentFR = "Valable jusqu’à la prochaine clôture du classement.",
+    ContentJP = "ランキングの次回集計まで有効。",
+    ContentKR = "다음 랭킹 결산 시까지 유효합니다.",
+    ContentTC = "有效期至下次排行榜結算。",
     TextMapContent = "有效期至下次排行榜结算。",
     TextMapId = "UI_HeadFrame_Des_10054"
   },
@@ -238628,11 +239098,11 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     TextMapId = "UI_HeadFrame_Name_10053"
   },
   UI_HeadFrame_Name_10054 = {
-    ContentEN = "Helix Labyrinth",
-    ContentFR = "Faille en spirale",
-    ContentJP = "螺旋の迷境",
-    ContentKR = "나선의 아공간",
-    ContentTC = "螺旋迷境",
+    ContentEN = "Helix Labyrinth (Limited-Time)",
+    ContentFR = "Faille en spirale (temporaire)",
+    ContentJP = "螺旋の迷境（期間限定）",
+    ContentKR = "나선의 아공간 (기간 한정)",
+    ContentTC = "螺旋迷境（限時）",
     TextMapContent = "螺旋迷境（限时）",
     TextMapId = "UI_HeadFrame_Name_10054"
   },
@@ -238640,7 +239110,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     ContentEN = "A Star for the Moon: White Sakura",
     ContentFR = "Vœux aux astres – Blanc sakura",
     ContentJP = "星月奇譚・チェリーホワイト",
-    ContentKR = "구미호·꽃 그림자",
+    ContentKR = "별 헤는 달밤에·벚꽃",
     ContentTC = "摘星祈月·白櫻",
     TextMapContent = "摘星祈月·白樱",
     TextMapId = "UI_HeadFrame_Name_10055"
@@ -238649,7 +239119,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     ContentEN = "A Star for the Moon: Violet",
     ContentFR = "Vœux aux astres – Pourpre profond",
     ContentJP = "星月奇譚・レッドパープル",
-    ContentKR = "구미호·여우불",
+    ContentKR = "별 헤는 달밤에·보라",
     ContentTC = "摘星祈月·絳紫",
     TextMapContent = "摘星祈月·绛紫",
     TextMapId = "UI_HeadFrame_Name_10056"
@@ -238664,6 +239134,11 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     TextMapId = "UI_HeadFrame_Name_10057"
   },
   UI_HeadFrame_Name_10058 = {
+    ContentEN = "Starlit",
+    ContentFR = "Lueur astrale",
+    ContentJP = "スターライト",
+    ContentKR = "별빛",
+    ContentTC = "星芒",
     TextMapContent = "星芒",
     TextMapId = "UI_HeadFrame_Name_10058"
   },
@@ -241036,7 +241511,7 @@ Leads, Participants, and the Star Performer:
   },
   UI_LimitedPrizePool_AlreadyGet = {
     ContentEN = "Reward already owned",
-    ContentFR = "Déjà en votre possession",
+    ContentFR = "Déjà acquis",
     ContentJP = "この報酬はすでに所持しています",
     ContentKR = "보유 중인 보상입니다.",
     ContentTC = "該獎勵已擁有",
@@ -241083,6 +241558,7 @@ Leads, Participants, and the Star Performer:
     ContentEN = "Source: A Star for the Moon",
     ContentFR = "Disponible via « Vœux aux astres »",
     ContentJP = "イベント「星月奇譚」で獲得",
+    ContentKR = "별 헤는 달밤에 이벤트에서 획득",
     ContentTC = "摘星祈月活動獲取",
     TextMapContent = "摘星祈月活动获取",
     TextMapId = "UI_LimitedPrizePool_Background18_1"
@@ -262732,7 +263208,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
   },
   UI_PersonalPage_DynamicAction = {
     ContentEN = "Animated Posture",
-    ContentFR = "Pose dynamique",
+    ContentFR = "Posture dynamique",
     ContentJP = "動的モーション",
     ContentKR = "다이나믹 동작",
     ContentTC = "動態動作",
@@ -264552,7 +265028,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
   UI_PlayerHead_Des_10034 = {
     ContentEN = "Unlocks Katya as your avatar icon.",
     ContentFR = "Permet de remplacer l’icône d’avatar par celle de Katya.",
-    ContentJP = "アイコンをカーチャの姿に変更できる。",
+    ContentJP = "アイコンをカーチャに変更できる。",
     ContentKR = "프로필을 카지아의 이미지로 변경할 수 있다.",
     ContentTC = "可將頭像更換為卡嘉的形象。",
     TextMapContent = "可将头像更换为卡嘉的形象。",
@@ -264904,7 +265380,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentEN = "Portrait: The Mad Engineer",
     ContentFR = "Portrait : Ingénieure fantasque",
     ContentJP = "狂想のエンジニアの肖像",
-    ContentKR = "카지아의 초상화",
+    ContentKR = "기상천외한 기술자의 초상화",
     ContentTC = "狂想工程師的肖像",
     TextMapContent = "狂想工程师的肖像",
     TextMapId = "UI_PlayerHead_Name_10034"
@@ -265066,7 +265542,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentEN = "Portrait: The Mad Engineer – Angel",
     ContentFR = "Portrait : Ingénieure fantasque – Ange",
     ContentJP = "狂想のエンジニアの肖像・天使",
-    ContentKR = "카지아의 초상화·화려한 차림",
+    ContentKR = "기상천외한 기술자의 초상화·천사",
     ContentTC = "狂想工程師的肖像·天使",
     TextMapContent = "狂想工程师的肖像·天使",
     TextMapId = "UI_PlayerHead_Name_20017"
@@ -265075,6 +265551,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentEN = "Portrait: The Huaxu Apothecary – Moonlit",
     ContentFR = "Portrait : Apothicaire de Huaxu – Lueur lunaire",
     ContentJP = "華胥薬師の肖像・月華",
+    ContentKR = "화서 약사의 초상화·달빛",
     ContentTC = "華胥藥師的肖像·月華",
     TextMapContent = "华胥药师的肖像·月华",
     TextMapId = "UI_PlayerHead_Name_20018"
@@ -265083,6 +265560,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentEN = "Portrait: The Perfect Maid – Moonlit",
     ContentFR = "Portrait : La servante parfaite – Lueur lunaire",
     ContentJP = "完璧なメイドの肖像・月華",
+    ContentKR = "완벽한 하녀의 초상화·달빛",
     ContentTC = "完美女僕的肖像·月華",
     TextMapContent = "完美女仆的肖像·月华",
     TextMapId = "UI_PlayerHead_Name_20019"
@@ -266801,7 +267279,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentEN = "Kitty in Pink",
     ContentFR = "Frimousse féline rose",
     ContentJP = "ピンクのネコ顔",
-    ContentKR = "고양이의 응시",
+    ContentKR = "분홍 냐옹",
     ContentTC = "粉紅貓貓頭",
     TextMapContent = "粉红猫猫头",
     TextMapId = "UI_PlayerHead_Name_30192"
@@ -266915,6 +267393,11 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapId = "UI_PleaseInput_2"
   },
   UI_PopUpTitle_NestBoss_NoKeys = {
+    ContentEN = "Not Enough Keys",
+    ContentFR = "Clés insuffisantes",
+    ContentJP = "鍵不足",
+    ContentKR = "열쇠 부족",
+    ContentTC = "鑰匙不足",
     TextMapContent = "钥匙不足",
     TextMapId = "UI_PopUpTitle_NestBoss_NoKeys"
   },
@@ -266937,24 +267420,29 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapId = "UI_PopUp_ExtraExcelWeapon_ResourceConsume"
   },
   UI_PopUp_NestBoss_NoKeys = {
+    ContentEN = "You don't have enough Keys. You won't receive any rewards for completing the challenge. Continue anyway?",
+    ContentFR = "Sans suffisamment de clés, vous ne pourrez pas obtenir les récompenses. Continuer ?",
+    ContentJP = "所持している鍵が不足しています。このまま挑戦をクリアしても報酬を獲得できません。それでも続けますか？",
+    ContentKR = "현재 보유한 열쇠가 부족해 도전을 완료해도 보상을 받을 수 없습니다. 그래도 계속하시겠습니까?",
+    ContentTC = "當前持有的鑰匙數量不足，完成挑戰將無法獲取獎勵，是否繼續？",
     TextMapContent = "当前持有的钥匙数量不足，完成挑战将无法获取奖励，是否继续？",
     TextMapId = "UI_PopUp_NestBoss_NoKeys"
   },
   UI_PopUp_TempBag_Full = {
-    ContentEN = "You have unclaimed items in your Temporary Inventory. You won't receive rewards of the same type from this challenge!",
-    ContentFR = "L’inventaire temporaire contient des objets non récupérés. Vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !",
-    ContentJP = "臨時バックパックに未受取のアイテムがあるため、今回の挑戦では同種の報酬を獲得できません！",
-    ContentKR = "임시 가방에 수령하지 않은 아이템이 있으니, 이번 도전에서는 같은 종류의 보상을 획득할 수 없습니다!",
-    ContentTC = "臨時背包中存在未領取的物品，本次挑戰將無法獲取同類獎勵！",
+    ContentEN = "Please collect the items in your Temporary Inventory first, or you won't receive rewards of the same type from this challenge!",
+    ContentFR = "Récupérez d’abord les objets de l’inventaire temporaire, sinon vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !",
+    ContentJP = "臨時バッグ内のアイテムを先に整理してください。整理しない場合、今回の挑戦では同種の報酬を獲得できません！",
+    ContentKR = "임시 가방에 남아 있는 아이템을 먼저 정리해 주세요. 미정리 시 이번 도전에서 같은 종류의 보상을 획득할 수 없습니다!",
+    ContentTC = "請優先清理臨時背包中的物品，否則本次挑戰將無法獲取同類獎勵！",
     TextMapContent = "请优先清理临时背包中的物品，否则本次挑战将无法获取同类奖励！",
     TextMapId = "UI_PopUp_TempBag_Full"
   },
   UI_PopUp_TempBag_Full_Popup = {
-    ContentEN = "<Highlight>You have unclaimed items in your Temporary Inventory. You won't receive rewards of the same type from this challenge!</>",
-    ContentFR = "<Highlight>L’inventaire temporaire contient des objets non récupérés. Vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !</>",
-    ContentJP = " <Highlight>臨時バックパックに未受取のアイテムがあるため、今回の挑戦では同種の報酬を獲得できません！</>",
-    ContentKR = "<Highlight>임시 가방에 수령하지 않은 아이템이 있으니, 이번 도전에서는 같은 종류의 보상을 획득할 수 없습니다!</>",
-    ContentTC = " <Highlight>臨時背包中存在未領取的物品，本次挑戰將無法獲取同類獎勵！</>",
+    ContentEN = "<Highlight>You won't be able to receive certain rewards from this challenge! Please collect the unclaimed items in your Temporary Inventory first.</>",
+    ContentFR = "<Highlight>Vous ne pourrez pas obtenir certaines récompenses lors de ce défi ! Récupérez d’abord les objets en attente dans l’inventaire temporaire.</>",
+    ContentJP = "<Highlight>今回の挑戦では一部の報酬を獲得できません！臨時バッグ内の未受取アイテムを先に整理してください</>",
+    ContentKR = "<Highlight>이번 도전에서 일부 보상을 획득할 수 없습니다! 임시 가방에 미수령 아이템을 먼저 수령해 주세요.</>",
+    ContentTC = "<Highlight>本次挑戰將無法獲取部分獎勵！請優先清理臨時背包中未領取的物品</>",
     TextMapContent = " <Highlight>本次挑战将无法获取部分奖励！请优先清理临时背包中未领取的物品</>",
     TextMapId = "UI_PopUp_TempBag_Full_Popup"
   },
@@ -270257,11 +270745,11 @@ But Vergilius and I had already put a plan in place.]],
     TextMapId = "UI_Rift_MainControlRoleGroup"
   },
   UI_Rift_MaterialRiftDesc = {
-    ContentEN = "Explore the labyrinth stage by stage and complete extra challenges to earn more upgrade materials.",
-    ContentFR = "Explorez la Faille étage par étage, relevez des défis supplémentaires et obtenez davantage de matériaux de progression.",
-    ContentJP = "迷境を一層ずつ探索し、追加のチャレンジを達成して、より多くの育成素材を獲得しよう。",
-    ContentKR = "아공간을 차례로 돌파하고, 추가 도전을 완료해 더 많은 육성 재료를 획득하세요.",
-    ContentTC = "逐層探索迷境，完成額外挑戰，獲取更多養成材料。",
+    ContentEN = "Progress through Stages to earn ascension materials and unlock higher difficulties. Complete additional challenges along the way to earn more materials and progress faster.",
+    ContentFR = "Explorez la Faille étage par étage. Terminez les étages pour obtenir des matériaux de progression et débloquer des niveaux de difficulté supérieurs. Relevez des défis supplémentaires en chemin pour obtenir encore plus de matériaux et progresser plus rapidement.",
+    ContentJP = "迷境を1階層ずつ探索し、クリアして育成素材を獲得しよう。さらに、高難易度を解放できる。探索中に追加チャレンジを達成すると、より多くの素材報酬を獲得でき、効率よく強化できる。",
+    ContentKR = "아공간을 차례로 돌파하고 클리어하며 육성 재료를 획득해 더 높은 난이도를 해제하세요. 도전 중 추가 도전까지 완료하면 더 많은 재료 보상을 획득하고 더욱 빠르게 성장할 수 있습니다.",
+    ContentTC = "逐層探索迷境，通關獲取養成材料，解鎖更高難度。過程中完成額外挑戰，還可贏取更多材料獎勵，快速提升。",
     TextMapContent = "逐层探索迷境，通关获取养成材料，解锁更高难度。过程中完成额外挑战，还可赢取更多材料奖励，快速提升。",
     TextMapId = "UI_Rift_MaterialRiftDesc"
   },
@@ -270278,6 +270766,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Realm of Plenty – Stage %d",
     ContentFR = "Faille d’abondance – Étage %d",
     ContentJP = "豊穣の迷境 - %d層",
+    ContentKR = "풍요의 아공간 - %d층",
     ContentTC = "豐饒的迷境 - %d層",
     TextMapContent = "丰饶的迷境 - %d层",
     TextMapId = "UI_Rift_MaterialRiftName_2"
@@ -270390,22 +270879,31 @@ But Vergilius and I had already put a plan in place.]],
     TextMapContent = "奖励会以邮件形式发放",
     TextMapId = "UI_Rift_RankRewardMailTip"
   },
+  UI_Rift_RankRewardPeriodEnded = {
+    ContentEN = "Period Ended",
+    ContentFR = "Période terminée",
+    ContentJP = "今回の開催は終了しました",
+    ContentKR = "이미 종료되었습니다.",
+    ContentTC = "本期已結束",
+    TextMapContent = "本期已结束",
+    TextMapId = "UI_Rift_RankRewardPeriodEnded"
+  },
   UI_Rift_RankRewardPreviewDesc = {
-    ContentEN = "Awarded for a top %s overall ranking / a rank of %s in Character Group A",
-    ContentFR = "Pour les %s premiers du classement général / les %s premiers du groupe A",
-    ContentJP = "総合ランキング上位%s名／キャラクターAグループ上位%s名が獲得",
-    ContentKR = "종합 랭킹 상위 %s명 / 캐릭터 A조 %s명에게 지급",
-    ContentTC = "總上榜前%s名/角色A組%s名獲得",
-    TextMapContent = "总上榜前%s名/角色A组%s名获得限时头像框",
+    ContentEN = "Rank in the top %s in Overall Ranking or the top %s in any character group Ranking to earn a limited-time Avatar Frame.",
+    ContentFR = "Les %s premiers du classement général ou les %s premiers de chaque classement par groupe de personnages peuvent obtenir un cadre d’avatar temporaire.",
+    ContentJP = "総合ランキングで%s位以内、またはいずれかのキャラクター別ランキングで%s位以内に入賞すると、期間限定のアイコンフレームを獲得できます。\n",
+    ContentKR = "종합 랭킹 상위 %s명 또는 임의의 캐릭터 그룹 랭킹에서 상위 %s명은\n기간 한정 프로필 프레임을 획득할 수 있습니다.",
+    ContentTC = "總榜前%s名或任一角色分組榜前%s名，可獲得限時頭像框。",
+    TextMapContent = "总榜前%s名或任一角色分组榜前%s名，可获得限时头像框。",
     TextMapId = "UI_Rift_RankRewardPreviewDesc"
   },
   UI_Rift_RankRiftDesc = {
-    ContentEN = "Take on powerful foes in timed challenges, reach higher stages and compete for a place on the seasonal leaderboard.",
-    ContentFR = "Affrontez de puissants ennemis dans un temps limité, atteignez des étages toujours plus élevés et visez une meilleure place au classement de saison.",
-    ContentJP = "制限時間内に強敵に挑み、より高い階層を目指して、シーズンランキングを競おう。",
-    ContentKR = "제한 시간 안에 강적을 처치하고 더 높은 층수를 돌파해 시즌 랭킹에 도전하세요!",
-    ContentTC = "限時挑戰強敵，衝擊更高層數，角逐賽季排行。",
-    TextMapContent = "提升实力不断挑战强敌，刷新成绩，角逐赛季排行与荣耀。荣耀迷境不设通关奖励，排行榜周期结算时将发放限时荣耀类奖励。",
+    ContentEN = "Grow stronger and keep challenging powerful enemies to improve your score, climb the ranks, and earn glory. Realm of Glory grants no rewards for clearing Stages. Limited-time Glory Rewards will be distributed at the end of each Leaderboard cycle.",
+    ContentFR = "Renforcez-vous et affrontez sans cesse de puissants ennemis pour améliorer votre score, grimper au classement et viser la gloire. La Faille de gloire n’accorde aucune récompense lorsque vous terminez un étage. Des récompenses de gloire temporaires sont distribuées à chaque clôture du classement.",
+    ContentJP = "戦力を高めて強敵に挑み、スコアを更新しながら、シーズンランキングで栄光を競おう。栄光の迷境にはクリア報酬はなく、ランキングの集計期間終了時に期間限定の栄誉報酬が配布される。",
+    ContentKR = "실력을 키워 강력한 적에 끊임없이 도전하고 기록을 경신하며 랭킹의 정상을 노려 보세요. 영광의 아공간은 별도의 클리어 보상이 없으며, 랭킹 주기 결산 시 기간 한정 영예 보상이 지급됩니다.",
+    ContentTC = "提升實力不斷挑戰強敵，刷新成績，角逐排行與榮耀。榮耀迷境不設通關獎勵，排行榜週期結算時將發放限時榮耀類獎勵。",
+    TextMapContent = "提升实力不断挑战强敌，刷新成绩，角逐排行与荣耀。荣耀迷境不设通关奖励，排行榜周期结算时将发放限时荣耀类奖励。",
     TextMapId = "UI_Rift_RankRiftDesc"
   },
   UI_Rift_RankRiftName = {
@@ -270421,6 +270919,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Realm of Glory – Stage %d",
     ContentFR = "Faille de gloire – Étage %d",
     ContentJP = "栄光の迷境 - %d層",
+    ContentKR = "영광의 아공간 - %d층",
     ContentTC = "榮耀的迷境 - %d層",
     TextMapContent = "荣耀的迷境 - %d层",
     TextMapId = "UI_Rift_RankRiftName_2"
@@ -274106,6 +274605,11 @@ But Vergilius and I had already put a plan in place.]],
     TextMapId = "UI_SeasonBag_Craft"
   },
   UI_SeasonBag_CraftToast_FeatureUnavailable = {
+    ContentEN = "Equipment Modification Configuration Error",
+    ContentFR = "Modification d’équipement indisponible : erreur de configuration",
+    ContentJP = "装備改造の設定に誤りがあります",
+    ContentKR = "장비 개조 설정에 오류가 있습니다.",
+    ContentTC = "裝備改造配置有誤",
     TextMapContent = "装备改造配置有误",
     TextMapId = "UI_SeasonBag_CraftToast_FeatureUnavailable"
   },
@@ -274113,6 +274617,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "This equipment has reached its socket limit",
     ContentFR = "Nombre maximal de châsses atteint",
     ContentJP = "この装備のソケット数は上限に達しています",
+    ContentKR = "해당 장비는 소켓 수가 최대치에 도달했습니다.",
     ContentTC = "當前裝備已達鑲孔上限",
     TextMapContent = "当前装备已达镶孔上限",
     TextMapId = "UI_SeasonBag_CraftToast_Limit_PunchAdd"
@@ -274121,6 +274626,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "No gems can currently be removed",
     ContentFR = "Aucune gemme à retirer",
     ContentJP = "取り外せる宝石がありません",
+    ContentKR = "현재 제거할 수 있는 보석이 없습니다.",
     ContentTC = "當前沒有可拆取的寶石",
     TextMapContent = "当前没有可拆取的宝石",
     TextMapId = "UI_SeasonBag_CraftToast_NoDetachableInlay"
@@ -274129,15 +274635,17 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "No sockets are currently available",
     ContentFR = "Aucune châsse disponible pour le sertissage",
     ContentJP = "装着可能なソケットがありません",
+    ContentKR = "현재 보석을 장착할 수 있는 소켓이 없습니다.",
     ContentTC = "當前沒有可鑲嵌的鑲孔",
     TextMapContent = "当前没有可镶嵌的镶孔",
     TextMapId = "UI_SeasonBag_CraftToast_NoEmptySocket"
   },
   UI_SeasonBag_CraftToast_NotEquip_CannotRecycle = {
-    ContentEN = "Only equipment can be salvaged",
-    ContentFR = "Seuls les équipements peuvent être recyclés",
-    ContentJP = "装備以外のアイテムは回収できません",
-    ContentTC = "非裝備道具不可回收",
+    ContentEN = "Cannot be salvaged",
+    ContentFR = "Cet objet ne peut pas être recyclé",
+    ContentJP = "このアイテムは回収できません",
+    ContentKR = "해당 아이템은 처분할 수 없습니다.",
+    ContentTC = "該道具不可回收",
     TextMapContent = "该道具不可回收",
     TextMapId = "UI_SeasonBag_CraftToast_NotEquip_CannotRecycle"
   },
@@ -274145,22 +274653,25 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Transcendence Gear from a previous season cannot be disassembled",
     ContentFR = "Équipement d’une saison précédente : démantèlement impossible",
     ContentJP = "旧昇華装備は分解できません",
-    ContentTC = "舊升華裝備不可分解",
-    TextMapContent = "旧升华装备不可分解",
+    ContentKR = "이전 승화 장비는 분해할 수 없습니다.",
+    ContentTC = "舊升華裝備無法分解",
+    TextMapContent = "旧升华装备无法分解",
     TextMapId = "UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown"
   },
   UI_SeasonBag_CraftToast_OldSeason_CannotCraft = {
-    ContentEN = "This crafting operation is not available for Transcendence Gear from a previous season",
+    ContentEN = "This modification is not available for Transcendence Gear from a previous season",
     ContentFR = "Équipement d’une saison précédente : modification impossible",
     ContentJP = "旧昇華装備にはこの加工を行えません",
-    ContentTC = "舊升華裝備不可進行當前打造",
-    TextMapContent = "旧升华装备不可进行当前打造",
+    ContentKR = "이전 승화 장비는 해당 개조를 진행할 수 없습니다.",
+    ContentTC = "舊升華裝備無法進行當前改造",
+    TextMapContent = "旧升华装备无法进行当前改造",
     TextMapId = "UI_SeasonBag_CraftToast_OldSeason_CannotCraft"
   },
   UI_SeasonBag_CraftToast_SelectEquip_Enchant = {
     ContentEN = "Select equipment to enchant",
     ContentFR = "Sélectionnez d’abord l’équipement à enchanter",
     ContentJP = "先にエンチャントする装備を選択してください",
+    ContentKR = "우선 마법을 부여할 장비를 선택하세요.",
     ContentTC = "請先選擇要附魔的裝備",
     TextMapContent = "请先选择要附魔的装备",
     TextMapId = "UI_SeasonBag_CraftToast_SelectEquip_Enchant"
@@ -274169,6 +274680,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select equipment to masterwork",
     ContentFR = "Sélectionnez d’abord l’équipement à perfectionner",
     ContentJP = "先に精鍛する装備を選択してください",
+    ContentKR = "우선 재련할 장비를 선택하세요.",
     ContentTC = "請先選擇要精鍛的裝備",
     TextMapContent = "请先选择要精锻的装备",
     TextMapId = "UI_SeasonBag_CraftToast_SelectEquip_Masterwork"
@@ -274177,6 +274689,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select equipment to salvage",
     ContentFR = "Sélectionnez d’abord l’équipement à recycler",
     ContentJP = "先に回収する装備を選択してください",
+    ContentKR = "우선 처분할 장비를 선택하세요.",
     ContentTC = "請先選擇要回收的裝備",
     TextMapContent = "请先选择要回收的装备",
     TextMapId = "UI_SeasonBag_CraftToast_SelectEquip_Recycle"
@@ -274185,6 +274698,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select equipment to temper",
     ContentFR = "Sélectionnez d’abord l’équipement à tremper",
     ContentJP = "先に焼き入れする装備を選択してください",
+    ContentKR = "우선 담금질할 장비를 선택하세요.",
     ContentTC = "請先選擇要淬鍊的裝備",
     TextMapContent = "请先选择要淬炼的装备",
     TextMapId = "UI_SeasonBag_CraftToast_SelectEquip_Temper"
@@ -274193,6 +274707,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select the affix you want to replace",
     ContentFR = "Sélectionnez l’affixe à enchanter",
     ContentJP = "エンチャントする追加効果を選択してください",
+    ContentKR = "마법 부여할 옵션을 선택하세요.",
     ContentTC = "請選擇要附魔的詞綴",
     TextMapContent = "请选择要附魔的词缀",
     TextMapId = "UI_SeasonBag_CraftToast_Select_EnchantAffix"
@@ -274201,6 +274716,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select an enchantment result to apply",
     ContentFR = "Sélectionnez le résultat souhaité",
     ContentJP = "エンチャントで置き換える結果を選択してください",
+    ContentKR = "교체할 마법 부여 결과를 선택하세요.",
     ContentTC = "請選擇附魔替換結果",
     TextMapContent = "请选择附魔替换结果",
     TextMapId = "UI_SeasonBag_CraftToast_Select_EnchantCandidate"
@@ -274209,6 +274725,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select a tempering affix",
     ContentFR = "Sélectionnez l’affixe à tremper",
     ContentJP = "焼き入れの追加効果を選択してください",
+    ContentKR = "담금질할 옵션을 선택하세요.",
     ContentTC = "請選擇淬鍊詞綴",
     TextMapContent = "请选择淬炼词缀",
     TextMapId = "UI_SeasonBag_CraftToast_Select_TemperAffix"
@@ -274217,6 +274734,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Disassembly Successful",
     ContentFR = "Démantèlement réussi",
     ContentJP = "分解しました",
+    ContentKR = "분해 성공",
     ContentTC = "分解成功",
     TextMapContent = "分解成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_Breakdown"
@@ -274225,6 +274743,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Enchanting Successful",
     ContentFR = "Enchantement réussi",
     ContentJP = "エンチャントしました",
+    ContentKR = "마법 부여 성공",
     ContentTC = "附魔成功",
     TextMapContent = "附魔成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_Enchant"
@@ -274233,6 +274752,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Masterworking Successful",
     ContentFR = "Perfectionnement réussi",
     ContentJP = "精鍛しました",
+    ContentKR = "재련 성공",
     ContentTC = "精鍛成功",
     TextMapContent = "精锻成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_Masterwork"
@@ -274241,6 +274761,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Socket Addition Successful",
     ContentFR = "Châsse ajoutée",
     ContentJP = "ソケットを追加しました",
+    ContentKR = "소켓 추가 성공",
     ContentTC = "添加鑲孔成功",
     TextMapContent = "添加镶孔成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_PunchAdd"
@@ -274249,6 +274770,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Removal Successful",
     ContentFR = "Retrait réussi",
     ContentJP = "取り外しました",
+    ContentKR = "제거 성공",
     ContentTC = "拆取成功",
     TextMapContent = "拆取成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_PunchDetach"
@@ -274257,6 +274779,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Socketing Successful",
     ContentFR = "Sertissage réussi",
     ContentJP = "装着しました",
+    ContentKR = "보석 장착 성공",
     ContentTC = "鑲嵌成功",
     TextMapContent = "镶嵌成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_PunchInlay"
@@ -274265,6 +274788,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Sold",
     ContentFR = "Vente réussie",
     ContentJP = "売却しました",
+    ContentKR = "판매 성공",
     ContentTC = "出售成功",
     TextMapContent = "出售成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_Sell"
@@ -274273,6 +274797,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Tempering Successful",
     ContentFR = "Trempe réussie",
     ContentJP = "焼き入れしました",
+    ContentKR = "담금질 성공",
     ContentTC = "淬鍊成功",
     TextMapContent = "淬炼成功",
     TextMapId = "UI_SeasonBag_CraftToast_Success_Temper"
@@ -274281,6 +274806,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "This equipment cannot be enchanted",
     ContentFR = "Cet équipement ne peut pas être enchanté",
     ContentJP = "対象の装備はエンチャントできません",
+    ContentKR = "대상 장비는 마법 부여를 할 수 없습니다.",
     ContentTC = "目標裝備不支持附魔",
     TextMapContent = "目标装备不支持附魔",
     TextMapId = "UI_SeasonBag_CraftToast_Unsupported_Enchant"
@@ -274289,6 +274815,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "This equipment cannot be masterworked",
     ContentFR = "Cet équipement ne peut pas être perfectionné",
     ContentJP = "対象の装備は精鍛できません",
+    ContentKR = "대상 장비는 재련할 수 없습니다.",
     ContentTC = "目標裝備不支持精鍛",
     TextMapContent = "目标装备不支持精锻",
     TextMapId = "UI_SeasonBag_CraftToast_Unsupported_Masterwork"
@@ -274297,14 +274824,16 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "This equipment cannot be socketed",
     ContentFR = "Cet équipement ne permet pas le sertissage",
     ContentJP = "対象の装備にはソケットの加工ができません",
-    ContentTC = "目標裝備不支持鑲嵌打造",
-    TextMapContent = "目标装备不支持镶嵌打造",
+    ContentKR = "대상 장비는 보석을 장착할 수 없습니다.",
+    ContentTC = "目標裝備不支持鑲嵌",
+    TextMapContent = "目标装备不支持镶嵌",
     TextMapId = "UI_SeasonBag_CraftToast_Unsupported_PunchInlay"
   },
   UI_SeasonBag_CraftToast_Unsupported_Temper = {
     ContentEN = "This equipment cannot be tempered",
     ContentFR = "Cet équipement ne peut pas être trempé",
     ContentJP = "対象の装備は焼き入れできません",
+    ContentKR = "대상 장비는 담금질할 수 없습니다.",
     ContentTC = "目標裝備不支持淬鍊",
     TextMapContent = "目标装备不支持淬炼",
     TextMapId = "UI_SeasonBag_CraftToast_Unsupported_Temper"
@@ -274331,7 +274860,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "No Equipment Buffs",
     ContentFR = "Aucun bonus d’équipement",
     ContentJP = "装備の強化効果がありません",
-    ContentKR = "장비가 없습니다.",
+    ContentKR = "장비 버프가 없습니다.",
     ContentTC = "暫無裝備增益",
     TextMapContent = "暂无装备增益",
     TextMapId = "UI_SeasonBag_EquipBuff_Empty"
@@ -274412,6 +274941,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Select",
     ContentFR = "Sélectionner",
     ContentJP = "選択",
+    ContentKR = "선택",
     ContentTC = "選擇",
     TextMapContent = "选择",
     TextMapId = "UI_SeasonBag_Select"
@@ -274427,7 +274957,7 @@ But Vergilius and I had already put a plan in place.]],
   },
   UI_SeasonBag_Stash = {
     ContentEN = "Stash",
-    ContentFR = "Coffre",
+    ContentFR = "Coffre{空格}",
     ContentJP = "倉庫",
     ContentKR = "창고",
     ContentTC = "倉庫",
@@ -274501,7 +275031,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Equipment Buffs",
     ContentFR = "Bonus d’équipement",
     ContentJP = "装備の強化効果",
-    ContentKR = "장비 속성",
+    ContentKR = "장비 버프",
     ContentTC = "裝備增益",
     TextMapContent = "装备增益",
     TextMapId = "UI_SeasonBag_Tab_EquipBuff"
@@ -274510,7 +275040,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Gear Set 1",
     ContentFR = "Groupe d’équipements 1",
     ContentJP = "戦友装備セット01",
-    ContentKR = "협력 동료 01",
+    ContentKR = "협력 장비 그룹 01",
     ContentTC = "協戰裝備組01",
     TextMapContent = "协战装备组01",
     TextMapId = "UI_SeasonBag_Tab_EquipGroup01"
@@ -274519,7 +275049,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Gear Set 2",
     ContentFR = "Groupe d’équipements 2",
     ContentJP = "戦友装備セット02",
-    ContentKR = "협력 동료 02",
+    ContentKR = "협력 장비 그룹 02",
     ContentTC = "協戰裝備組02",
     TextMapContent = "协战装备组02",
     TextMapId = "UI_SeasonBag_Tab_EquipGroup02"
@@ -274554,7 +275084,7 @@ But Vergilius and I had already put a plan in place.]],
   UI_SeasonBag_Tip_BagFull = {
     ContentEN = "Inventory full",
     ContentFR = "Inventaire plein",
-    ContentJP = "バックパックがいっぱいです",
+    ContentJP = "パックがいっぱいです",
     ContentKR = "가방 가득 참",
     ContentTC = "背包已滿",
     TextMapContent = "背包已满",
@@ -274627,6 +275157,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Transcendence Gear: storage full",
     ContentFR = "Limite d’équipements transcendants atteinte",
     ContentJP = "昇華装備がいっぱいです",
+    ContentKR = "승화 장비 가득 참",
     ContentTC = "升華裝備已滿",
     TextMapContent = "升华装备已满",
     TextMapId = "UI_SeasonBag_Toast_BagFull_01"
@@ -274635,6 +275166,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Transcendence Gear for Combat Partners: storage full",
     ContentFR = "Limite d’équipements de partenaires atteinte",
     ContentJP = "戦友の昇華装備がいっぱいです",
+    ContentKR = "협력 승화 장비 가득 참",
     ContentTC = "協戰升華裝備已滿",
     TextMapContent = "协战升华装备已满",
     TextMapId = "UI_SeasonBag_Toast_BagFull_02"
@@ -274643,6 +275175,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Socketables: storage full",
     ContentFR = "Limite de gemmes atteinte",
     ContentJP = "装着アイテムがいっぱいです",
+    ContentKR = "장착 아이템 가득 참",
     ContentTC = "鑲嵌物已滿",
     TextMapContent = "镶嵌物已满",
     TextMapId = "UI_SeasonBag_Toast_BagFull_03"
@@ -274651,6 +275184,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Consumables: storage full",
     ContentFR = "Limite de consommables atteinte",
     ContentJP = "消耗品がいっぱいです",
+    ContentKR = "소모품 가득 참",
     ContentTC = "消耗品已滿",
     TextMapContent = "消耗品已满",
     TextMapId = "UI_SeasonBag_Toast_BagFull_04"
@@ -274659,6 +275193,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Cannot sort: the Stash is empty",
     ContentFR = "Coffre vide : tri impossible",
     ContentJP = "倉庫にアイテムがないため、並べ替えできません",
+    ContentKR = "창고에 아이템이 없어 정렬할 수 없습니다.",
     ContentTC = "倉庫中暫無物品，無法排序",
     TextMapContent = "仓库中暂无物品，无法排序",
     TextMapId = "UI_SeasonBag_Toast_EmptyBagSort"
@@ -274667,6 +275202,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Equipment sorted by Power",
     ContentFR = "Tri par puissance",
     ContentJP = "装備の強度順に並べ替えました",
+    ContentKR = "장비 위력순으로 정렬 완료.",
     ContentTC = "以裝備強度排序完成",
     TextMapContent = "以装备强度排序完成",
     TextMapId = "UI_SeasonBag_Toast_Sort1"
@@ -274675,6 +275211,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Equipment sorted by Rarity",
     ContentFR = "Tri par rareté",
     ContentJP = "装備のレアリティ順に並べ替えました",
+    ContentKR = "장비 희귀도순으로 정렬 완료.",
     ContentTC = "以裝備稀有度排序完成",
     TextMapContent = "以装备稀有度排序完成",
     TextMapId = "UI_SeasonBag_Toast_Sort2"
@@ -274692,6 +275229,7 @@ But Vergilius and I had already put a plan in place.]],
     ContentEN = "Deselect",
     ContentFR = "Désélectionner",
     ContentJP = "選択解除",
+    ContentKR = "선택 취소",
     ContentTC = "取消選擇",
     TextMapContent = "取消选择",
     TextMapId = "UI_SeasonBag_Unselect"
@@ -275014,7 +275552,7 @@ But Vergilius and I had already put a plan in place.]],
   UI_Season_Talent_Title = {
     ContentEN = "Transcendence Talents",
     ContentFR = "Talents de transcendance",
-    ContentJP = "天賦を昇華",
+    ContentJP = "昇華天賦",
     ContentKR = "승화 특성",
     ContentTC = "升華天賦",
     TextMapContent = "升华天赋",
@@ -277347,6 +277885,7 @@ Add First:
     ContentEN = "The clocks and gears the girl wears mark the passage of time, even as they count down to destruction.",
     ContentFR = "Les horloges et engrenages qui ornent la jeune fille gardent la trace du temps qui passe tout en égrenant les secondes jusqu’à la destruction.",
     ContentJP = "少女が身につける時計と歯車は、流れゆく過去を刻むと同時に、破滅までのカウントダウンを数えている。",
+    ContentKR = "소녀가 몸에 두른 시계와 톱니바퀴는 흘러간 과거를 기록하는 동시에, 파멸까지 남은 찰나를 차근차근 헤아리고 있다.",
     ContentTC = "少女身上的鐘表與齒輪，記錄流逝過往的同時，也在細數著距離毀滅的倒計時。",
     TextMapContent = "少女身上的钟表与齿轮，记录流逝过往的同时，也在细数着距离毁灭的倒计时。",
     TextMapId = "UI_Skin_Des_3203"
@@ -277980,6 +278519,7 @@ Add First:
     ContentEN = "Katya's Accessory",
     ContentFR = "Tenue de Katya",
     ContentJP = "カーチャのコスチューム",
+    ContentKR = "카지아의 의상",
     ContentTC = "卡嘉的衣飾",
     TextMapContent = "卡嘉的衣饰",
     TextMapId = "UI_Skin_Name_3203"
@@ -284432,9 +284972,9 @@ Don't let up until she reaches the finish!]],
   },
   UI_Title_SeasonBagPhantomAttribute = {
     ContentEN = "Combat Partner Equipment Buffs",
-    ContentFR = "Bonus d’équipement des partenaires",
+    ContentFR = "Bonus d’équipement",
     ContentJP = "戦友装備の強化効果",
-    ContentKR = "장비 속성",
+    ContentKR = "협력 장비 버프",
     ContentTC = "協戰裝備增益",
     TextMapContent = "协战装备增益",
     TextMapId = "UI_Title_SeasonBagPhantomAttribute"
@@ -285373,11 +285913,11 @@ About Zones
     TextMapId = "UI_Unlock_Des_HardbossEvent"
   },
   UI_Unlock_Des_NestBoss = {
-    ContentEN = "Unlock Normal Ⅰ difficulty to access the Nocturnal Labyrinth",
-    ContentFR = "Débloquer la difficulté Normal I pour accéder à la Faille cauchemardesque",
-    ContentJP = "難易度ノーマルⅠを解放すると、悪夢の迷境が解放される",
-    ContentKR = "도전 3 난이도 해제 시 악몽의 아공간 개방",
-    ContentTC = "解鎖普通Ⅰ難度開啟夢魘迷境",
+    ContentEN = "Clear Stage 30 in Helix Labyrinth to unlock Nocturnal Labyrinth",
+    ContentFR = "Terminer l’étage 30 de la Faille en spirale pour débloquer la Faille cauchemardesque",
+    ContentJP = "螺旋の迷境30階層をクリアすると悪夢の迷境が解放される",
+    ContentKR = "나선의 아공간 30층 클리어 시 악몽의 아공간 개방",
+    ContentTC = "通關螺旋迷境30層開啟夢魘迷境",
     TextMapContent = "通关螺旋迷境30层开启梦魇迷境",
     TextMapId = "UI_Unlock_Des_NestBoss"
   },
@@ -285422,7 +285962,7 @@ About Zones
     ContentFR = "Terminer l’étage 65 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の65層をクリア",
     ContentKR = "임의의 나선의 아공간 65층 클리어",
-    ContentTC = "通關任意螺旋迷鏡65層",
+    ContentTC = "通關任意螺旋迷境65層",
     TextMapContent = "通关任意螺旋迷镜65层",
     TextMapId = "UI_Unlock_Des_RiftLayers_13"
   },
@@ -285431,7 +285971,7 @@ About Zones
     ContentFR = "Terminer l’étage 70 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の70層をクリア",
     ContentKR = "임의의 나선의 아공간 70층 클리어",
-    ContentTC = "通關任意螺旋迷鏡70層",
+    ContentTC = "通關任意螺旋迷境70層",
     TextMapContent = "通关任意螺旋迷镜70层",
     TextMapId = "UI_Unlock_Des_RiftLayers_14"
   },
@@ -285440,7 +285980,7 @@ About Zones
     ContentFR = "Terminer l’étage 75 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の75層をクリア",
     ContentKR = "임의의 나선의 아공간 75층 클리어",
-    ContentTC = "通關任意螺旋迷鏡75層",
+    ContentTC = "通關任意螺旋迷境75層",
     TextMapContent = "通关任意螺旋迷镜75层",
     TextMapId = "UI_Unlock_Des_RiftLayers_15"
   },
@@ -285448,7 +285988,8 @@ About Zones
     ContentEN = "Clear Stage 80 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 80 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の80層をクリア",
-    ContentTC = "通關任意螺旋迷鏡80層",
+    ContentKR = "임의의 나선의 아공간 80층 클리어",
+    ContentTC = "通關任意螺旋迷境80層",
     TextMapContent = "通关任意螺旋迷镜80层",
     TextMapId = "UI_Unlock_Des_RiftLayers_16"
   },
@@ -285456,7 +285997,8 @@ About Zones
     ContentEN = "Clear Stage 90 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 90 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の90層をクリア",
-    ContentTC = "通關任意螺旋迷鏡90層",
+    ContentKR = "임의의 나선의 아공간 90층 클리어",
+    ContentTC = "通關任意螺旋迷境90層",
     TextMapContent = "通关任意螺旋迷镜90层",
     TextMapId = "UI_Unlock_Des_RiftLayers_18"
   },
@@ -285473,7 +286015,8 @@ About Zones
     ContentEN = "Clear Stage 100 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 100 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の100層をクリア",
-    ContentTC = "通關任意螺旋迷鏡100層",
+    ContentKR = "임의의 나선의 아공간 100층 클리어",
+    ContentTC = "通關任意螺旋迷境100層",
     TextMapContent = "通关任意螺旋迷镜100层",
     TextMapId = "UI_Unlock_Des_RiftLayers_20"
   },
@@ -285481,7 +286024,8 @@ About Zones
     ContentEN = "Clear Stage 105 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 105 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の105層をクリア",
-    ContentTC = "通關任意螺旋迷鏡105層",
+    ContentKR = "임의의 나선의 아공간 105층 클리어",
+    ContentTC = "通關任意螺旋迷境105層",
     TextMapContent = "通关任意螺旋迷镜105层",
     TextMapId = "UI_Unlock_Des_RiftLayers_21"
   },
@@ -285489,15 +286033,17 @@ About Zones
     ContentEN = "Clear Stage 115 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 115 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の115層をクリア",
-    ContentTC = "通關任意螺旋迷鏡115層",
+    ContentKR = "임의의 나선의 아공간 115층 클리어",
+    ContentTC = "通關任意螺旋迷境115層",
     TextMapContent = "通关任意螺旋迷镜115层",
     TextMapId = "UI_Unlock_Des_RiftLayers_23"
   },
   UI_Unlock_Des_RiftLayers_24 = {
-    ContentEN = "Clear Stage 120 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 120 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の120層をクリア",
-    ContentTC = "通關任意螺旋迷鏡120層",
+    ContentEN = "Clear Stage 104 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 104 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の104層をクリア",
+    ContentKR = "임의의 나선의 아공간 104층 클리어",
+    ContentTC = "通關任意螺旋迷境104層",
     TextMapContent = "通关任意螺旋迷镜104层",
     TextMapId = "UI_Unlock_Des_RiftLayers_24"
   },
@@ -285505,23 +286051,26 @@ About Zones
     ContentEN = "Clear Stage 125 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 125 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の125層をクリア",
-    ContentTC = "通關任意螺旋迷鏡125層",
+    ContentKR = "임의의 나선의 아공간 125층 클리어",
+    ContentTC = "通關任意螺旋迷境125層",
     TextMapContent = "通关任意螺旋迷镜125层",
     TextMapId = "UI_Unlock_Des_RiftLayers_25"
   },
   UI_Unlock_Des_RiftLayers_26 = {
-    ContentEN = "Clear Stage 130 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 130 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の130層をクリア",
-    ContentTC = "通關任意螺旋迷鏡130層",
+    ContentEN = "Clear Stage 108 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 108 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の108層をクリア",
+    ContentKR = "임의의 나선의 아공간 108층 클리어",
+    ContentTC = "通關任意螺旋迷境108層",
     TextMapContent = "通关任意螺旋迷镜108层",
     TextMapId = "UI_Unlock_Des_RiftLayers_26"
   },
   UI_Unlock_Des_RiftLayers_28 = {
-    ContentEN = "Clear Stage 140 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 140 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の140層をクリア",
-    ContentTC = "通關任意螺旋迷鏡140層",
+    ContentEN = "Clear Stage 112 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 112 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の112層をクリア",
+    ContentKR = "임의의 나선의 아공간 112층 클리어",
+    ContentTC = "通關任意螺旋迷境112層",
     TextMapContent = "通关任意螺旋迷镜112层",
     TextMapId = "UI_Unlock_Des_RiftLayers_28"
   },
@@ -285529,7 +286078,8 @@ About Zones
     ContentEN = "Clear Stage 145 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 145 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の145層をクリア",
-    ContentTC = "通關任意螺旋迷鏡145層",
+    ContentKR = "임의의 나선의 아공간 145층 클리어",
+    ContentTC = "通關任意螺旋迷境145層",
     TextMapContent = "通关任意螺旋迷镜145层",
     TextMapId = "UI_Unlock_Des_RiftLayers_29"
   },
@@ -285543,10 +286093,11 @@ About Zones
     TextMapId = "UI_Unlock_Des_RiftLayers_3"
   },
   UI_Unlock_Des_RiftLayers_30 = {
-    ContentEN = "Clear Stage 150 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 150 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の150層をクリア",
-    ContentTC = "通關任意螺旋迷鏡150層",
+    ContentEN = "Clear Stage 116 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 116 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の116層をクリア",
+    ContentKR = "임의의 나선의 아공간 116층 클리어",
+    ContentTC = "通關任意螺旋迷境116層",
     TextMapContent = "通关任意螺旋迷镜116层",
     TextMapId = "UI_Unlock_Des_RiftLayers_30"
   },
@@ -285554,23 +286105,26 @@ About Zones
     ContentEN = "Clear Stage 155 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 155 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の155層をクリア",
-    ContentTC = "通關任意螺旋迷鏡155層",
+    ContentKR = "임의의 나선의 아공간 155층 클리어",
+    ContentTC = "通關任意螺旋迷境155層",
     TextMapContent = "通关任意螺旋迷镜155层",
     TextMapId = "UI_Unlock_Des_RiftLayers_31"
   },
   UI_Unlock_Des_RiftLayers_32 = {
-    ContentEN = "Clear Stage 160 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 160 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の160層をクリア",
-    ContentTC = "通關任意螺旋迷鏡160層",
+    ContentEN = "Clear Stage 120 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 120 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の120層をクリア",
+    ContentKR = "임의의 나선의 아공간 120층 클리어",
+    ContentTC = "通關任意螺旋迷境120層",
     TextMapContent = "通关任意螺旋迷镜120层",
     TextMapId = "UI_Unlock_Des_RiftLayers_32"
   },
   UI_Unlock_Des_RiftLayers_34 = {
-    ContentEN = "Clear Stage 170 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 170 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の170層をクリア",
-    ContentTC = "通關任意螺旋迷鏡170層",
+    ContentEN = "Clear Stage 124 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 124 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の124層をクリア",
+    ContentKR = "임의의 나선의 아공간 124층 클리어",
+    ContentTC = "通關任意螺旋迷境124層",
     TextMapContent = "通关任意螺旋迷镜124层",
     TextMapId = "UI_Unlock_Des_RiftLayers_34"
   },
@@ -285578,23 +286132,26 @@ About Zones
     ContentEN = "Clear Stage 175 in any Helix Labyrinth challenge",
     ContentFR = "Terminer l’étage 175 dans n’importe quelle Faille en spirale",
     ContentJP = "いずれかの螺旋の迷境の175層をクリア",
-    ContentTC = "通關任意螺旋迷鏡175層",
+    ContentKR = "임의의 나선의 아공간 175층 클리어",
+    ContentTC = "通關任意螺旋迷境175層",
     TextMapContent = "通关任意螺旋迷镜175层",
     TextMapId = "UI_Unlock_Des_RiftLayers_35"
   },
   UI_Unlock_Des_RiftLayers_36 = {
-    ContentEN = "Clear Stage 180 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 180 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の180層をクリア",
-    ContentTC = "通關任意螺旋迷鏡180層",
+    ContentEN = "Clear Stage 128 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 128 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の128層をクリア",
+    ContentKR = "임의의 나선의 아공간 128층 클리어",
+    ContentTC = "通關任意螺旋迷境128層",
     TextMapContent = "通关任意螺旋迷镜128层",
     TextMapId = "UI_Unlock_Des_RiftLayers_36"
   },
   UI_Unlock_Des_RiftLayers_38 = {
-    ContentEN = "Clear Stage 190 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 190 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の190層をクリア",
-    ContentTC = "通關任意螺旋迷鏡190層",
+    ContentEN = "Clear Stage 132 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 132 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の132層をクリア",
+    ContentKR = "임의의 나선의 아공간 132층 클리어",
+    ContentTC = "通關任意螺旋迷境132層",
     TextMapContent = "通关任意螺旋迷镜132层",
     TextMapId = "UI_Unlock_Des_RiftLayers_38"
   },
@@ -285608,10 +286165,11 @@ About Zones
     TextMapId = "UI_Unlock_Des_RiftLayers_4"
   },
   UI_Unlock_Des_RiftLayers_40 = {
-    ContentEN = "Clear Stage 200 in any Helix Labyrinth challenge",
-    ContentFR = "Terminer l’étage 200 dans n’importe quelle Faille en spirale",
-    ContentJP = "いずれかの螺旋の迷境の200層をクリア",
-    ContentTC = "通關任意螺旋迷鏡200層",
+    ContentEN = "Clear Stage 136 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 136 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の136層をクリア",
+    ContentKR = "임의의 나선의 아공간 136층 클리어",
+    ContentTC = "通關任意螺旋迷境136層",
     TextMapContent = "通关任意螺旋迷镜136层",
     TextMapId = "UI_Unlock_Des_RiftLayers_40"
   },
@@ -288708,11 +289266,11 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     TextMapId = "UI_Warning_CharLevel_Low"
   },
   UI_Warning_TempBag_Full = {
-    ContentEN = "You won't receive rewards of the same type from this challenge!",
-    ContentFR = "Vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !",
-    ContentJP = "今回の挑戦では同種の報酬を獲得できません！",
-    ContentKR = "이번 도전에서는 같은 종류의 보상을 획득할 수 없습니다!",
-    ContentTC = "本次挑戰將無法獲取同類獎勵！",
+    ContentEN = "You won't be able to receive certain rewards from this challenge!",
+    ContentFR = "Vous ne pourrez pas obtenir certaines récompenses lors de ce défi !",
+    ContentJP = "今回の挑戦では一部の報酬を獲得できません！",
+    ContentKR = "이번 도전에서는 일부 보상을 획득할 수 없습니다!",
+    ContentTC = "本次挑戰將無法獲取部分獎勵！",
     TextMapContent = "本次挑战将无法获取部分奖励！",
     TextMapId = "UI_Warning_TempBag_Full"
   },
@@ -290016,6 +290574,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "Meeeow—Boom!",
     ContentFR = "Miaou... Boum !",
     ContentJP = "ニャー――ドカン！",
+    ContentKR = "냐옹——쾅!",
     ContentTC = "喵嗚——砰！",
     TextMapContent = "喵呜——砰！",
     TextMapId = "UI_WeaponSkin_Des_3011104"
@@ -290744,6 +291303,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "Count Dracupurr",
     ContentFR = "Dracumiaou",
     ContentJP = "ドラキュニャン",
+    ContentKR = "드라큘냥",
     ContentTC = "德古喵",
     TextMapContent = "德古喵",
     TextMapId = "UI_WeaponSkin_Name_3011104"
@@ -302470,7 +303030,7 @@ I am Hellfire, and I'll show you what hell is truly like!]],
   },
   voice_ch_char_Kajia_vo_welcome = {
     ContentEN = "Welcome back, my dear accomplice! Beautiful day, isn't it? Fancy making some \"fireworks\" with me?",
-    ContentFR = "Bienvenue à nouveau, mon cher complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?",
+    ContentFR = "Bienvenue à nouveau, {性别:mon cher|ma chère} complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?",
     ContentJP = "おかえり、私の親愛なる共犯者さん！ねぇ、こんな素敵な日はさぁ……ド派手な「花火」でも打ち上げて、景気よくいかない？",
     ContentKR = "어서 와, 나의 공범자 씨! 날도 좋은데, 기분도 낼 겸 나랑 같이 화려한 '불꽃놀이'라도 해 볼래?",
     ContentTC = "歡迎回來，我親愛的共犯！這麼美好的一天，想不想和我一起製造一場盛大的「煙花」助助興？",

@@ -7911,7 +7911,7 @@
             "id": 10699003,
             "名称": "Unfathomed – Meditation",
             "icon": "T_Rouge_Talent_Katana_Zaie",
-            "描述": "Dealing damage with a ranged weapon grants you 1.0 Calamity.",
+            "描述": "When Ranged Weapon damage triggers a bonus effect, gains 1.0 Calamity.",
             "解锁": {
               "Prototype: Unfathomed Zenith": 30,
               "Pyro Crystal": 90,
@@ -7997,7 +7997,7 @@
             "id": 10699007,
             "名称": "Unfathomed – Limit Break",
             "icon": "T_Rouge_Talent_Katana_Zaie",
-            "描述": "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Beam Length also increases by 90.0%.",
+            "描述": "[Tempered] gains additional effects: Its stack cap increases by 5. Standard Ranged Weapon Beam Length also increases by 90.0%.",
             "解锁": {
               "Prototype: Unfathomed Zenith": 30,
               "Pyro Crystal": 90,
@@ -8070,7 +8070,7 @@
             "id": 10699010,
             "名称": "Zenith – Mind's Eye",
             "icon": "T_Rouge_Talent_Katana_Zaie",
-            "描述": "Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.\nWhen [Tempered] reaches 5 stacks, the ATK of ranged weapons (excluding Consonance Weapons) increases by 50.0% of Unfathomed Zenith's ATK.\nWhen [Tempered] reaches 10 stacks, ranged weapon CRIT Damage increases by 25.0% of Unfathomed Zenith's CRIT Damage.\nWhen [Tempered] reaches 15 stacks, ranged weapon CRIT Chance increases by 25.0% of Unfathomed Zenith's CRIT Chance."
+            "描述": "Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.\nWhen [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by 50.0% of Unfathomed Zenith's ATK.\nWhen [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by 25.0% of Unfathomed Zenith's CRIT Damage.\nWhen [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by 25.0% of Unfathomed Zenith's CRIT Chance."
           }
         ]
       }
@@ -8760,7 +8760,7 @@
       }
     ],
     "熔炼": [
-      "Multishot +#1. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to #2 of this weapon's ATK on hit. Triggering this effect grants you and your teammates 1 stack of Multishot Increase (+#3) for 10.0s, up to 10.0 stacks.",
+      "Multishot +#1. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to #2 of this weapon's ATK on hit. When Skill DMG triggers a bonus effect, you and your teammates gain 1 stack of Multishot Increase (+#3) for 10.0s, up to 10.0 stacks. ",
       [
         "37.5%",
         "45.0%",

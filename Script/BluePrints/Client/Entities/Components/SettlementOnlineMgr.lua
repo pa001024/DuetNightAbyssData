@@ -159,6 +159,19 @@ function Component:SettlementBattleEvent_WaitEntering()
   TeamController:RecvTeamOnVoteEntering()
 end
 
+function Component:SettlementBattleEvent_EnterFailed(Ret)
+  DebugPrint(ErrorTag, "gmy@Component:SettlementBattleEvent_EnterFailed", Ret)
+  local GameStateObj = GameState(self)
+  if not GameStateObj or GameStateObj.GameModeType ~= "Rift" then
+    return
+  end
+  local RiftLauncher = require("BluePrints.UI.WBP.DNASeasonRift.RiftSettlementLauncher")
+  if RiftLauncher.OnSettlementBattleEnterFailed(Ret) then
+    TeamController:RecvTeamOnVoteInvalid(Ret)
+    EventManager:FireEvent(EventID.TeamMatchCancel)
+  end
+end
+
 function Component:SettlementBattleEvent_BattleFailed()
   DebugPrint(ErrorTag, "gmy@Component:SettlementBattleEvent_BattleFailed")
   if not self:IsInBigWorld() and not self:IsInSingleDungeon() and not self:IsInEnterSingleDungeon() then

@@ -138540,6 +138540,11 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
   },
   ["1E3DB300"] = {
     Content = "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+    ContentEN = "144 hours before the Aurora Express heist — before the Forsakens emerged from the shadows, fangs bared...",
+    ContentFR = "— 144 heures avant le braquage de l’Express Aurora, avant que les crocs des Déchus tapis dans l’ombre ne se dévoilent —",
+    ContentJP = "「オーロラ号」列車強盗事件の144時間前――フォーセイクン同盟の牙が、まだ闇に潜んでいた頃。",
+    ContentKR = "'오로라호' 열차 탈취 사건 144시간 전, 포세이큰 동맹이 어둠 속에서 송곳니를 드러내기 전——",
+    ContentTC = "「極光號」列車劫案發生前144小時，在神棄者同盟潛伏於暗處的獠牙露出之前——",
     GUID = "1E3DB300"
   },
   ["1E3DB32A"] = {
@@ -140221,7 +140226,7 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
     ContentEN = "I told you, I'm not doing it, no matter how much you offer me. So please, stop wasting your time. I've got nothing else to say...",
     ContentFR = "Je vous l’ai déjà dit. Vous aurez beau m’offrir tout l’argent du monde, je ne changerai pas d’avis... Alors inutile d’insister. Je ne vous dirai pas un mot de plus...",
     ContentJP = "もう言ったでしょう。いくら積まれても、引き受けません……だから、これ以上は無駄です。あなたたちとは、もう一言も話しません……",
-    ContentKR = "돈을 아무리 많이 주셔도 안 한다니까요.... 그러니까 헛수고하지 마시라니까요. 이제 진짜 대답도 안 할 거니까요...",
+    ContentKR = "돈을 아무리 많이 주셔도 안 한다니까요... 그러니까 헛수고하지 마시라니까요. 이제 진짜 대답도 안 할 거니까요...",
     ContentTC = "我已經說過了，就算你們給再多的錢，我也不會同意的……所以，不要再白費工夫了，我不會和你們多講一個字……",
     GUID = "1E3E46FC"
   },
@@ -142902,7 +142907,7 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
     ContentEN = "See, old lady? Men like him cling to this bloated Empire and feed on it until there's nothing left but rot.",
     ContentFR = "Tu vois ça, la vieille ? Ce sont des sangsues comme lui qui s’accrochent au corps immense et boursouflé de l’Empire, le vidant peu à peu jusqu’à n’en laisser qu’un morceau de bois creux, moisi de l’intérieur.",
     ContentJP = "見えた？クララ。こういうヒルが、一匹ずつ帝国のぶくぶく太った巨体に吸いつき、やがて中身のない、かびた朽ち木になるまで血を吸い続けるのよ。",
-    ContentKR = "보고 있어, 할망구? 바로 이런 거머리들이 제국이라는 커다란 몸뚱이에 달라붙어서, 속까지 썩어 문들어진 나무가 될 때까지 피를 빨아먹는 거야.",
+    ContentKR = "보고 있어, 할망구? 바로 이런 거머리들이 제국이라는 커다란 몸뚱이에 달라붙어서, 속까지 썩어 문드러진 나무가 될 때까지 피를 빨아먹는 거야.",
     ContentTC = "看到了嗎，老太婆，就是這樣的一隻隻水蛭，吸附在帝國龐大臃腫的身軀之上，直到將它吸成一段空心發霉的朽木。",
     GUID = "1E3F2C82"
   },
@@ -143031,6 +143036,33 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
     ContentKR = "다음 날",
     ContentTC = "翌日",
     GUID = "1E3F3CEA"
+  },
+  ["1E3F4D52"] = {
+    Content = "房间入口用围栏围了起来，地上铺着地毯，应当可以悄悄挪动围栏不发出声响。",
+    ContentEN = "A barrier blocks the entrance to the room, but the floor is carpeted. It should be possible to move the barrier without making a sound.",
+    ContentFR = "L’entrée de la pièce est barrée par une barrière, mais le sol est recouvert de tapis. Il devrait être possible de déplacer discrètement la barrière sans faire de bruit.",
+    ContentJP = "部屋の入口は柵で囲まれており、地面には絨毯が敷かれている。柵をそっと動かせば、音を立てずに通れそうだ。",
+    ContentKR = "방 입구를 로프 차단봉으로 막아 놓았고 바닥에 카펫이 깔려 있다. 카펫 덕분에 차단봉을 살며시 옮겨도 소리가 나지 않을 것 같다.",
+    ContentTC = "房間入口用圍欄圍了起來，地上鋪著地毯，應當可以悄悄挪動圍欄不發出聲響。",
+    GUID = "1E3F4D52"
+  },
+  ["1E3F4D7C"] = {
+    Content = "房间中摆着高大的红木书柜，书柜后很适合藏身偷听。",
+    ContentEN = "A tall mahogany bookcase stands in the room. The space behind it seems ideal for hiding and eavesdropping.",
+    ContentFR = "Une haute bibliothèque en acajou se dresse dans la pièce. L’espace derrière semble idéal pour se cacher et écouter leur conversation.",
+    ContentJP = "部屋には大きなマホガニーの本棚が置かれている。本棚の陰なら、身を隠して盗み聞きするのにうってつけだ。",
+    ContentKR = "방 안에는 커다란 마호가니 책장이 놓여 있어, 뒤에 숨어 몰래 엿듣기에 딱 좋을 것 같다.",
+    ContentTC = "房間中擺著高大的紅木書櫃，書櫃後很適合藏身偷聽。",
+    GUID = "1E3F4D7C"
+  },
+  ["1E3F4DA6"] = {
+    Content = "卡诺在房间中央和某人交谈着，根据服饰细节判断，他对面的人士是一名有一定身份的海伯利亚官员。",
+    ContentEN = "Carnot is talking to someone in the centre of the room. Judging by the details of the man's attire, he appears to be a Hyperborean official of some standing.",
+    ContentFR = "Carnot discute avec quelqu’un au centre de la pièce. À en juger par les détails de sa tenue, son interlocuteur semble être un fonctionnaire hyperboréen d’un certain rang.",
+    ContentJP = "カルノーは部屋の中央で誰かと話している。服装の細部から判断すると、向かいにいるのは、ある程度の地位にあるヒュペリアの官僚のようだ。",
+    ContentKR = "방에서 카르노가 누군가와 이야기를 나누고 있다. 옷차림의 세부적인 특징으로 보아, 상대방은 어느 정도 지위가 있는 휘페르보레아 관료인 것 같다.",
+    ContentTC = "卡諾在房間中央和某人交談著，根據服飾細節判斷，他對面的人士是一名有一定身份的海伯利亞官員。",
+    GUID = "1E3F4DA6"
   },
   ["2000050601"] = {
     Content = "抱歉，前辈……",

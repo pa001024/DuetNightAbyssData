@@ -182,6 +182,15 @@ function M:ReceiveExitState(StackAction)
     return
   end
   self._bStackCovered = true
+  local Context = self.PreviewContext
+  if Context then
+    Context.BuildingPreview = nil
+    if Context.HiddenPreview then
+      self:ConsumeHiddenRankPreview(false)
+      self.PreviewScene:ClearPreviewForEmptyBoard()
+    end
+    Context.AppliedPreview = nil
+  end
   if "PersonInfoPageMain" == IncomingName and self.Avatar then
     self._CoveredCustomDisplayRevision = self.Avatar.LocalCustomDisplayRevision or 0
   end
@@ -221,7 +230,10 @@ function M:ReceiveEnterState(StackAction)
     if not self._bDefaultArmoryLevelUnloaded then
       PreviewLevelHandoffMask.Hide(self)
     end
-    self:ShowDefaultArmoryPreview(Pending.DummyAvatar, Pending.CharData, Pending.WeaponData, Pending.bBackgroundOnly)
+    local bShown = self:ShowDefaultArmoryPreview(Pending.DummyAvatar, Pending.CharData, Pending.WeaponData, Pending.bBackgroundOnly, Pending.PreviewUid, Pending.PreviewRequestId)
+    if not bShown then
+      self:HandleDefaultArmoryPreviewFailure(Pending)
+    end
   end
 end
 
@@ -1055,7 +1067,9 @@ end
 function M:ClearRankPreview()
   local Scene = self.PreviewScene
   local Controller = Scene and Scene.Controller or nil
-  if Controller then
+  local HiddenPreview = self.PreviewContext and self.PreviewContext.HiddenPreview
+  self:ConsumeHiddenRankPreview(false)
+  if Controller and (not HiddenPreview or HiddenPreview.Subject.bArmory) then
     if Controller.ClearEntities then
       Controller:ClearEntities()
     elseif Controller.SetPreviewEntitiesHidden then
@@ -1067,6 +1081,8 @@ function M:ClearRankPreview()
     DefaultController:HidePlayerActor(M.RankEmptyPreviewTag, true)
   end
   if self.PreviewContext then
+    self.PreviewContext.BuildingPreview = nil
+    self.PreviewContext.AppliedPreview = nil
     self.PreviewContext.PendingPreviewUid = nil
     self.PreviewContext.PendingPreviewRankInfo = nil
   end
@@ -1533,7 +1549,8 @@ function M:EnsurePreviewContext()
         if not IsValid(self) then
           return false
         end
-        return self:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgroundOnly)
+        local Context = self.PreviewContext
+        return self:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgroundOnly, Context.PendingPreviewUid, Context.PreviewRequestId)
       end,
       HideDefaultPreview = function()
         if IsValid(self) then
@@ -1547,7 +1564,7 @@ function M:EnsurePreviewContext()
   return self.PreviewContext
 end
 
-function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgroundOnly)
+function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgroundOnly, PreviewUid, PreviewRequestId)
   if not CharData then
     DebugPrint("[AccessoryRank] DefaultArmoryPreview missing char data")
     return false
@@ -1559,7 +1576,9 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgrou
     DummyAvatar = DummyAvatar,
     CharData = CharData,
     WeaponData = WeaponData,
-    bBackgroundOnly = bBackgroundOnly
+    bBackgroundOnly = bBackgroundOnly,
+    PreviewUid = PreviewUid,
+    PreviewRequestId = PreviewRequestId
   }
   if self._bStackCovered then
     self._PendingDefaultArmoryPreview = PreviewArgs
@@ -1568,31 +1587,68 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgrou
   self._DefaultArmoryArgs = PreviewArgs
   local Controller = self.DefaultArmoryController
   if Controller then
+    local bReplacePlayer = self._bReplaceDefaultArmoryPlayer
     if self._bDefaultArmoryLevelUnloaded then
-      self._bDefaultArmoryLevelUnloaded = nil
       PreviewLevelHandoffMask.Show(self)
       Controller:TryLoadPreviewScene()
+      if not Controller.bPreviewSceneLoaded then
+        PreviewLevelHandoffMask.Hide(self)
+        return false
+      end
+      self._bDefaultArmoryLevelUnloaded = nil
     end
     if not Controller.IsControlled then
-      Controller:ViewTarget()
+      Controller:ViewTarget(bReplacePlayer)
+    end
+    if not Controller:IsViewTarget() then
+      PreviewLevelHandoffMask.Hide(self)
+      return false
+    end
+    if bReplacePlayer then
+      Controller:CancelPendingDelayFramePreview()
+      Controller:StopPlayerMontage({DontStopSequance = true})
     end
     Controller:SetAvatar(DummyAvatar)
-    Controller:ChangeCharModel(CharData, true)
+    Controller:ChangeCharModel(CharData, true, nil, bReplacePlayer)
+    if bReplacePlayer then
+      Controller:RestorePreviewPlayerTransform()
+    end
+    self._bReplaceDefaultArmoryPlayer = nil
   else
     Controller = ArmoryActorController:New({
       ViewUI = self,
       IsPreviewMode = true,
+      bSuppressPreviewEmoIdle = true,
       Avatar = DummyAvatar,
       Char = CharData,
       EPreviewSceneType = CommonConst.EPreviewSceneType.PreviewCommon,
-      PreviewInstanceKey = "CommonRankingArmory"
+      PreviewInstanceKey = "CommonRankingArmory",
+      OnDeferredPreviewSceneLoadFailed = function(FailedController)
+        if IsValid(self) and self.DefaultArmoryController == FailedController and self._DefaultArmoryArgs then
+          self._bDefaultArmoryLevelUnloaded = true
+          self:HandleDefaultArmoryPreviewFailure(self._DefaultArmoryArgs)
+        end
+      end
     })
     self.DefaultArmoryController = Controller
-    Controller:OnOpened()
+    Controller:OnOpened(nil, true)
+    if not Controller.bPreviewSceneLoaded then
+      PreviewLevelHandoffMask.Hide(self)
+      self:DestroyDefaultArmoryPreview()
+      Controller:DestroyHelper()
+      return false
+    end
   end
   self.ActorController = Controller
   if WeaponData then
     Controller:ChangeWeaponModel(WeaponData)
+  elseif Controller.CurrentWeaponInfo then
+    local Player = Controller:GetPlayerActor()
+    if IsValid(Player) then
+      Player:ClearWeapon()
+    end
+    Controller.CurrentWeaponInfo = nil
+    Controller.CurrentWeaponAppearanceInfo = nil
   end
   
   local function ApplyMontageAndCamera()
@@ -1618,6 +1674,14 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgrou
   return true
 end
 
+function M:HandleDefaultArmoryPreviewFailure(PreviewArgs)
+  local Context = self.PreviewContext
+  local Uid = PreviewArgs.PreviewUid
+  if Context and Uid and Context.PreviewRequestId == PreviewArgs.PreviewRequestId and (not Context.PendingPreviewUid or ComRankingUtils.IsSameUid(Context.PendingPreviewUid, Uid)) then
+    RankingAppearancePreview:HandleRequestFailure(Context, Uid)
+  end
+end
+
 function M:HideDefaultArmoryPreview()
   if self._DefaultArmoryArgs and self._DefaultArmoryArgs.bBackgroundOnly then
     self.DefaultArmoryController:HideWeaponActor(M.RankEmptyPreviewTag, false)
@@ -1626,6 +1690,7 @@ function M:HideDefaultArmoryPreview()
   self._DefaultArmoryArgs = nil
   self.ActorController = nil
   local Controller = self.DefaultArmoryController
+  self._bReplaceDefaultArmoryPlayer = Controller and true or nil
   if Controller and not self._bDefaultArmoryLevelUnloaded then
     self._bDefaultArmoryLevelUnloaded = true
     Controller:UnloadPreviewScene(true)
@@ -1639,6 +1704,7 @@ function M:DestroyDefaultArmoryPreview()
   self._PendingDefaultArmoryPreview = nil
   self._DefaultArmoryArgs = nil
   self._bDefaultArmoryLevelUnloaded = nil
+  self._bReplaceDefaultArmoryPlayer = nil
   self.ActorController = nil
   local Controller = self.DefaultArmoryController
   self.DefaultArmoryController = nil
@@ -1651,13 +1717,66 @@ function M:DestroyDefaultArmoryPreview()
   Controller:OnDestruct()
 end
 
+function M:ConsumeHiddenRankPreview(bReuse)
+  local Context = self.PreviewContext
+  local HiddenPreview = Context and Context.HiddenPreview
+  if not HiddenPreview then
+    return
+  end
+  Context.HiddenPreview = nil
+  if not bReuse then
+    Context.AppliedPreview = nil
+  end
+  if HiddenPreview.Subject.bArmory then
+    if bReuse then
+      local Args = self._DefaultArmoryArgs
+      Args.bBackgroundOnly = nil
+      Args.PreviewRequestId = Context.PreviewRequestId
+      local Controller = self.DefaultArmoryController
+      Controller:HidePlayerActor(M.RankEmptyPreviewTag, false)
+      Controller:HideWeaponActor(M.RankEmptyPreviewTag, false)
+    end
+  else
+    local Controller = self.PreviewScene.Controller
+    if not bReuse then
+      Controller:CancelDeferredEntityRebuild()
+      Controller:ClearEntities()
+    end
+    Controller:SetPreviewEntitiesHidden(M.RankEmptyPreviewTag, false, true)
+  end
+end
+
 function M:ShowEmptyRankPreview()
   local Context = self.PreviewContext
   if Context.bBackgroundOnly then
     return
   end
+  Context.bBackgroundOnly = true
+  Context.PreviewRequestId = (Context.PreviewRequestId or 0) + 1
+  Context.PendingPreviewUid = nil
+  Context.PendingPreviewRankInfo = nil
+  local Scene = self.PreviewScene
+  local Previous = Context.AppliedPreview
+  if Previous and not self._bStackCovered then
+    if Previous.Subject.bArmory then
+      local Controller = self.DefaultArmoryController
+      if Controller and self.ActorController == Controller and self._DefaultArmoryArgs then
+        self._DefaultArmoryArgs.bBackgroundOnly = true
+        Controller:HidePlayerActor(M.RankEmptyPreviewTag, true)
+        Controller:HideWeaponActor(M.RankEmptyPreviewTag, true)
+        Context.HiddenPreview = Previous
+      end
+    elseif Scene.LastDraft and Scene.Controller then
+      Scene.Controller:SetPreviewEntitiesHidden(M.RankEmptyPreviewTag, true, true)
+      Context.HiddenPreview = Previous
+    end
+    if Context.HiddenPreview then
+      self:ClearRankingStickerPreview()
+      return
+    end
+  end
   self:ClearRankPreview()
-  self.PreviewScene:ClearPreviewForEmptyBoard()
+  Scene:ClearPreviewForEmptyBoard()
   if self._DefaultArmoryArgs then
     self._DefaultArmoryArgs.bBackgroundOnly = true
     self.DefaultArmoryController:HideWeaponActor(M.RankEmptyPreviewTag, true)
@@ -1665,9 +1784,7 @@ function M:ShowEmptyRankPreview()
   if self._PendingDefaultArmoryPreview then
     self._PendingDefaultArmoryPreview.bBackgroundOnly = true
   end
-  Context.bBackgroundOnly = true
-  Context.PreviewRequestId = (Context.PreviewRequestId or 0) + 1
-  if self.PreviewScene.LastDraft or self._DefaultArmoryArgs or self._PendingDefaultArmoryPreview then
+  if Scene.LastDraft or self._DefaultArmoryArgs or self._PendingDefaultArmoryPreview then
     return
   end
   local Uid = self.Avatar and tonumber(self.Avatar.Uid)

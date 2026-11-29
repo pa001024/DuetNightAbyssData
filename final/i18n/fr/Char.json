@@ -18626,9 +18626,9 @@
     "溯源": [
       "Les tirs du [Fusil de précision] n’ont plus de recul. Lorsque le [Fusil de précision] tire une [Balle de précision renforcée], vous libérez 1 [Tir fulgurant] supplémentaire. Cette utilisation ne consomme pas de Lucidité et ne vous fait pas quitter le [Mode sniper].",
       "Pendant le [Mode sniper], si d’autres alliés peuvent être détectés par les ennemis, vous ne pouvez pas être détecté. Maintenez la compétence pour verrouiller automatiquement les ennemis d’élite. Maintenez à nouveau la compétence ou quittez le [Mode sniper] pour annuler le verrouillage.\nEn [Mode sniper], si votre Vitesse de compétence dépasse 2, les Dégâts de compétence infligés bénéficient d’un bonus indépendant selon le multiplicateur [Vitesse de compétence × 15] %.",
-      "[Tir fulgurant] niveau +2 ; [Tir vortex] niveau +1.",
+      "[Tir fulgurant] niveau +2 ; [Synergie électrique] niveau +1.",
       "Pendant le [Mode sniper], vous obtenez 1 cumul supplémentaire de [Concentration] toutes les 0.2 s. Chaque cumul de [Concentration] augmente également la Vigueur de 3%.",
-      "[Synergie électrique] niveau +2 ; [Tir vortex] niveau +1.",
+      "[Tir vortex] niveau +2 ; [Synergie électrique] niveau +1.",
       "Les ennemis dans un rayon de 50m peuvent être vus à travers le décor, et [Tir fulgurant] peut infliger des dégâts à travers le décor. Pendant le [Mode sniper], votre Pénétration de tous les attributs augmente de 60%."
     ],
     "碎片": 1004103,

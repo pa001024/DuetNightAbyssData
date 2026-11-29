@@ -91,15 +91,15 @@ local function GetInvalidTargetText(State, DetailPanel)
       return
     end
     if PunchMode == SeasonBagCommon.PunchMode.Detach then
-      return "UI_SeasonBag_CraftToast_NoDetachableInlay"
+      return nil
     end
-    return "UI_SeasonBag_CraftToast_Limit_PunchAdd"
+    return nil
   end
   if CraftType == SeasonBagCommon.CraftType.Enchant then
     return EnchantInvalidTargetTextIds[DetailPanel]
   end
   if CraftType == SeasonBagCommon.CraftType.FinalForge then
-    return "UI_SeasonBag_CraftToast_Unsupported_Masterwork"
+    return nil
   end
 end
 

@@ -91,6 +91,38 @@ function M:IsContentSelected(Content)
   return ParentWidget.SelectedRankNumByTab[Content.TabId] == Content.RankNum
 end
 
+function M:UpdateEmptyRowLayout(Content)
+  local Parent = Content.ParentWidget
+  local Params = Parent and Parent.Params
+  local bFillRow = Content.Empty == true and nil ~= Params and true == Params.bAlignEmptyRowsToListWidth
+  local OriginalLayout = self._EmptyRowLayout
+  if bFillRow == (nil ~= OriginalLayout) then
+    return
+  end
+  local Main = self.WS_Type and self.WS_Type:GetParent()
+  local Slot = Main and UE4.UWidgetLayoutLibrary.SlotAsCanvasSlot(Main)
+  if not Slot then
+    return
+  end
+  if bFillRow then
+    local Anchors = Slot:GetAnchors()
+    local Offsets = Slot:GetOffsets()
+    self._EmptyRowLayout = {Anchors = Anchors, Offsets = Offsets}
+    local FillAnchors = UE4.FAnchors()
+    FillAnchors.Minimum = UE4.FVector2D(0, Anchors.Minimum.Y)
+    FillAnchors.Maximum = UE4.FVector2D(1, Anchors.Maximum.Y)
+    local FillOffsets = UE4.FMargin()
+    FillOffsets.Top = Offsets.Top
+    FillOffsets.Bottom = Offsets.Bottom
+    Slot:SetAnchors(FillAnchors)
+    Slot:SetOffsets(FillOffsets)
+  else
+    Slot:SetAnchors(OriginalLayout.Anchors)
+    Slot:SetOffsets(OriginalLayout.Offsets)
+    self._EmptyRowLayout = nil
+  end
+end
+
 function M:OnListItemObjectSet(Content)
   self:EnsureBtnAeraBindings()
   Content.SelfWidget = self
@@ -105,6 +137,7 @@ function M:OnListItemObjectSet(Content)
   if self.WS_Type then
     self.WS_Type:SetActiveWidgetIndex(Content.Empty and 1 or 0)
   end
+  self:UpdateEmptyRowLayout(Content)
   self:InitColumns(Content.Columns)
   if Content.Empty then
     self.bIsFocusable = false

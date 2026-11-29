@@ -871,7 +871,7 @@ return ReadOnly("OptReward", {
       [9] = 54010161
     },
     OptRewardId = 5010,
-    ResourceId = 110063,
+    ResourceId = 110074,
     Type = {
       [1] = "Skin",
       [2] = "Skin",

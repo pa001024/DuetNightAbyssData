@@ -750,7 +750,8 @@ function M:NotifyOnRequestStateChanged(Request)
     self.FeedbackRequest = {
       NodeId = Request.NodeId,
       SeasonId = Request.SeasonId,
-      Generation = self.TreeWidget.LayoutGeneration
+      Generation = self.TreeWidget.LayoutGeneration,
+      RequestedAt = UE4.UGameplayStatics.GetRealTimeSeconds(self)
     }
   end
   self:RefreshDetail()
@@ -774,7 +775,7 @@ function M:NotifyOnOperationFinished(Result)
     end
     local Request, Tree = self.FeedbackRequest, self.TreeWidget
     if Request and IsValid(Tree) and Request.NodeId == Result.NodeId and Request.SeasonId == Result.SeasonId and Request.Generation == Tree.LayoutGeneration then
-      Tree:PlayOperationFeedback(Result)
+      Tree:PlayOperationFeedback(Result, Request.RequestedAt)
     end
     self.FeedbackRequest = nil
     SelectNextNodeAfterActivation(self, Result)

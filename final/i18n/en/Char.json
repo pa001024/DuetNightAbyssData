@@ -18626,9 +18626,9 @@
     "溯源": [
       "[Arcshot] shots have no recoil. Firing an [Electrified Sniper Bullet] with [Arcshot] additionally triggers [Surge Strike] once. This trigger consumes no Sanity and does not end [Deadeye Domain].",
       "While in [Deadeye Domain], gain Invisibility if other allies are detectable by enemies. Hold the Combat Skill to automatically lock onto elite enemies. Hold the Combat Skill again or exit [Deadeye Domain] to cancel the lock.\nWhile in [Deadeye Domain], when Skill Speed exceeds 2, Skill DMG dealt gains an independent damage multiplier equal to [Skill Speed × 15]%.",
-      "[Surge Strike] Level +2; [Vortex Shot] Level +1.",
+      "[Surge Strike] Level +2; [Electro Coordination] Level +1.",
       "While in [Deadeye Domain], gain a additional stack of [Steady Aim] every 0.2s. Each stack of [Steady Aim] additionally grants +3% Morale.",
-      "[Electro Coordination] Level +2; [Vortex Shot] Level +1.",
+      "[Vortex Shot] Level +2; [Electro Coordination] Level +1.",
       "Enemies within a radius of 50m can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by 60%."
     ],
     "碎片": 1004103,

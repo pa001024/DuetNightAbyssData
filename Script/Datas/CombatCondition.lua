@@ -1128,7 +1128,7 @@ return ReadOnly("CombatCondition", {
     Id = 210202
   },
   [210203] = {
-    ConditionVars = {BuffId = 180222},
+    ConditionVars = T.RT_28,
     FuncName = "Check_Buff",
     Id = 210203
   },

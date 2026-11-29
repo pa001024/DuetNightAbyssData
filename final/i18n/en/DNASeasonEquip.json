@@ -7756,7 +7756,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "After a Helix Leap, the Damage Dealt by your next Plunging Attack is increased by 900.0%."
+      "desc": "After a Helix Leap, the Damage Dealt by your Plunging Attack is increased by 900.0% for 20.0s."
     },
     {
       "id": 2002,
@@ -7812,7 +7812,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "When a Pyro character deals Skill DMG, they have a 25.0% chance to apply 54.0% Pyro Vulnerability to the target for 8.0 seconds."
+      "desc": "When a Pyro character deals Skill DMG, they have a 25.0% chance to apply 54.0% Pyro Weakness (increased Pyro DMG taken) to the target for 8.0s."
     },
     {
       "id": 2009,
@@ -7868,7 +7868,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "After you cast your Ultimate Skill, your allies gain 430.0% Morale for -1.0 seconds."
+      "desc": "After casting your Ultimate Skill, all other allies gain 430.0% Morale and 80.0% Skill Speed indefinitely."
     },
     {
       "id": 3101,
@@ -9081,7 +9081,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "While <H>Flora</> has more than 36 stacks of [Reprise], she gains 1 stack of [Symphony] every 0.5 seconds. When [Symphony]'s Damage effect hits fewer than 3 targets, she gains 9 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes.",
+      "desc": "<H>Flora</>'s Combat Skill Level +10. While she has more than 36 stacks of [Reprise], she gains 1 stack of [Symphony] every 0.5 seconds. When [Symphony]'s Damage effect hits fewer than 3 targets, she gains 9 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes.",
       "charIds": [
         1102
       ]
@@ -9097,7 +9097,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by <H>Lady Nifle</>'s [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s.",
+      "desc": "<H>Lady Nifle</>'s Passive Skill Level +10. Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s.",
       "charIds": [
         1502
       ]
@@ -9113,7 +9113,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Lady Nifle</> no longer switches to [Lunar Hunt] after casting [Solar Eclipse].",
+      "desc": "<H>Lady Nifle</>'s Combat Skill Level +10. Lady Nifle no longer switches to [Lunar Hunt] after casting [Solar Eclipse].",
       "charIds": [
         1502
       ]
@@ -9129,7 +9129,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Lady Nifle</>'s [Lunar Hunt] deals 150.0% more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt].",
+      "desc": "<H>Lady Nifle</>'s Combat Skill Level +10. [Lunar Hunt] deals 150.0% more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt].",
       "charIds": [
         1502
       ]
@@ -9167,7 +9167,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Fina's</> [\"On a Warm Afternoon\"] now consumes ammo equal to 10.0% of your ranged weapon's Max Ammo (up to 5 rounds). It deals [Ammo Consumed×34.0%] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent 3.0% damage bonus that stacks up to 10 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every 0.5 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again.",
+      "desc": "<H>Fina</>'s Combat Skill Level +10. [\"On a Warm Afternoon\"] now consumes ammo equal to 10.0% of your ranged weapon's Max Ammo (up to 5 rounds). It deals [Ammo Consumed×34.0%] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent 3.0% damage bonus that stacks up to 10 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every 0.5 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again. ",
       "charIds": [
         1801
       ]
@@ -9194,7 +9194,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Fina's</> [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides 20.0% additional damage of each of the four summons' respective elements. Each deals 267.0% damage of that element to enemies within the field once every 2.0 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects.",
+      "desc": "<H>Fina</>'s Ultimate Skill Level +10. [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides 20.0% additional damage of each of the four summons' respective elements. Each deals 267.0% damage of that element to enemies within the field once every 2.0 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects. ",
       "charIds": [
         1801
       ]
@@ -9210,7 +9210,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Each time <H>Rebecca</>'s [Aurelia Aurita] attacks, it has a 30.0% chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of 12000.0%.",
+      "desc": "<H>Rebecca</>'s Combat Skill +10. Each time [Aurelia Aurita] attacks, it has a 30.0% chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of 12000.0%.",
       "charIds": [
         2101
       ]
@@ -9226,7 +9226,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "The Skill Intensity Increase granted by <H>Fushu</>'s [Nine-Needle Therapy] is no longer capped.",
+      "desc": "<H>Fushu</>'s Ultimate Skill Level +10. The Skill Intensity Increase granted by [Nine-Needle Therapy] is no longer capped.",
       "charIds": [
         2401
       ]
@@ -9242,7 +9242,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "When <H>Fushu</> casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, her PEN stats increase by 3.4% of her Skill Intensity.",
+      "desc": "<H>Fushu</>'s Ultimate Skill Level +10. When she casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, she gains PEN to all elements equal to 3.4% of her Skill Intensity.",
       "charIds": [
         2401
       ]
@@ -9276,7 +9276,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Hilda</>'s [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to 0.2 and damage multiplier to 903.6%.",
+      "desc": "<H>Hilda</>'s Ultimate Skill Level +10. [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to 0.2 and damage multiplier to 903.6%.",
       "charIds": [
         3102
       ]
@@ -9292,7 +9292,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "While <H>Hilda</>'s [Elegant Anger] is active, she deals 200.0% more damage, and her ranged weapon automatically reloads when its magazine is empty.",
+      "desc": "<H>Hilda</>'s Passive Skill Level +10. While [Elegant Anger] is active, she deals 200.0% more damage, and her ranged weapon automatically reloads when its magazine is empty.",
       "charIds": [
         3102
       ]
@@ -9319,7 +9319,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Katya</>'s [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by 319.3% in [Rapid Fire Mode], 408.9% in [Piercing Mode] and 508.2% in [Bombardment Mode].",
+      "desc": "<H>Katya</>'s Ultimate Skill Level +10. [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by 319.3% in [Rapid Fire Mode], 408.9% in [Piercing Mode] and 508.2% in [Bombardment Mode]. ",
       "charIds": [
         3203
       ]
@@ -9335,7 +9335,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds 300.0, it consumes 1.0 stacks of [Pyro Disruption] on its target, dealing one additional instance of 700.0% Pyro Overflow Damage to that target.",
+      "desc": "<H>Katya</>'s Passive Skill Level +10. [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds 300.0, it consumes 1.0 stacks of [Pyro Disruption] on its target, dealing one additional instance of 700.0% Pyro Overflow Damage to that target.",
       "charIds": [
         3203
       ]
@@ -9351,7 +9351,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Yuming</>'s casting [Starlight Descent] or [Starstorm Descent] costs 24 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].\nAt Combo Level S, [Starstorm Descent] ignores 100.0% of the target's DEF when dealing DMG and consumes all Combo Points.",
+      "desc": "<H>Yuming</>'s Combat Skill Level +10. Casting [Starlight Descent] or [Starstorm Descent] costs 24 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].\nAt Combo Level S, [Starstorm Descent] ignores 100.0% of the target's DEF when dealing DMG and consumes all Combo Points.\n",
       "charIds": [
         4201
       ]

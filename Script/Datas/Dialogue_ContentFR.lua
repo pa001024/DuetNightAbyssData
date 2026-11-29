@@ -175891,6 +175891,7 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
         },
         [12080000] = {
           Content = "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+          ContentFR = "— 144 heures avant le braquage de l’Express Aurora, avant que les crocs des Déchus tapis dans l’ombre ne se dévoilent —",
           DialogueId = 12080000,
           GUID = "1E3DB300",
           NextDialogue = 12080001
@@ -179974,16 +179975,19 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
         },
         [12082501] = {
           Content = "房间入口用围栏围了起来，地上铺着地毯，应当可以悄悄挪动围栏不发出声响。",
+          ContentFR = "L’entrée de la pièce est barrée par une barrière, mais le sol est recouvert de tapis. Il devrait être possible de déplacer discrètement la barrière sans faire de bruit.",
           DialogueId = 12082501,
           GUID = "1E3F4D52"
         },
         [12082502] = {
           Content = "房间中摆着高大的红木书柜，书柜后很适合藏身偷听。",
+          ContentFR = "Une haute bibliothèque en acajou se dresse dans la pièce. L’espace derrière semble idéal pour se cacher et écouter leur conversation.",
           DialogueId = 12082502,
           GUID = "1E3F4D7C"
         },
         [12082503] = {
           Content = "卡诺在房间中央和某人交谈着，根据服饰细节判断，他对面的人士是一名有一定身份的海伯利亚官员。",
+          ContentFR = "Carnot discute avec quelqu’un au centre de la pièce. À en juger par les détails de sa tenue, son interlocuteur semble être un fonctionnaire hyperboréen d’un certain rang.",
           DialogueId = 12082503,
           GUID = "1E3F4DA6"
         },

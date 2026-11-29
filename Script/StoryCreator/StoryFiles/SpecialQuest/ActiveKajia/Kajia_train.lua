@@ -108,12 +108,6 @@ return {
             endPort = "Input_1"
           },
           {
-            startQuest = "17899831932061154520",
-            startPort = "Out",
-            endQuest = "1789981742558840",
-            endPort = "In"
-          },
-          {
             startQuest = "1789981742558840",
             startPort = "Out",
             endQuest = "17899833930892305843",
@@ -141,12 +135,6 @@ return {
             startQuest = "17899903178253459256",
             startPort = "Out",
             endQuest = "17899906961833461500",
-            endPort = "In"
-          },
-          {
-            startQuest = "17899909664583461994",
-            startPort = "Out",
-            endQuest = "17899910798024613842",
             endPort = "In"
           },
           {
@@ -198,48 +186,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916247628575779696",
-            endPort = "In"
-          },
-          {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916249782646934091",
-            endPort = "In"
-          },
-          {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916250784666934792",
-            endPort = "In"
-          },
-          {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916252337796935798",
-            endPort = "In"
-          },
-          {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916252977358090698",
-            endPort = "In"
-          },
-          {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916251623276935268",
-            endPort = "In"
-          },
-          {
-            startQuest = "17949178180103457693",
-            startPort = "Out",
-            endQuest = "17916250289066934379",
-            endPort = "In"
-          },
-          {
             startQuest = "17899903178253459256",
             startPort = "Out",
             endQuest = "17954181241041515",
@@ -255,6 +201,72 @@ return {
             startQuest = "17954181832821935",
             startPort = "Out",
             endQuest = "17899909664583461994",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899831932061154520",
+            startPort = "Out",
+            endQuest = "1795507763101962",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899909664583461994",
+            startPort = "Out",
+            endQuest = "17955083001411154290",
+            endPort = "In"
+          },
+          {
+            startQuest = "17955083001411154290",
+            startPort = "Out",
+            endQuest = "17899910798024613842",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916247628575779696",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916249782646934091",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916250289066934379",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916250784666934792",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916251623276935268",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916252337796935798",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903675463460417",
+            startPort = "Out",
+            endQuest = "17916252977358090698",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949178180103457693",
+            startPort = "Out",
+            endQuest = "1789981742558840",
             endPort = "In"
           }
         },
@@ -284,7 +296,7 @@ return {
             key = "1789981742558840",
             type = "ChangeRoleNode",
             name = "切换角色",
-            pos = {x = 1902.95467032967, y = 520.8723250433777},
+            pos = {x = 1989.6213369963368, y = 519.2056583767111},
             propsData = {QuestRoleId = 32030101, IsPlayFX = false}
           },
           ["17899830521821152297"] = {
@@ -333,7 +345,7 @@ return {
             key = "17899833930892305843",
             type = "AsyncSetActorLocationAndRotationNode",
             name = "异步设置玩家位置旋转",
-            pos = {x = 2235.372552980962, y = 524.9905554018826},
+            pos = {x = 2236.8011244095337, y = 524.9905554018826},
             propsData = {
               UnitId = 0,
               NewTargetPointName = "NewTargetPoint_kajia_rebirth07",
@@ -551,7 +563,7 @@ return {
             key = "17899910798024613842",
             type = "SpecialQuestSuccessNode",
             name = "成功完成特殊任务",
-            pos = {x = 4333.00187802274, y = 516.7189425445439},
+            pos = {x = 4623.528193812213, y = 523.034732018228},
             propsData = {}
           },
           ["17899910927004614312"] = {
@@ -565,7 +577,7 @@ return {
             key = "17916247628575779696",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2173.2105263157896, y = 245.94736842105254},
+            pos = {x = 2547.7105263157896, y = 110.6140350877192},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate01Front",
@@ -576,7 +588,7 @@ return {
             key = "17916249782646934091",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2179.5263157894738, y = 127.52631578947359},
+            pos = {x = 2554.0263157894738, y = -7.807017543859757},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate02Behind",
@@ -587,7 +599,7 @@ return {
             key = "17916250289066934379",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2451.105263157895, y = 136.9999999999999},
+            pos = {x = 2825.605263157895, y = 1.6666666666665435},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate02Front",
@@ -598,7 +610,7 @@ return {
             key = "17916250784666934792",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2189, y = -22.4736842105265},
+            pos = {x = 2563.5, y = -157.80701754385984},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate03Behind",
@@ -609,7 +621,7 @@ return {
             key = "17916251623276935268",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2446.368421052631, y = -25.631578947368716},
+            pos = {x = 2820.868421052631, y = -160.96491228070207},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate03Front",
@@ -620,7 +632,7 @@ return {
             key = "17916252337796935798",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2195.1654135338345, y = -188.26315789473722},
+            pos = {x = 2569.6654135338345, y = -323.5964912280706},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate04Behind",
@@ -631,7 +643,7 @@ return {
             key = "17916252977358090698",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2441.631578947368, y = -196.15789473684254},
+            pos = {x = 2816.131578947368, y = -331.4912280701759},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "OpenGate04Front",
@@ -699,7 +711,7 @@ return {
             key = "17949178180103457693",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 1714.5526908849663, y = 214.6370351011219},
+            pos = {x = 1756.219357551633, y = 487.9703684344553},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "ShowAllYWDoor",
@@ -710,7 +722,7 @@ return {
             key = "17949178419394608295",
             type = "SendMessageNode",
             name = "发送消息",
-            pos = {x = 2143.552690884966, y = 406.6370351011219},
+            pos = {x = 1435.2193575516326, y = -225.02963156554483},
             propsData = {
               MessageType = "GameMode",
               MessageContent = "HideAllYWDoo",
@@ -747,6 +759,28 @@ return {
               ParamValue = 0,
               RelatedRegionId = {106101},
               bStoreToServer = true
+            }
+          },
+          ["1795507763101962"] = {
+            key = "1795507763101962",
+            type = "SendMessageNode",
+            name = "发送消息",
+            pos = {x = 1808.1869010762205, y = 774.9080421642341},
+            propsData = {
+              MessageType = "GameMode",
+              MessageContent = "hidefeiting",
+              UnitId = -1
+            }
+          },
+          ["17955083001411154290"] = {
+            key = "17955083001411154290",
+            type = "SendMessageNode",
+            name = "发送消息",
+            pos = {x = 4301.037778269201, y = 532.6383053221289},
+            propsData = {
+              MessageType = "GameMode",
+              MessageContent = "destoryfeiting",
+              UnitId = -1
             }
           }
         },

@@ -2,7 +2,7 @@
   {
     "id": 101001,
     "name": "Ode to the Bloom",
-    "desc": "Log in for  for 7 days to claim rewards",
+    "desc": "Log in for 7 days to claim rewards",
     "startTime": 1761523200,
     "endTime": 1764018000,
     "signIn": {
@@ -40,7 +40,7 @@
   {
     "id": 101003,
     "name": "Message of the Nightingale",
-    "desc": "Log in for  for 7 days to claim rewards",
+    "desc": "Log in for 7 days to claim rewards",
     "startTime": 1764036000,
     "endTime": 1766394000,
     "signIn": {

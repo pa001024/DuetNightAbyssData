@@ -325,6 +325,7 @@ function PersonInfoRankingParams.Build(Records, RaidRows, TargetUid)
     bShowHeaderWhenEmpty = true,
     bHidePreviewWhenEmpty = true,
     FillRankingEmptyContent = true,
+    bAlignEmptyRowsToListWidth = true,
     PreviewActorTabId = RaidTabId,
     OnTabActivated = function(Owner, TabId)
       ApplyTabExtras(Owner, TabId, #Options > 0)

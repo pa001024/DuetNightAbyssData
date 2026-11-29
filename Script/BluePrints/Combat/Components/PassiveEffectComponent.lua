@@ -61,6 +61,12 @@ function Component:RecoveryPassiveEffects()
   if GWorld.RougeLikeManager then
     self:AddPassiveEffectByRouge()
   end
+  if self:IsPlayer() or self:IsPhantom() then
+    local AffixComp = self.GetEMObject and self:GetEMObject("DNASeasonAffixComponent")
+    if AffixComp and AffixComp.OnCharacterRecover then
+      AffixComp:OnCharacterRecover()
+    end
+  end
 end
 
 function Component:AddPassiveEffectByRouge()

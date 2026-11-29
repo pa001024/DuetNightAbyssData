@@ -13,6 +13,11 @@ end
 
 function M:Construct()
   self.Super.Construct(self)
+  local DescWrapBox = self.Incarnon_Desc_1:GetParent()
+  local DescScrollBox = DescWrapBox and DescWrapBox:GetParent()
+  if IsValid(DescScrollBox) and DescScrollBox:IsA(UE4.UEMScrollBox) then
+    self.DescScrollBox = DescScrollBox
+  end
   self:InitGamepadTips()
   self.Btn_Unlock:SetGamePadImg(UIConst.GamePadImgKey.FaceButtonTop)
   self.Btn_Unlock_Free:SetGamePadImg(UIConst.GamePadImgKey.FaceButtonTop)
@@ -36,9 +41,22 @@ function M:InitGamepadTips()
     },
     Desc = GText("UI_Controller_Check")
   }
+  local ScrollInfo = {
+    KeyInfoList = {
+      {
+        Type = "Img",
+        ImgShortPath = UIConst.GamePadImgKey.RightTriggerAnalog
+      }
+    },
+    Desc = GText("UI_Controller_Slide")
+  }
   self.GamepadWidgets = {}
   self.HB_Key_GamePad:ClearChildren()
-  for _, Info in pairs({ConformInfo, BackInfo}) do
+  for _, Info in ipairs({
+    ConformInfo,
+    ScrollInfo,
+    BackInfo
+  }) do
     local Item = self:CreateWidgetNew("ComKeyTextDesc")
     Item:CreateCommonKey(Info)
     self.HB_Key_GamePad:AddChild(Item)
@@ -69,6 +87,54 @@ function M:RefreshGamepadUIVisibility()
     self.Key_Qa:SetVisibility(Visibility)
   end
   self.Btn_Unlock_Free.WS_Key:SetVisibility(Visibility)
+  self:RefreshDescScrollHint()
+end
+
+function M:GetScrollableDescBox()
+  local ScrollBox = self.DescScrollBox
+  if self.IsGamepadInput and self.FSM:Peak().Name == FocusStates.Incarnon and 0 == self.WS_Page:GetActiveWidgetIndex() and IsValid(ScrollBox) and ScrollBox:GetScrollOffsetOfEnd() > 0 then
+    return ScrollBox
+  end
+end
+
+function M:RefreshDescScrollHint()
+  local ScrollHint = self.GamepadWidgets and self.GamepadWidgets[UIConst.GamePadImgKey.RightTriggerAnalog]
+  if ScrollHint then
+    local Visibility = self:GetScrollableDescBox() and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed
+    ScrollHint:SetVisibility(Visibility)
+  end
+end
+
+function M:RefreshCardDetailPanel(Widget, CardLevel)
+  local bResetScroll = 0 ~= self.WS_Page:GetActiveWidgetIndex() or self.DescScrollCardLevel ~= CardLevel
+  M.Super.RefreshCardDetailPanel(self, Widget, CardLevel)
+  self.DescScrollCardLevel = CardLevel
+  if bResetScroll and IsValid(self.DescScrollBox) then
+    self.DescScrollBox:ScrollToStart()
+  end
+  self:AddDelayFrameFunc(self.RefreshDescScrollHint, 2, "RefreshDescScrollHint", self)
+end
+
+function M:RefreshTalentDetailPanel(Widget, TalentId)
+  M.Super.RefreshTalentDetailPanel(self, Widget, TalentId)
+  self:RefreshDescScrollHint()
+end
+
+function M:OnInAnimationFinished()
+  M.Super.OnInAnimationFinished(self)
+  self:RefreshDescScrollHint()
+end
+
+function M:OnAnalogValueChanged(MyGeometry, InAnalogInputEvent)
+  local InKey = UE4.UKismetInputLibrary.GetKey(InAnalogInputEvent)
+  if UE4.UFormulaFunctionLibrary.Key_GetFName(InKey) == UIConst.GamePadKey.RightAnalogY then
+    local ScrollBox = self:GetScrollableDescBox()
+    if ScrollBox then
+      UIUtils.ScrollBoxByGamepad(ScrollBox, InAnalogInputEvent)
+      return UE4.UWidgetBlueprintLibrary.Handled()
+    end
+  end
+  return UIUtils.Unhandled
 end
 
 function M:RefreshConsumeVisibility()
@@ -91,7 +157,8 @@ function M:IsFocusStateValid(State)
   return true
 end
 
-function M:OnFocusChanged(NewState, OldState, Operation)
+function M:OnFocusChanged()
+  self:RefreshDescScrollHint()
 end
 
 function M:IsFocusStateWidgetHasAnyFocus(State)

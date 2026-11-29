@@ -421,22 +421,23 @@ end
 function WBP_BattlePass_Main_C:SetPreviewActor()
   local Avatar = BattlePassController:GetAvatar()
   if Avatar then
-    local GetCurrentCharAccessory = false
-    local GetCurrentHair = false
-    local CharId = Avatar.Chars[Avatar.CurrentChar].CharId
-    local SkinId = Avatar.Chars[Avatar.CurrentChar]:GetAppearance().SkinId
-    local HairId = Avatar.Chars[Avatar.CurrentChar]:GetAppearance().HairId
-    if BattlePassController:GetModelData("BPRewardTyppe") == "Skin" then
+    local bInheritCurrentChar = false
+    local CurrentChar = Avatar.Chars[Avatar.CurrentChar]
+    local CharId = CurrentChar.CharId
+    local CurrentAppearance = CurrentChar:GetAppearance()
+    local SkinId = CurrentAppearance.SkinId
+    local HairId = CurrentAppearance.HairId
+    local BPRewardType = BattlePassController:GetModelData("BPRewardTyppe")
+    if "Skin" == BPRewardType then
       local SkinInfo = DataMgr.Skin
-      for SkinId, Info in pairs(SkinInfo) do
+      for CurSkinId, Info in pairs(SkinInfo) do
         if Info.SkinSeries == BattlePassController:GetModelData("BattlePassInfo").PreviewSkinSeries then
           if Info.CharId == CharId then
-            GetCurrentCharAccessory = true
-            GetCurrentHair = true
-            BattlePassController:SetModelData("TargetSkinId", SkinId)
+            bInheritCurrentChar = true
+            BattlePassController:SetModelData("TargetSkinId", CurSkinId)
             break
-          elseif not BattlePassController:GetModelData("TargetSkinId") or SkinId < BattlePassController:GetModelData("TargetSkinId") then
-            BattlePassController:SetModelData("TargetSkinId", SkinId)
+          elseif not BattlePassController:GetModelData("TargetSkinId") or CurSkinId < BattlePassController:GetModelData("TargetSkinId") then
+            BattlePassController:SetModelData("TargetSkinId", CurSkinId)
           end
         end
       end
@@ -444,31 +445,31 @@ function WBP_BattlePass_Main_C:SetPreviewActor()
       if TargetSkinId then
         local Info = SkinInfo[TargetSkinId]
         if Info.DefaultItem and Info.DefaultItem.Hair then
-          for HairId, _ in pairs(Info.DefaultItem.Hair) do
-            if not BattlePassController:GetModelData("TargetHairId") or HairId > BattlePassController:GetModelData("TargetHairId") then
-              BattlePassController:SetModelData("TargetHairId", HairId)
+          for CurHairId, _ in pairs(Info.DefaultItem.Hair) do
+            if not BattlePassController:GetModelData("TargetHairId") or CurHairId > BattlePassController:GetModelData("TargetHairId") then
+              BattlePassController:SetModelData("TargetHairId", CurHairId)
             end
           end
         end
-        if not BattlePassController:GetModelData("TargetHairId") and GetCurrentHair then
+        if not BattlePassController:GetModelData("TargetHairId") and bInheritCurrentChar then
           BattlePassController:SetModelData("TargetHairId", HairId)
         end
       end
       self.BattlePass_Book:InitSkinOrAccessoryInfo()
-    elseif BattlePassController:GetModelData("BPRewardTyppe") == "WeaponSkin" then
-      GetCurrentCharAccessory = true
+    elseif "WeaponSkin" == BPRewardType then
+      bInheritCurrentChar = true
       BattlePassController:SetModelData("TargetSkinId", SkinId)
       BattlePassController:SetModelData("TargetHairId", HairId)
       BattlePassController:SetModelData("WeaponSkinId", BattlePassController:GetModelData("BattlePassInfo").WeaponSkinId)
       self.BattlePass_Book:InitSkinOrAccessoryInfo()
-    elseif BattlePassController:GetModelData("BPRewardTyppe") == "Accessory" then
-      GetCurrentCharAccessory = true
+    elseif "Accessory" == BPRewardType then
+      bInheritCurrentChar = true
       BattlePassController:SetModelData("TargetSkinId", SkinId)
       BattlePassController:SetModelData("TargetHairId", HairId)
       BattlePassController:SetModelData("AccessoryId", BattlePassController:GetModelData("BattlePassInfo").AccessoryId)
       self.BattlePass_Book:InitSkinOrAccessoryInfo()
     else
-      GetCurrentCharAccessory = true
+      bInheritCurrentChar = true
       BattlePassController:SetModelData("TargetSkinId", SkinId)
       BattlePassController:SetModelData("TargetHairId", HairId)
     end
@@ -478,6 +479,7 @@ function WBP_BattlePass_Main_C:SetPreviewActor()
       HairId = BattlePassController:GetModelData("TargetHairId"),
       EPreviewSceneType = CommonConst.EPreviewSceneType.PreviewCommon,
       SystemType = "BattlePass",
+      bInheritCurrentCharAppearance = bInheritCurrentChar,
       ViewUI = self
     }
     local TempSkyBoxColor = BattlePassController:GetModelData("BattlePassInfo").SkyBoxColor
@@ -494,32 +496,10 @@ function WBP_BattlePass_Main_C:SetPreviewActor()
       end
       Params.SkyBoxColor = SkyBoxColor
     end
-    if GetCurrentCharAccessory then
-      if not Params.Accessory then
-        Params.Accessory = {}
-      end
-      if not Params.AccessoryCustomParams then
-        Params.AccessoryCustomParams = {}
-      end
-      local Char = Avatar.Chars[Avatar.CurrentChar]
-      local AppearanceSuit = Char:GetAppearance()
-      for k, v in pairs(AppearanceSuit.Accessory) do
-        Params.Accessory[k] = v
-      end
-      for k, v in pairs(AppearanceSuit.AccessoryCustomParams) do
-        Params.AccessoryCustomParams[k] = v
-      end
-    end
-    if BattlePassController:GetModelData("AccessoryId") then
-      if not Params.Accessory then
-        Params.Accessory = {}
-      end
-      self.AccessoryType = DataMgr.CharAccessory[BattlePassController:GetModelData("AccessoryId")].AccessoryType
-      local OldAccessoryId = Params.Accessory[CommonConst.NewCharAccessoryTypes[self.AccessoryType]]
-      Params.Accessory[CommonConst.NewCharAccessoryTypes[self.AccessoryType]] = BattlePassController:GetModelData("AccessoryId")
-      if OldAccessoryId and -1 ~= OldAccessoryId and Params.AccessoryCustomParams then
-        Params.AccessoryCustomParams[OldAccessoryId] = nil
-      end
+    local RewardAccessoryId = BattlePassController:GetModelData("AccessoryId")
+    if RewardAccessoryId then
+      self.AccessoryType = DataMgr.CharAccessory[RewardAccessoryId].AccessoryType
+      Params.OverrideAccessoryId = RewardAccessoryId
     end
     self.Target = self:CreatePreviewTargetData(Params)
     Params.Target = self.Target
@@ -527,11 +507,12 @@ function WBP_BattlePass_Main_C:SetPreviewActor()
     BattlePassController:GetModelData("ActorController"):OnOpened()
     BattlePassController:GetModel():AddModelDataRefCount("ActorController")
     if BattlePassController:GetModelData("WeaponSkinId") then
-      local Params = {
+      local WeaponParams = {
         Type = "Weapon",
-        SkinId = BattlePassController:GetModelData("WeaponSkinId")
+        SkinId = BattlePassController:GetModelData("WeaponSkinId"),
+        bReuseDummyAvatar = true
       }
-      local TargetWeapon = self:CreatePreviewTargetData(Params)
+      local TargetWeapon = self:CreatePreviewTargetData(WeaponParams)
       local WeaponTag = TargetWeapon:HasTag("Melee") and "Melee" or "Ranged"
       BattlePassController:SetModelData("WeaponTag", WeaponTag)
       BattlePassController:GetModelData("ActorController"):ChangeWeaponModel(TargetWeapon, true, true)

@@ -2584,15 +2584,13 @@ function M:GetRankSeasonLockText()
   return GText(M.RankSeasonLockTextKey)
 end
 
-function M:GetCurRankSeasonIndex(SeasonList)
-  local NowTime = TimeUtils.NowTime()
+function M:GetCurRankSeasonIndex(SeasonList, NowTime)
   for Index, Item in ipairs(SeasonList) do
     local StartTime, EndTime = Item.Cfg.StartTime, Item.Cfg.EndTime
-    if StartTime and EndTime and NowTime >= StartTime and NowTime <= EndTime then
+    if StartTime and EndTime and NowTime >= StartTime and NowTime < EndTime then
       return Index
     end
   end
-  return #SeasonList > 0 and #SeasonList or 1
 end
 
 function M:GetDefaultRankSeasonIndex(SeasonList)
@@ -2805,19 +2803,20 @@ function M:BuildRankRewardItems()
 end
 
 function M:GetRankRewardTime()
-  local SubSeasonId = self:GetRankRewardSubSeasonId()
-  local Season = SubSeasonId and DataMgr.RiftSeason[SubSeasonId]
+  local Now = TimeUtils.NowTime()
+  local SeasonList = self:GetRankSeasonList()
+  local Item = SeasonList[self:GetCurRankSeasonIndex(SeasonList, Now)]
+  if not Item then
+    return nil
+  end
+  local SubSeasonId, Season = Item.SeasonId, Item.Cfg
   local PeriodConfig = DataMgr.RiftGlobal.RiftRankRewardTime
   local PeriodWeeks = PeriodConfig and PeriodConfig.ConstantValue
-  if not (Season and Season.StartTime and Season.EndTime and PeriodWeeks) or PeriodWeeks <= 0 then
+  if not PeriodWeeks or PeriodWeeks <= 0 then
     return nil
   end
   local StartTime = type(Season.StartTime) == "table" and Season.StartTime:GetTime() or Season.StartTime
-  local EndTime = type(Season.EndTime) == "table" and Season.EndTime:GetTime() or Season.EndTime
-  local Now = TimeUtils.NowTime()
-  if EndTime <= Now then
-    return nil
-  end
+  local EndTime = "table" == type(Season.EndTime) and Season.EndTime:GetTime() or Season.EndTime
   local StartDate = TimeUtils.TimestampToDataObj(StartTime)
   local Sunday = StartDate.day - (StartDate.wday + 5) % 7 + PeriodWeeks * 7 - 1
   local RewardTime = TimeUtils.DataToTimestamp(StartDate.year, StartDate.month, Sunday, table.unpack(CommonConst.GAME_REFRESH_HMS))
@@ -2840,7 +2839,8 @@ end
 
 function M:GetRankRewardSubSeasonId()
   local SeasonList = self:GetRankSeasonList()
-  local CurSeason = SeasonList[self:GetCurRankSeasonIndex(SeasonList)]
+  local CurIndex = self:GetCurRankSeasonIndex(SeasonList, TimeUtils.NowTime()) or #SeasonList
+  local CurSeason = SeasonList[CurIndex]
   local CurSeasonId = CurSeason and CurSeason.SeasonId
   local bCurHasCfg = false
   local LatestSeasonId

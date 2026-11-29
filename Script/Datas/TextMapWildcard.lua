@@ -409,6 +409,10 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "PROLOGUE_SELECTGUN_TIP_2",
     WildcardClassification = "Story"
   },
+  Pack_Des_MainChar_General_6 = {
+    TextMapId = "Pack_Des_MainChar_General_6",
+    WildcardClassification = "Story"
+  },
   PartyTopic_Description_320101 = {
     TextMapId = "PartyTopic_Description_320101",
     WildcardClassification = "Story"
@@ -1681,6 +1685,50 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "UI_Consumable_HasGot",
     WildcardClassification = "Story"
   },
+  UI_DNASeasonEquipName_1001 = {
+    TextMapId = "UI_DNASeasonEquipName_1001",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1002 = {
+    TextMapId = "UI_DNASeasonEquipName_1002",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1003 = {
+    TextMapId = "UI_DNASeasonEquipName_1003",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1004 = {
+    TextMapId = "UI_DNASeasonEquipName_1004",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1005 = {
+    TextMapId = "UI_DNASeasonEquipName_1005",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1006 = {
+    TextMapId = "UI_DNASeasonEquipName_1006",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1007 = {
+    TextMapId = "UI_DNASeasonEquipName_1007",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1008 = {
+    TextMapId = "UI_DNASeasonEquipName_1008",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1009 = {
+    TextMapId = "UI_DNASeasonEquipName_1009",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquipName_1010 = {
+    TextMapId = "UI_DNASeasonEquipName_1010",
+    WildcardClassification = "Story"
+  },
+  UI_DNASeasonEquip_Location_Stash = {
+    TextMapId = "UI_DNASeasonEquip_Location_Stash",
+    WildcardClassification = "Story"
+  },
   UI_DUNGEON_TITLE_MATCHING = {
     TextMapId = "UI_DUNGEON_TITLE_MATCHING",
     WildcardClassification = "Story"
@@ -1723,6 +1771,10 @@ return ReadOnly("TextMapWildcard", {
   },
   UI_EquipCraft_RecycleSelectedCount = {
     TextMapId = "UI_EquipCraft_RecycleSelectedCount",
+    WildcardClassification = "Story"
+  },
+  UI_EquipCraft_TabWarehouse = {
+    TextMapId = "UI_EquipCraft_TabWarehouse",
     WildcardClassification = "Story"
   },
   UI_EventReward_Achieved = {
@@ -2067,6 +2119,10 @@ return ReadOnly("TextMapWildcard", {
   },
   UI_SPECIALPOP_COMMON_TITLE = {
     TextMapId = "UI_SPECIALPOP_COMMON_TITLE",
+    WildcardClassification = "Story"
+  },
+  UI_SeasonBag_Stash = {
+    TextMapId = "UI_SeasonBag_Stash",
     WildcardClassification = "Story"
   },
   UI_SeasonBag_Stash_Tab = {
@@ -2676,6 +2732,10 @@ return ReadOnly("TextMapWildcard", {
   },
   voice_ch_char_Kajia_vo_topic_03_4 = {
     TextMapId = "voice_ch_char_Kajia_vo_topic_03_4",
+    WildcardClassification = "Story"
+  },
+  voice_ch_char_Kajia_vo_welcome = {
+    TextMapId = "voice_ch_char_Kajia_vo_welcome",
     WildcardClassification = "Story"
   },
   voice_ch_char_Kami_vo_topic_01_3 = {

@@ -5,7 +5,7 @@ local Component = {}
 local SEASON_TEXT = {
   CostTitle = "UI_NestBoss_BoxCost_2",
   KeyNotEnough = "UI_NestBoss_KeyNotEnough",
-  TempBackpack = "临时背包中存在未领取的[装备, 协战装备, 镶嵌物, 消耗品]，本次挑战将无法获取对应类型奖励(待配置)"
+  TempBackpack = "UI_PopUp_TempBag_Full"
 }
 local SEASON_TIER_ICON_FMT = "/Game/UI/Texture/Dynamic/Image/Sesaon/T_Season_TierIcon_N%d.T_Season_TierIcon_N%d"
 

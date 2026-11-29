@@ -263,7 +263,7 @@ function M:ApplySceneColor(SceneId)
   self.SceneService:ChangeSkyBox(SceneColorIndex)
 end
 
-function M:ApplySceneSwitch(Draft)
+function M:ApplySceneSwitch(Draft, bKeepCamera)
   if not (Draft and self.SceneService and self.SceneService.IsSceneReady) or not self.SceneService:IsSceneReady() then
     return false
   end
@@ -280,7 +280,9 @@ function M:ApplySceneSwitch(Draft)
   end
   self:ApplySceneColor(SceneId)
   self:ApplyDraftSceneLight(Draft)
-  self:ApplyDraftCamera(Draft.Camera)
+  if not bKeepCamera then
+    self:ApplyDraftCamera(Draft.Camera)
+  end
   return true
 end
 
@@ -540,6 +542,7 @@ end
 local DeferredEntityRebuildTimerKey = "PersonInfoDeferredEntityRebuild"
 
 function M:CancelDeferredEntityRebuild()
+  self.DeferredEntityBuildResult = nil
   if IsValid(self.ViewUI) then
     self.ViewUI:RemoveTimer(DeferredEntityRebuildTimerKey)
   end
@@ -556,16 +559,39 @@ function M:RebuildEntitiesDeferred(EntitySpecs)
       return
     end
     local bOk, Err = coroutine.resume(Co)
+    if self.DeferredEntityHideTag then
+      self:SetPreviewEntitiesHidden(self.DeferredEntityHideTag, true)
+    end
     if not bOk then
+      self.DeferredEntityBuildResult = false
       DebugPrint(string.format("PersonInfoDisplayController: RebuildEntitiesDeferred resume failed err=%s", tostring(Err)))
       return
     end
     if coroutine.status(Co) ~= "dead" then
       self.ViewUI:AddTimer(0.01, Drive, false, 0, DeferredEntityRebuildTimerKey, true)
+    else
+      self.DeferredEntityBuildResult = true
     end
   end
   
   Drive()
+end
+
+function M:GetDeferredEntityBuildResult()
+  local bAllEntitiesReady = self.DeferredEntityBuildResult
+  if nil == bAllEntitiesReady then
+    return nil
+  end
+  local bHasValidEntity = false
+  for _, Spec in pairs(self.SceneSpec and self.SceneSpec.Entities or {}) do
+    local Handle = self:GetEntityHandle(Spec.Id)
+    if Handle and IsValid(Handle:GetActor()) then
+      bHasValidEntity = true
+    else
+      bAllEntitiesReady = false
+    end
+  end
+  return bAllEntitiesReady, bHasValidEntity
 end
 
 function M:GetEntityHandle(EntityId)
@@ -1473,7 +1499,10 @@ function M:MoveCameraByAxis(ForwardDelta, HorizontalDelta, VerticalDelta)
   return Editor:MoveCameraLocalPosition(MoveVector.X or 0, MoveVector.Y or 0, MoveVector.Z or 0, self:GetCameraLimitConfig())
 end
 
-function M:SetPreviewEntitiesHidden(Tag, bHidden)
+function M:SetPreviewEntitiesHidden(Tag, bHidden, bIncludeDeferred)
+  if bIncludeDeferred then
+    self.DeferredEntityHideTag = bHidden and Tag or nil
+  end
   for _, Handle in pairs(self.EntityHandles or {}) do
     if Handle then
       if bHidden and Handle.Hide then

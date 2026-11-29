@@ -176547,6 +176547,7 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
         },
         [12080000] = {
           Content = "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+          ContentEN = "144 hours before the Aurora Express heist — before the Forsakens emerged from the shadows, fangs bared...",
           DialogueId = 12080000,
           GUID = "1E3DB300",
           NextDialogue = 12080001
@@ -180630,16 +180631,19 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
         },
         [12082501] = {
           Content = "房间入口用围栏围了起来，地上铺着地毯，应当可以悄悄挪动围栏不发出声响。",
+          ContentEN = "A barrier blocks the entrance to the room, but the floor is carpeted. It should be possible to move the barrier without making a sound.",
           DialogueId = 12082501,
           GUID = "1E3F4D52"
         },
         [12082502] = {
           Content = "房间中摆着高大的红木书柜，书柜后很适合藏身偷听。",
+          ContentEN = "A tall mahogany bookcase stands in the room. The space behind it seems ideal for hiding and eavesdropping.",
           DialogueId = 12082502,
           GUID = "1E3F4D7C"
         },
         [12082503] = {
           Content = "卡诺在房间中央和某人交谈着，根据服饰细节判断，他对面的人士是一名有一定身份的海伯利亚官员。",
+          ContentEN = "Carnot is talking to someone in the centre of the room. Judging by the details of the man's attire, he appears to be a Hyperborean official of some standing.",
           DialogueId = 12082503,
           GUID = "1E3F4DA6"
         },

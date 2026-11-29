@@ -124,15 +124,20 @@ end
 function M:SetCostNum()
   local ResourceId = self:GetResourceId()
   local OneCost = DataMgr.GlobalConstant["PolarizationCost_" .. ResourceId].ConstantValue
-  local DirtyCount = ModModel.PolarityEditModeData:GetDirtyCount()
-  local Cost = OneCost * DirtyCount
+  local CostCount = 0
+  for _, SlotUIData in ipairs(ModModel.PolarityEditModeData.DirtySlots) do
+    if SlotUIData.UIPolarity == CommonConst.NonePolarity and SlotUIData:GetPolarity() ~= CommonConst.NonePolarity then
+      CostCount = CostCount + 1
+    end
+  end
+  local Cost = OneCost * CostCount
   local Avatar = ModModel:GetAvatar()
   local ResourceId = self:GetResourceId()
   local Resource = Avatar.Resources[ResourceId]
   local ResourceCount = Resource and Resource.Count or 0
   DebugPrint(LXYTag, "Mod_PolarityEdit:SetCostNum", OneCost, ResourceCount, Cost)
   self.Com_Cost.Text_Possess:SetText(Cost)
-  self.bEnough = ResourceCount > 0 and Cost <= ResourceCount
+  self.bEnough = Cost <= ResourceCount
   self.Com_Cost:SetIsEnough(self.bEnough)
   if Cost > 0 and self.bEnough then
     self.Panel_Cost:SetRenderOpacity(1)

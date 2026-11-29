@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême IX »</> ou supérieure",
+              "desc": "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême VIII »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅱ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "Terminer l’étage 120 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 104 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅲ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "Terminer l’étage 130 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 108 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅳ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "Terminer l’étage 140 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 112 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅴ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté exigeante : il est recommandé de <Qua0>perfectionner</> l’équipement transcendant\nCommencez à améliorer les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "Terminer l’étage 150 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 116 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅵ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté très exigeante : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "Terminer l’étage 160 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 120 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅶ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté très exigeante : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "Terminer l’étage 170 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 124 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅷ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté très exigeante : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "Terminer l’étage 180 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 128 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅸ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté presque insurmontable : il est recommandé de <Qua0>tremper et perfectionner</> l’équipement transcendant, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez davantage les <Qua0>nœuds avancés</> des talents de transcendance\nTentez cette difficulté après avoir obtenu plusieurs <Qua0>équipements avec des affixes transcendés</>\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "Terminer l’étage 190 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 132 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅹ",
-      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
+      "tips": "Difficulté insurmontable : il est recommandé de <Qua0>tremper l’équipement transcendant et d’effectuer son perfectionnement final</>, ainsi que d’y <Qua0>sertir des gemmes</>\nAméliorez au maximum les <Qua0>nœuds avancés</> des talents de transcendance\nTentez cette difficulté après avoir obtenu plusieurs <Qua0>équipements avec des affixes transcendés</>\n– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "Terminer l’étage 200 dans n’importe quelle Faille en spirale",
+      "unlockText": "Terminer l’étage 136 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,

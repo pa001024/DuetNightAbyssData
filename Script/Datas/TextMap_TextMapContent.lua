@@ -725,22 +725,22 @@ local Data = {
           TextMapContent = "滑行攻击速度"
         },
         Attr_BonusDamage_Dark_Name = {
-          TextMapContent = "暗属性追伤"
+          TextMapContent = "暗属性追加伤害"
         },
         Attr_BonusDamage_Fire_Name = {
-          TextMapContent = "火属性追伤"
+          TextMapContent = "火属性追加伤害"
         },
         Attr_BonusDamage_Light_Name = {
-          TextMapContent = "光属性追伤"
+          TextMapContent = "光属性追加伤害"
         },
         Attr_BonusDamage_Thunder_Name = {
-          TextMapContent = "雷属性追伤"
+          TextMapContent = "雷属性追加伤害"
         },
         Attr_BonusDamage_Water_Name = {
-          TextMapContent = "水属性追伤"
+          TextMapContent = "水属性追加伤害"
         },
         Attr_BonusDamage_Wind_Name = {
-          TextMapContent = "风属性追伤"
+          TextMapContent = "风属性追加伤害"
         },
         Attr_BulletConver_Name = {
           TextMapContent = "弹药转化率"
@@ -13176,7 +13176,7 @@ local Data = {
           TextMapContent = "普通攻击造成伤害时，若连击点数已满，本次伤害额外附加#1暴击率；若自身生命值高于#2，有#3概率使本次伤害翻倍。"
         },
         EQUIP_PASSIVE_DARK_BONUS_DESC = {
-          TextMapContent = "暗属性角色造成武器伤害时，有#1概率获得一层随机属性追伤，每层追伤#4，持续#3秒；每种属性最多叠加{int}#2层。"
+          TextMapContent = "暗属性角色造成武器伤害时，有#1概率获得一层随机属性追加伤害，每层#4，持续#3秒；每种属性最多叠加{int}#2层。"
         },
         EQUIP_PASSIVE_DODGE_MOVE_SPEED_DESC = {
           TextMapContent = "闪避后，移动速度提高#1，持续#2秒。"
@@ -36843,7 +36843,7 @@ local Data = {
           TextMapContent = "光属性角色触发紊乱后，造成的技能伤害提高，持续一段时间。"
         },
         RESOURCE_DESC_7001008 = {
-          TextMapContent = "暗属性角色造成武器伤害时，概率获得任意属性追伤，持续一段时间，每种属性追伤最多可叠加10次。"
+          TextMapContent = "暗属性角色造成武器伤害时，概率获得任意属性追加伤害，持续一段时间，每种属性追加伤害最多可叠加10次。"
         },
         RESOURCE_DESC_7001101 = {
           TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +1%。\n镶嵌于护胸或靴子时，最大生命 +12%。\n镶嵌于耳环、项链或戒指时，充盈威力 +15%。"

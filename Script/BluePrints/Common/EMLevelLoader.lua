@@ -547,7 +547,7 @@ function EMLevelLoader:GetConstOnlineMonsterCanCache()
   return Const.OnlineMonsterCanCache
 end
 
-function EMLevelLoader:LoadPreviewLevel(Name, Path, Callback, Position, Rotation, IsHide)
+function EMLevelLoader:LoadPreviewLevel(Name, Path, Callback, Position, Rotation, IsHide, OnDeferredLoadFailed)
   local UnloadingLevel = self[Name]
   local bStillLoaded = UnloadingLevel and UnloadingLevel.GetLoadedLevel and UnloadingLevel:GetLoadedLevel()
   if self.PreviewLevelUnloading and self.PreviewLevelUnloading[Name] and not bStillLoaded then
@@ -560,7 +560,8 @@ function EMLevelLoader:LoadPreviewLevel(Name, Path, Callback, Position, Rotation
       Callback = Callback,
       Position = Position,
       Rotation = Rotation,
-      IsHide = IsHide
+      IsHide = IsHide,
+      OnDeferredLoadFailed = OnDeferredLoadFailed
     }
     return true
   end
@@ -568,6 +569,9 @@ function EMLevelLoader:LoadPreviewLevel(Name, Path, Callback, Position, Rotation
   local bCreate = not self[Name]
   if bCreate then
     Success, self[Name] = UAsyncFunctionLibrary.LoadLevelInstance(self, Path, Position or FVector(0, 0, 0), Rotation or FRotator(0, 0, 0), Success, Name)
+    if not self[Name] then
+      return false
+    end
     self.PreviewLevelRefCount[Name] = 1
   else
     self.PreviewLevelRefCount[Name] = self.PreviewLevelRefCount[Name] or 0
@@ -635,7 +639,10 @@ function EMLevelLoader:_BeginPreviewLevelUnload(Name)
     if not Pending then
       return
     end
-    self:LoadPreviewLevel(Name, Pending.Path, Pending.Callback, Pending.Position, Pending.Rotation, Pending.IsHide)
+    local bLoaded = self:LoadPreviewLevel(Name, Pending.Path, Pending.Callback, Pending.Position, Pending.Rotation, Pending.IsHide, Pending.OnDeferredLoadFailed)
+    if not bLoaded and Pending.OnDeferredLoadFailed then
+      Pending.OnDeferredLoadFailed()
+    end
   end
   
   if StreamingLevel and StreamingLevel:GetLoadedLevel() then

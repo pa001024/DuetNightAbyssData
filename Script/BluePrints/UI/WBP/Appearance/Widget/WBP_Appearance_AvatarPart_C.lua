@@ -55,6 +55,14 @@ function M:ReceiveEnterState()
     self.NeedUpdateAppearance = false
     self:CheckAndUpdateCharAppearance()
   end
+  if self.bPendingInitialMontage then
+    local Controller = self.ActorController
+    Controller:DoSomethingWithScene("AppearanceAvatarInitialMontage", function()
+      if Controller:WaitForPreviewSceneLoadFinished() and IsValid(self) and self.ActorController == Controller and self.bPendingInitialMontage then
+        self:UpdateMontage()
+      end
+    end)
+  end
 end
 
 function M:Init(Params)
@@ -63,6 +71,7 @@ function M:Init(Params)
   self.MainModel = self.Parent.MainModel
   self.ActorController = self.Parent.ActorController
   self.bFirstInit = true
+  self.bPendingInitialMontage = nil
   self:InitCharList()
   self:InitEntranceBtn()
   self:OnSelectedCharContentChanged()
@@ -250,9 +259,17 @@ function M:OnTabChangeToOther()
 end
 
 function M:UpdateMontage()
-  self.ActorController:ResetActorRotation()
-  self.ActorController.bPlaySameMontage = true
-  self.ActorController:SetMontageAndCamera(CommonConst.ArmoryType.Char, nil, CommonConst.ArmoryTag.Appearance)
+  local Controller = self.ActorController
+  if self.Parent.CurMainWidget ~= self or not Controller:IsViewTarget() then
+    return
+  end
+  if self.bPendingInitialMontage then
+    self.bPendingInitialMontage = nil
+    Controller:HidePlayerActor(Controller.UIName, false)
+  end
+  Controller:ResetActorRotation()
+  Controller.bPlaySameMontage = true
+  Controller:SetMontageAndCamera(CommonConst.ArmoryType.Char, nil, CommonConst.ArmoryTag.Appearance)
 end
 
 function M:OnTabChangeToSelf(JumpParams)
@@ -260,10 +277,14 @@ function M:OnTabChangeToSelf(JumpParams)
   self:PlayInAnim()
   if self.bFirstInit then
     self.bFirstInit = false
-    self.ActorController:HidePlayerActor(self.ActorController.UIName, true)
+    self.bPendingInitialMontage = true
+    if self.ActorController:IsViewTarget() then
+      self.ActorController:HidePlayerActor(self.ActorController.UIName, true)
+    end
     self:AddTimer(0.03, function()
-      self.ActorController:HidePlayerActor(self.ActorController.UIName, false)
-      self:UpdateMontage()
+      if self.bPendingInitialMontage then
+        self:UpdateMontage()
+      end
     end, false, 0, "FirstInitActor")
   else
     self:UpdateMontage()

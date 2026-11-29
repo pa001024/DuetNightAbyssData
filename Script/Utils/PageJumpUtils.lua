@@ -2310,7 +2310,7 @@ function PageJumpUtils:JumpToRougeMain(JumpType, bSkipCheck)
 end
 
 local function OpenSeasonActivityPage(UIName, Params, OnReuse)
-  if not JumpToPageCheck(UIName) then
+  if UIName and not JumpToPageCheck(UIName) then
     return false
   end
   local Avatar = GWorld:GetAvatar()
@@ -2343,19 +2343,21 @@ local function OpenSeasonActivityPage(UIName, Params, OnReuse)
         UIManager:PlaceJumpUIToTop(ActivityMain, "ActivityMain")
         ActivityMain:JumpToTargetTabByEventTabId(EventTabId)
       end
-      local TargetPage = UIManager:GetUIObj(UIName)
-      if not TargetPage then
-        TargetPage = UIManager:LoadUINew(UIName, Params)
-        if not IsValid(TargetPage) then
-          GameFlowUtils:RemoveFlow(Flow)
-          return
+      if UIName then
+        local TargetPage = UIManager:GetUIObj(UIName)
+        if not TargetPage then
+          TargetPage = UIManager:LoadUINew(UIName, Params)
+          if not IsValid(TargetPage) then
+            GameFlowUtils:RemoveFlow(Flow)
+            return
+          end
+          UIManager:AddToJumpPageDeque(TargetPage)
+        else
+          if OnReuse then
+            OnReuse(TargetPage)
+          end
+          UIManager:PlaceJumpUIToTop(TargetPage, UIName)
         end
-        UIManager:AddToJumpPageDeque(TargetPage)
-      else
-        if OnReuse then
-          OnReuse(TargetPage)
-        end
-        UIManager:PlaceJumpUIToTop(TargetPage, UIName)
       end
       UIManager:AddFlow("ActivityMain", Flow)
     end
@@ -2370,7 +2372,13 @@ function PageJumpUtils:JumpToRiftMain(bFromSettlementExit)
   end)
 end
 
+local NestBossUnlockConditionId = 30001
+
 function PageJumpUtils:JumpToNestBoss()
+  local Avatar = GWorld:GetAvatar()
+  if not ConditionUtils.CheckCondition(Avatar, NestBossUnlockConditionId) then
+    return OpenSeasonActivityPage()
+  end
   return OpenSeasonActivityPage("NestBossPage")
 end
 

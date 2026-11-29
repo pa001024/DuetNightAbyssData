@@ -18453,26 +18453,25 @@ return ReadOnly("SkillEffects", {
         Rate = "#1"
       },
       [2] = T.RT_449,
-      [3] = {FXId = 320205, Function = "PlayFX"},
-      [4] = {
+      [3] = {
         BuffId = 320201,
         Function = "AddBuff",
         LastTime = -1
       },
-      [5] = {
+      [4] = {
         BuffId = 320201,
         Condition = 320202,
         Function = "AddBuff",
         LastTime = -1
       },
-      [6] = {
+      [5] = {
         BuffCount = 3,
         BuffId = 320201,
         Condition = 320203,
         Function = "AddBuff",
         LastTime = -1
       },
-      [7] = {Function = "PlaySE", SEId = 320208}
+      [6] = {Function = "PlaySE", SEId = 320208}
     },
     TaskId = 320236
   },
@@ -18525,7 +18524,11 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 25
       },
-      [3] = {FXId = 320203, Function = "PlayFX"}
+      [3] = {
+        FXId = 320203,
+        Function = "PlayFX",
+        Prob = 0.2
+      }
     },
     TaskId = 320242
   },

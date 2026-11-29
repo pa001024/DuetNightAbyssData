@@ -15520,7 +15520,7 @@
     "name": "Verdant Finale Coupon",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
-    "desc": "Offers a discounted price on weapon skins from the Verdant Finale series."
+    "desc": "Spend 1280 Phoxene Plumules to save 300"
   },
   {
     "id": 120009,
@@ -27931,7 +27931,7 @@
   },
   {
     "id": 7001002,
-    "name": "升华装备",
+    "name": "Transcendence Gear",
     "icon": "T_Season_General",
     "rarity": 5,
     "access": [
@@ -27955,7 +27955,7 @@
     "name": "Etched Ring of the Brand",
     "icon": "T_Season_DG_0703_05",
     "rarity": 10,
-    "desc": "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Vulnerability to the target for a limited time.",
+    "desc": "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Weakness (increased Pyro DMG taken) to the target for a limited time.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]

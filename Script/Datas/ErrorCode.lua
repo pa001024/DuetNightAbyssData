@@ -13058,82 +13058,190 @@ return ReadOnly("ErrorCode", {
     ErrorCodeId = 120011
   },
   [121007] = {
+    ContentEN = "Equipment, item or gem not found",
+    ContentFR = "Équipement, objet ou gemme introuvable",
+    ContentJP = "現在の装備、アイテム、または宝石が存在しません",
+    ContentKR = "현재 장비, 아이템 또는 보석이 존재하지 않습니다.",
+    ContentTC = "當前裝備、道具或寶石不存在",
     ErrorCodeContent = "当前装备、道具或宝石不存在",
     ErrorCodeId = 121007
   },
   [121008] = {
+    ContentEN = "Equipment does not belong to the current season",
+    ContentFR = "Cet équipement n’appartient pas à la saison en cours",
+    ContentJP = "現在の装備は現在のシーズンに属していません",
+    ContentKR = "현재 시즌 장비가 아닙니다.",
+    ContentTC = "當前裝備不屬於當前賽季",
     ErrorCodeContent = "当前装备不属于当前赛季",
     ErrorCodeId = 121008
   },
   [121009] = {
+    ContentEN = "Equipment already equipped",
+    ContentFR = "Équipement déjà équipé",
+    ContentJP = "現在の装備は既に装備中です",
+    ContentKR = "이미 착용 중인 장비입니다.",
+    ContentTC = "已穿戴當前裝備",
     ErrorCodeContent = "已穿戴当前装备",
     ErrorCodeId = 121009
   },
   [121010] = {
+    ContentEN = "Equipment locked",
+    ContentFR = "Équipement verrouillé",
+    ContentJP = "対象装備はお気に入り登録されています",
+    ContentKR = "해당 장비는 잠금 보호 상태입니다.",
+    ContentTC = "目標裝備已開啟收藏保護",
     ErrorCodeContent = "目标装备已开启收藏保护",
     ErrorCodeId = 121010
   },
   [121011] = {
+    ContentEN = "Invalid equipment slot attributes",
+    ContentFR = "Paramètres liés à l’emplacement d’équipement invalides",
+    ContentJP = "装備部位に関連する属性が無効です",
+    ContentKR = "장착 부위 관련 속성이 유효하지 않습니다.",
+    ContentTC = "裝備部位相關屬性無效",
     ErrorCodeContent = "装备部位相关属性无效",
     ErrorCodeId = 121011
   },
   [121012] = {
+    ContentEN = "Level up your character first",
+    ContentFR = "Niveau du personnage insuffisant pour équiper cet équipement",
+    ContentJP = "キャラクターレベルが装備要件を満たしていません",
+    ContentKR = "캐릭터 레벨이 장착 조건을 충족하지 않습니다.",
+    ContentTC = "角色等級不滿足裝備要求",
     ErrorCodeContent = "角色等级不满足装备要求",
     ErrorCodeId = 121012
   },
   [121013] = {
+    ContentEN = "Selected socket already occupied",
+    ContentFR = "Châsse sélectionnée déjà occupée",
+    ContentJP = "選択したソケットは既に使用されています",
+    ContentKR = "선택한 소켓은 이미 사용 중입니다.",
+    ContentTC = "所選鑲嵌孔已被占用",
     ErrorCodeContent = "所选镶嵌孔已被占用",
     ErrorCodeId = 121013
   },
   [121014] = {
+    ContentEN = "Invalid affix",
+    ContentFR = "Affixe invalide",
+    ContentJP = "追加効果が無効です",
+    ContentKR = "옵션이 유효하지 않습니다.",
+    ContentTC = "詞綴不合法",
     ErrorCodeContent = "词缀不合法",
     ErrorCodeId = 121014
   },
   [121015] = {
+    ContentEN = "Item incompatible with this socket",
+    ContentFR = "Objet incompatible avec cette châsse",
+    ContentJP = "ソケット加工アイテムの種類、または共有ソケットのルールが一致しません",
+    ContentKR = "장착 아이템 유형 또는 공유 소켓 규칙과 일치하지 않습니다.",
+    ContentTC = "鑲嵌物類型或共享孔位規則不匹配",
     ErrorCodeContent = "镶嵌物类型或共享孔位规则不匹配",
     ErrorCodeId = 121015
   },
   [121016] = {
+    ContentEN = "Shared socket limit reached for this equipment",
+    ContentFR = "Limite de châsses partagées atteinte pour cet équipement",
+    ContentJP = "共有ソケットが装備設定の上限に達しました",
+    ContentKR = "공유 소켓 수가 상한에 도달했습니다.",
+    ContentTC = "共享孔位達到裝備配置上限",
     ErrorCodeContent = "共享孔位达到装备配置上限",
     ErrorCodeId = 121016
   },
   [121017] = {
+    ContentEN = "Invalid Parameters",
+    ContentFR = "Paramètres invalides",
+    ContentJP = "パラメータが正しくありません",
+    ContentKR = "파라미터가 잘못되었습니다.",
+    ContentTC = "參數錯誤",
     ErrorCodeContent = "参数错误",
     ErrorCodeId = 121017
   },
   [121018] = {
+    ContentEN = "Modification unavailable",
+    ContentFR = "Impossible de modifier cet équipement",
+    ContentJP = "現在の装備を改造できません",
+    ContentKR = "현재 장비를 개조할 수 없습니다.",
+    ContentTC = "無法改造當前裝備",
     ErrorCodeContent = "无法改造当前装备",
     ErrorCodeId = 121018
   },
   [121019] = {
+    ContentEN = "Cannot socket this item",
+    ContentFR = "Impossible de sertir cet objet",
+    ContentJP = "現在のアイテムをソケット加工できません",
+    ContentKR = "현재 아이템은 장착할 수 없습니다.",
+    ContentTC = "無法鑲嵌當前物品",
     ErrorCodeContent = "无法镶嵌当前物品",
     ErrorCodeId = 121019
   },
   [121020] = {
+    ContentEN = "Maximum masterworking attempts reached",
+    ContentFR = "Nombre maximal de perfectionnements atteint",
+    ContentJP = "精鍛回数が上限に達しています",
+    ContentKR = "재련 횟수가 상한에 도달했습니다.",
+    ContentTC = "精鍛次數已達到上限",
     ErrorCodeContent = "精锻次数已达到上限",
     ErrorCodeId = 121020
   },
+  [122002] = {
+    ErrorCodeContent = "当前时间未开放",
+    ErrorCodeId = 122002
+  },
   [122011] = {
+    ContentEN = "Chest currently unavailable",
+    ContentFR = "Le coffre n’est pas encore disponible",
+    ContentJP = "宝箱の開放フェーズにまだ達していません",
+    ContentKR = "아직 보물 상자 여는 단계가 아닙니다.",
+    ContentTC = "尚未到寶箱開啟階段",
     ErrorCodeContent = "尚未到宝箱开启阶段",
     ErrorCodeId = 122011
   },
   [122012] = {
+    ContentEN = "The reward collection period for Chests has ended",
+    ContentFR = "La période d’ouverture du coffre est terminée",
+    ContentJP = "宝箱の開放時間は終了しました",
+    ContentKR = "보물 상자 오픈 기간이 종료되었습니다.",
+    ContentTC = "寶箱開啟時間已結束",
     ErrorCodeContent = "宝箱开启时间已结束",
     ErrorCodeId = 122012
   },
   [122013] = {
+    ContentEN = "Chest rewards for this run have already been claimed",
+    ContentFR = "Récompenses du coffre déjà récupérées pour cette tentative",
+    ContentJP = "今回の宝箱報酬は受け取り済みです",
+    ContentKR = "이번 도전의 보물 상자 보상은 이미 수령했습니다.",
+    ContentTC = "本局寶箱獎勵已領取",
     ErrorCodeContent = "本局宝箱奖励已领取",
     ErrorCodeId = 122013
   },
   [122014] = {
+    ContentEN = "Cannot change your Transcendence Gear in this commission",
+    ContentFR = "Impossible de changer d’équipement transcendant pendant ce défi",
+    ContentJP = "現在のダンジョン内では昇華装備を変更できません",
+    ContentKR = "현재 스테이지에서는 승화 장비를 변경할 수 없습니다.",
+    ContentTC = "當前副本內無法更換升華裝備",
     ErrorCodeContent = "当前副本内无法更换升华装备",
     ErrorCodeId = 122014
   },
+  [123003] = {
+    ErrorCodeContent = "当前不在荣耀迷境开放时间内",
+    ErrorCodeId = 123003
+  },
   [131001] = {
+    ContentEN = "Event currently unavailable",
+    ContentFR = "Événement actuellement indisponible",
+    ContentJP = "イベント時間内ではありません",
+    ContentKR = "이벤트 시간이 아닙니다.",
+    ContentTC = "不在活動時間內",
     ErrorCodeContent = "不在活动时间内",
     ErrorCodeId = 131001
   },
   [131002] = {
+    ContentEN = "This challenge is not part of this event",
+    ContentFR = "Ce défi ne fait pas partie de cet événement",
+    ContentJP = "現在のチャレンジはこのイベントに属していません",
+    ContentKR = "현재 도전은 해당 이벤트에 포함되지 않습니다.",
+    ContentTC = "當前挑戰不屬於該活動",
     ErrorCodeContent = "当前挑战不属于该活动",
     ErrorCodeId = 131002
   },

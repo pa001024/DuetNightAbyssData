@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅸ</> difficulty or higher",
+              "desc": "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅷ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅱ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "Clear Stage 120 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 104 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅲ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "Clear Stage 130 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 108 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅳ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "Clear Stage 140 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 112 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅴ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Challenging difficulty. \nRecommended: <Qua0>Masterwork</> your Transcendence Gear and start upgrading \n<Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "Clear Stage 150 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 116 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅵ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "Clear Stage 160 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 120 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅶ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "Clear Stage 170 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 124 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅷ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Very challenging difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "Clear Stage 180 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 128 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅸ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Nearly insurmountable difficulty.\nRecommended: <Qua0>Temper</> and <Qua0>masterwork</> your Transcendence Gear, <Qua0>socket gems</> into it, \nand further upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents. We recommend attempting this difficulty \nafter obtaining several pieces of <Qua0>equipment with Transcendence Affixes</>.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "Clear Stage 190 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 132 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅹ",
-      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "Insurmountable difficulty.\nRecommended: <Qua0>Temper</> your Transcendence Gear, complete its <Qua0> final masterworking</>, \n<Qua0>socket gems</> into it, and fully upgrade <Qua0>High-Tier Nodes</> in Transcendence Talents. \nWe recommend attempting this difficulty after obtaining several pieces of <Qua0>equipment with Transcendence Affixes</>.\n· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "Clear Stage 200 in any Helix Labyrinth challenge",
+      "unlockText": "Clear Stage 136 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -992,25 +992,25 @@
   "buffTypes": [
     {
       "id": "EquipMaterial",
-      "desc": "Increased Equipment Material and Iridescent Wedge Gains",
+      "desc": "Equipment Material & Iridescent Wedge Gains",
       "icon": "T_Season_DropBuff_02",
       "smallIcon": "T_Season_MiniDropBuff_02"
     },
     {
       "id": "GemPiece",
-      "desc": "Increased Gem Fragment Gains",
+      "desc": "Gem Fragment Gains",
       "icon": "T_Season_DropBuff_01",
       "smallIcon": "T_Season_MiniDropBuff_01"
     },
     {
       "id": "SeasonCoin",
-      "desc": "Increased Labyrinth Coin Gains",
+      "desc": "Labyrinth Coin Gains",
       "icon": "T_Season_DropBuff_05",
       "smallIcon": "T_Season_MiniDropBuff_05"
     },
     {
       "id": "SeasonExp",
-      "desc": "Increased Transcendence EXP Gains",
+      "desc": "Transcendence EXP Gains",
       "icon": "T_Season_DropBuff_03",
       "smallIcon": "T_Season_MiniDropBuff_03"
     }

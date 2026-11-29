@@ -8205,7 +8205,7 @@
     "charId": 3203,
     "name": "Salutation",
     "res": "char_Kajia_vo_welcome",
-    "text": "Bienvenue à nouveau, mon cher complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?"
+    "text": "Bienvenue à nouveau, {性别:mon cher|ma chère} complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?"
   },
   {
     "id": 11200,

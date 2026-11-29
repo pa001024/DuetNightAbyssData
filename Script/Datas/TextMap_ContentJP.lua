@@ -13068,13 +13068,13 @@ local Data = {
           ContentJP = "終わらない授業"
         },
         EQUIP_150201_DESC = {
-          ContentJP = "<H>ニフル夫人</>の[百鳥の輪唱]で発動する[月食]と[日食]の効果が、ニヴルヘイムのレクイエムによって強化されるようになる。また、[百鳥の輪唱]が発動するたびに、60%の確率で[葬送]状態中の[月食]または[日食]の発動回数が1回増え、[葬送]の持続時間が0.5秒延長される。"
+          ContentJP = "<H>ニフル夫人</>パッシブスキルLv.+10。[百鳥の輪唱]で発動する[月食]と[日食]の効果が、ニヴルヘイムのレクイエムによって強化されるようになる。また、[百鳥の輪唱]が発動するたびに、60%の確率で[葬送]状態中の[月食]または[日食]の発動回数が1回増え、[葬送]の持続時間が0.5秒延長される。"
         },
         EQUIP_150202_DESC = {
-          ContentJP = "<H>ニフル夫人</>が[日食]を発動しても、[月食]に切り替わらなくなる。"
+          ContentJP = "<H>ニフル夫人</>バトルスキルLv.+10。[日食]を発動しても、[月食]に切り替わらなくなる。"
         },
         EQUIP_150203_DESC = {
-          ContentJP = "<H>ニフル夫人</>の[月食]のダメージが#1アップし、[月食]を発動しても[日食]に切り替わらなくなる。"
+          ContentJP = "<H>ニフル夫人</>バトルスキルLv.+10。[月食]のダメージが#1アップし、[月食]を発動しても[日食]に切り替わらなくなる。"
         },
         EQUIP_150401_DESC = {
           ContentJP = "<H>スーイー</>の[漫遊]の持続時間が無制限になる。10スタックに達すると、自身のスキル速度が#1アップし、[虹色の剣]の攻撃1回あたりの弾薬消費量が3発になる。"
@@ -13086,28 +13086,28 @@ local Data = {
           ContentJP = "<H>ジャギッドギア</>の弾の攻撃倍率が120%アップする。また、多重射撃では追加の破片を発射せず、代わりに主破片の持続時間が延長される。主破片は同時に最大3個まで存在できる。"
         },
         EQUIP_210101_DESC = {
-          ContentJP = "<H>レベッカ</>の[ミズクラゲ]が攻撃するたびに、#1の確率で範囲内の敵に追加で水属性ダメージを1回与える。ダメージ倍率は#2。"
+          ContentJP = "<H>レベッカ</>バトルスキルLv.+10。[ミズクラゲ]が攻撃するたびに、#1の確率で範囲内の敵に追加で水属性ダメージを1回与える。ダメージ倍率は#2。"
         },
         EQUIP_240101_DESC = {
-          ContentJP = "<H>フーシュ</>の[九針擁護]によるスキル威力アップの上限が撤廃される。"
+          ContentJP = "<H>フーシュ</>必殺技Lv.+10。[九針擁護]によるスキル威力アップの上限が撤廃される。"
         },
         EQUIP_240102_DESC = {
-          ContentJP = "<H>フーシュ</>が[神の御座す形]を発動しても、他の味方に[九針擁護]を付加しなくなる。代わりに、自身のスキル威力の#1に相当する全属性貫通を獲得する。"
+          ContentJP = "<H>フーシュ</>必殺技Lv.+10。[神の御座す形]を発動しても、他の味方に[九針擁護]を付加しなくなる。代わりに、自身のスキル威力の#1に相当する全属性貫通を獲得する。"
         },
         EQUIP_240103_DESC = {
           ContentJP = "<H>フーシュ</>の6thルートの効果が次のように変化する。[神の御座す形]の攻撃速度アップ効果の持続中、自身は水・火・風・雷の4属性の追加ダメージを、それぞれ#1獲得する。"
         },
         EQUIP_310201_DESC = {
-          ContentJP = "<H>ヒルダ</>の[高温につきご注意を]を発動しても、[掃除機]が自身の周囲を回り続けながら[高温洗浄フレイム]を放たなくなる。代わりに、[掃除機]の自動射撃の間隔が#1、ダメージ倍率が#2になる。"
+          ContentJP = "<H>ヒルダ</>必殺技Lv.+10。[高温につきご注意を]を発動しても、[掃除機]が自身の周囲を回り続けながら[高温洗浄フレイム]を放たなくなる。代わりに、[掃除機]の自動射撃の間隔が#1、ダメージ倍率が#2になる。"
         },
         EQUIP_310202_DESC = {
-          ContentJP = "<H>ヒルダ</>の[華麗なる怒り]の持続中、与ダメージが#1アップし、遠隔武器の弾倉が空になると自動で装填する。"
+          ContentJP = "<H>ヒルダ</>パッシブスキルLv.+10。[華麗なる怒り]の持続中、与ダメージが#1アップし、遠隔武器の弾倉が空になると自動で装填する。"
         },
         EQUIP_320301_DESC = {
-          ContentJP = "<H>カーチャ</>の[ネコ顔出撃！]の効果が変化する。[破滅のインスピレーション]を継続的に消費しなくなり、小型の[ネコ顔タレット]も生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ#1、#2、#3アップする。"
+          ContentJP = "<H>カーチャ</>必殺技Lv.+10。[ネコ顔出撃！]の効果が変化する。[破滅のインスピレーション]を継続的に消費しなくなり、小型の[ネコ顔タレット]も生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ#1、#2、#3アップする。"
         },
         EQUIP_320302_DESC = {
-          ContentJP = "<H>カーチャ</>の[ネコ顔タレット]の効果が強化される。[破滅のインスピレーション]が#1を超えている場合、[ネコ顔タレット]がダメージを与えると、対象の[火属性の乱調]を#2スタック消費し、追加で#3の火属性チャージダメージを1回与える。"
+          ContentJP = "<H>カーチャ</>パッシブスキルLv.+10。[ネコ顔タレット]の効果が強化される。[破滅のインスピレーション]が#1を超えている場合、[ネコ顔タレット]がダメージを与えると、対象の[火属性の乱調]を#2スタック消費し、追加で#3の火属性チャージダメージを1回与える。"
         },
         EQUIP_PASSIVE_COMBOCRITCOMBO_DESC = {
           ContentJP = "通常攻撃でダメージを与える際、コンボポイントが最大の場合、そのダメージのクリティカル率が追加で#1アップする。自身のHPが#2を超えている場合、#3の確率でそのダメージが2倍になる。"
@@ -13119,13 +13119,13 @@ local Data = {
           ContentJP = "回避後、移動速度が#1アップする。#2秒間持続する。"
         },
         EQUIP_PASSIVE_FIRE_WEAKNESS_DESC = {
-          ContentJP = "火属性キャラクターがスキルダメージを与えると、#1の確率で対象に#2の火耐性ダウンを付加する。#3秒間持続する。"
+          ContentJP = "火属性キャラクターがスキルダメージを与えた時、#1の確率で対象に#2の火属性弱点を付与する（受ける火属性ダメージが増加）。効果時間：#3秒。"
         },
         EQUIP_PASSIVE_HEAL_PENETRATION_DESC = {
           ContentJP = "HP回復効果を与えると、対象に#1の全属性貫通を付与する。#2秒間持続する。"
         },
         EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC = {
-          ContentJP = "スピンジャンプ後、次の落下攻撃の与ダメージが#1アップする。"
+          ContentJP = "スピンジャンプ後、落下攻撃の与ダメージが#1アップする。#2秒間持続。"
         },
         EQUIP_PASSIVE_LIGHT_DISORDER_DESC = {
           ContentJP = "光属性キャラクターが乱調を発動すると、スキル与ダメージが#1アップする。#2秒間持続する。"
@@ -13146,7 +13146,7 @@ local Data = {
           ContentJP = "雷属性キャラクターがスキルダメージを与えると、#1の確率でそのダメージがもう一度発生する。"
         },
         EQUIP_PASSIVE_ULTIMATE_MORALE_DESC = {
-          ContentJP = "必殺技発動後、他の味方に#1の高揚を付与する。#2秒間持続する。"
+          ContentJP = "必殺技を発動すると、他の味方に#1の高揚と#3のスキル速度を付与する。効果時間：無制限。"
         },
         EQUIP_PASSIVE_WATER_IGNORE_DEF_DESC = {
           ContentJP = "水属性キャラクターの召喚ユニットがダメージを与える際、対象の防御を#1無視する。"
@@ -14785,7 +14785,7 @@ local Data = {
           ContentJP = "<H>レア</>以上の昇華装備を同時に<H>4</>個装着する"
         },
         Event_TargetDes_1020060102 = {
-          ContentJP = "難易度<H>「イージーⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>5</>回クリアする"
+          ContentJP = "難易度<H>「イージーⅠ」</>以上で「退治」または「サバイバル」の依頼を<H>5</>回クリアする"
         },
         Event_TargetDes_1020060103 = {
           ContentJP = "昇華レベルがLv.<H>20</>に到達する"
@@ -14797,7 +14797,7 @@ local Data = {
           ContentJP = "<H>レア</>以上の昇華装備に宝石を<H>1</>個装着する"
         },
         Event_TargetDes_1020060106 = {
-          ContentJP = "昇華装備<H>1</>個を<H>精鍛</>でLv.<H>1</>まで強化する"
+          ContentJP = "昇華装備<H>1</>個を<H>精錬</>でLv.<H>1</>まで強化する"
         },
         Event_TargetDes_1020060107 = {
           ContentJP = "「豊穣の迷境」の<H>30</>層をクリアする"
@@ -14809,7 +14809,7 @@ local Data = {
           ContentJP = "悪夢の迷境で、難易度<H>「ハードⅡ」</>以上の<H>煉火の典獄</>を倒す"
         },
         Event_TargetDes_1020060202 = {
-          ContentJP = "難易度<H>「ノーマルⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>5</>回クリアする"
+          ContentJP = "難易度<H>「ノーマルⅠ」</>以上で「退治」または「サバイバル」の依頼を<H>5</>回クリアする"
         },
         Event_TargetDes_1020060203 = {
           ContentJP = "<H>Lv.2</>の宝石を<H>3</>個獲得する"
@@ -14845,7 +14845,7 @@ local Data = {
           ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅢ」</>以上の<H>雪国の野獣</>を倒す"
         },
         Event_TargetDes_1020060302 = {
-          ContentJP = "難易度<H>「ハードⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>10</>回クリアする"
+          ContentJP = "難易度<H>「ハードⅠ」</>以上で「退治」または「サバイバル」の依頼を<H>10</>回クリアする"
         },
         Event_TargetDes_1020060303 = {
           ContentJP = "任意の<H>Lv.3</>の宝石を<H>3</>個獲得する"
@@ -14884,7 +14884,7 @@ local Data = {
           ContentJP = "「栄光の迷境」の<H>120</>層をクリアする"
         },
         Event_TargetDes_1020060402 = {
-          ContentJP = "難易度<H>「チャレンジⅣ」</>以上で「駆逐」または「サバイバル」の依頼を<H>10</>回クリアする"
+          ContentJP = "難易度<H>「チャレンジⅣ」</>以上で「退治」または「サバイバル」の依頼を<H>10</>回クリアする"
         },
         Event_TargetDes_1020060403 = {
           ContentJP = "任意の<H>Lv.4</>の宝石を<H>1</>個獲得する"
@@ -14911,7 +14911,7 @@ local Data = {
           ContentJP = "「栄光の迷境」の<H>130</>層をクリアする"
         },
         Event_TargetDes_1020060502 = {
-          ContentJP = "難易度<H>「チャレンジⅥ」</>以上で「駆逐」または「サバイバル」の依頼を<H>50</>回クリアする"
+          ContentJP = "難易度<H>「チャレンジⅥ」</>以上で「退治」または「サバイバル」の依頼を<H>50</>回クリアする"
         },
         Event_TargetDes_1020060503 = {
           ContentJP = "<H>Lv.5</>の宝石を<H>1</>個獲得する"
@@ -14920,7 +14920,7 @@ local Data = {
           ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅧ」</>以上の<H>シビル</>を倒す"
         },
         Event_TargetDes_1020060505 = {
-          ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅨ」</>以上の<H>雪国の野獣</>を倒す"
+          ContentJP = "悪夢の迷境で、難易度<H>「チャレンジⅧ」</>以上の<H>雪国の野獣</>を倒す"
         },
         Event_TargetDes_1020060506 = {
           ContentJP = "<H>レア</>以上の昇華装備に、<H>Lv.4</>以上の宝石を<H>10</>回装着する"
@@ -16337,13 +16337,13 @@ local Data = {
           ContentJP = "[狙撃モード]中、敵に発見可能な他の味方がいる場合、自身は敵に発見されない。バトルスキルを長押しすると強敵を自動ロックオンし、再度長押しするか[狙撃モード]を解除するとロックオンを解除する。[狙撃モード]中、自身のスキル速度が#1を上回っている場合、スキルダメージがアップする（独立）。アップ率は[スキル速度の属性値×#5]%。"
         },
         GRADEUP_4103_03 = {
-          ContentJP = "[バースト射撃]のLv.+2、[渦流狙撃]のLv.+1。"
+          ContentJP = "[バースト射撃]のLv.+2、[電能連携]のLv.+1。"
         },
         GRADEUP_4103_04 = {
           ContentJP = "[狙撃モード]中、#2秒ごとに[集中]を追加で1スタック獲得し、[集中]1スタックごとに高揚がさらに#3アップする。"
         },
         GRADEUP_4103_05 = {
-          ContentJP = "[電能連携]のLv.+2、[渦流狙撃]のLv.+1。"
+          ContentJP = "[渦流狙撃]のLv.+2、[電能連携]のLv.+1。"
         },
         GRADEUP_4103_06 = {
           ContentJP = "半径#6以内の敵を障害物越しに透視できるようになり、[バースト射撃]も障害物を貫通してダメージを与えられるようになる。[狙撃モード]中、自身の全属性貫通が#4アップする。"
@@ -18587,7 +18587,7 @@ local Data = {
   },
   {
     MinKey = "MAINUIGUIDE_TITLE_DELIVERY",
-    MaxKey = "MAIN_UI_MATCH",
+    MaxKey = "MAIN_UI_GUIDEBOOK",
     Loader = function()
       return {
         MAINUIGUIDE_TITLE_DELIVERY = {ContentJP = "ワープ"},
@@ -18911,6 +18911,21 @@ local Data = {
         MAINUIGUIDE_TITLE_Saiqi_2 = {
           ContentJP = "メメント・モリ"
         },
+        MAINUIGUIDE_TITLE_SeasonAbyss = {
+          ContentJP = "螺旋の迷境"
+        },
+        MAINUIGUIDE_TITLE_SeasonBagEquipment = {
+          ContentJP = "バックパックと装備"
+        },
+        MAINUIGUIDE_TITLE_SeasonBoss = {
+          ContentJP = "悪夢の迷境"
+        },
+        MAINUIGUIDE_TITLE_SeasonQuest = {
+          ContentJP = "旅路クエスト"
+        },
+        MAINUIGUIDE_TITLE_SeasonTalent = {
+          ContentJP = "昇華天賦"
+        },
         MAINUIGUIDE_TITLE_ShanYe_1 = {
           ContentJP = "方円の翼"
         },
@@ -19092,7 +19107,15 @@ local Data = {
           ContentJP = "イベント"
         },
         MAIN_UI_GM = {ContentJP = "GM"},
-        MAIN_UI_GUIDEBOOK = {ContentJP = "ガイド"},
+        MAIN_UI_GUIDEBOOK = {ContentJP = "ガイド"}
+      }
+    end
+  },
+  {
+    MinKey = "MAIN_UI_GUILD",
+    MaxKey = "MESSAGE_LOADING_430",
+    Loader = function()
+      return {
         MAIN_UI_GUILD = {ContentJP = "協会"},
         MAIN_UI_HARDBOSS = {
           ContentJP = "悪夢の残響"
@@ -19101,15 +19124,7 @@ local Data = {
         MAIN_UI_MAP = {ContentJP = "マップ"},
         MAIN_UI_MATCH = {
           ContentJP = "マッチング"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MAIN_UI_MEMORY",
-    MaxKey = "MESSAGE_LOADING_435",
-    Loader = function()
-      return {
+        },
         MAIN_UI_MEMORY = {
           ContentJP = "シーンギャラリー"
         },
@@ -19678,7 +19693,15 @@ local Data = {
         },
         MESSAGE_LOADING_430 = {
           ContentJP = "帝国軍第十三軍団長シビルの専用列車。\n重厚で威厳ある外観を備えたこの列車は、固定の拠点を持たない第十三軍団とともに、帝国各地に姿を現します。その希少さから、鉄道愛好家の間では「見かけると幸運が訪れる」と噂されています。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_LOADING_431",
+    MaxKey = "MESSAGE_TITLE_LOADING_441",
+    Loader = function()
+      return {
         MESSAGE_LOADING_431 = {
           ContentJP = "フロレンティア・フラワー駅の外れに広がる、名もなき渓谷。誰からも名を与えられることのなかったこの場所の存在を知るのは、日々轟音を響かせて駆け抜ける列車たちだけです。"
         },
@@ -19693,15 +19716,7 @@ local Data = {
         },
         MESSAGE_LOADING_435 = {
           ContentJP = "グリニッジ考古協会は大陸各地に支部を持っており、各支部にはそれぞれ独自の、安全な協会駐屯地が存在する。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_LOADING_436",
-    MaxKey = "MESSAGE_TITLE_LOADING_46_PC",
-    Loader = function()
-      return {
+        },
         MESSAGE_LOADING_436 = {
           ContentJP = "帝国南部、フレグサン領の山岳地帯。同名の町「アルカノの町」が、かつて山間の台地に存在していた。"
         },
@@ -20232,7 +20247,15 @@ local Data = {
         MESSAGE_TITLE_LOADING_440 = {ContentJP = "？？？"},
         MESSAGE_TITLE_LOADING_441 = {
           ContentJP = "うつつ池"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_TITLE_LOADING_442",
+    MaxKey = "MOD_NAME_1314",
+    Loader = function()
+      return {
         MESSAGE_TITLE_LOADING_442 = {
           ContentJP = "ロンザ要塞"
         },
@@ -20247,15 +20270,7 @@ local Data = {
         },
         MESSAGE_TITLE_LOADING_46_PC = {
           ContentJP = "星霜のアンソロジーにある記憶の断片"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_TITLE_LOADING_47_PC",
-    MaxKey = "MOD_NAME_1322",
-    Loader = function()
-      return {
+        },
         MESSAGE_TITLE_LOADING_47_PC = {
           ContentJP = "推理の時間"
         },
@@ -20812,7 +20827,15 @@ local Data = {
         MOD_NAME_1311 = {ContentJP = "進撃"},
         MOD_NAME_1312 = {ContentJP = "蛮勇"},
         MOD_NAME_1313 = {ContentJP = "決闘"},
-        MOD_NAME_1314 = {ContentJP = "破陣"},
+        MOD_NAME_1314 = {ContentJP = "破陣"}
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_1315",
+    MaxKey = "MOD_NAME_3342",
+    Loader = function()
+      return {
         MOD_NAME_1315 = {ContentJP = "勢撃"},
         MOD_NAME_1316 = {ContentJP = "復焔"},
         MOD_NAME_1317 = {
@@ -20823,15 +20846,7 @@ local Data = {
         },
         MOD_NAME_1322 = {
           ContentJP = "波浪・焦土"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_1323",
-    MaxKey = "MOD_NAME_3404",
-    Loader = function()
-      return {
+        },
         MOD_NAME_1323 = {
           ContentJP = "焚炎・焦土"
         },
@@ -21262,7 +21277,15 @@ local Data = {
         MOD_NAME_3331 = {ContentJP = "狩猟"},
         MOD_NAME_3332 = {ContentJP = "無患"},
         MOD_NAME_3341 = {ContentJP = "節約"},
-        MOD_NAME_3342 = {ContentJP = "反転"},
+        MOD_NAME_3342 = {ContentJP = "反転"}
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_3343",
+    MaxKey = "Mail_Title_10064",
+    Loader = function()
+      return {
         MOD_NAME_3343 = {ContentJP = "衰朽"},
         MOD_NAME_3401 = {
           ContentJP = "怒りの爆発"
@@ -21271,15 +21294,7 @@ local Data = {
           ContentJP = "怒りのビーム"
         },
         MOD_NAME_3403 = {ContentJP = "集束"},
-        MOD_NAME_3404 = {ContentJP = "加速"}
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_3405",
-    MaxKey = "Mail_Title_10069",
-    Loader = function()
-      return {
+        MOD_NAME_3404 = {ContentJP = "加速"},
         MOD_NAME_3405 = {ContentJP = "失速"},
         MOD_NAME_3411 = {ContentJP = "威圧"},
         MOD_NAME_3501 = {
@@ -21810,7 +21825,15 @@ local Data = {
         },
         Mail_Title_10064 = {
           ContentJP = "祭りのお礼・終末カウントダウン三日延長"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mail_Title_10065",
+    MaxKey = "Message_Guide_Dungeon_12",
+    Loader = function()
+      return {
         Mail_Title_10065 = {
           ContentJP = "祭りのお礼・さあ、未知へ出発進行"
         },
@@ -21825,15 +21848,7 @@ local Data = {
         },
         Mail_Title_10069 = {
           ContentJP = "払い戻し不正の通知"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mail_Title_10071",
-    MaxKey = "Message_Guide_Dungeon_15",
-    Loader = function()
-      return {
+        },
         Mail_Title_10071 = {
           ContentJP = "あなたは制裁状態としてマークされました"
         },
@@ -22216,10 +22231,10 @@ local Data = {
           ContentJP = "タップして<H>準備</>を選択し、準備画面を開いてください。"
         },
         Message_Guide_ChangeColor_2 = {
-          ContentJP = "<H>スキン</>をクリックしてください。"
+          ContentJP = "<H>外見</>をクリックしてください。"
         },
         Message_Guide_ChangeColor_2_Pad = {
-          ContentJP = "タップして、<H>スキン</>を開いてください。"
+          ContentJP = "タップして、<H>外見</>を開いてください。"
         },
         Message_Guide_ChangeColor_3 = {
           ContentJP = "<H>装飾</>をクリックして、装飾画面を開いてください。"
@@ -22406,7 +22421,15 @@ local Data = {
         },
         Message_Guide_Dungeon_12 = {
           ContentJP = "プリセット編成には、出撃キャラクター・近接武器・遠隔武器の設定が必須です。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Dungeon_13",
+    MaxKey = "Message_Guide_Pet_09",
+    Loader = function()
+      return {
         Message_Guide_Dungeon_13 = {
           ContentJP = "タップして<H>依頼</>画面を開きましょう。"
         },
@@ -22421,15 +22444,7 @@ local Data = {
         },
         Message_Guide_Dungeon_15 = {
           ContentJP = "ここをタップすると設定を保存できます"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Dungeon_15_Pad",
-    MaxKey = "Message_Guide_Qianji_1",
-    Loader = function()
-      return {
+        },
         Message_Guide_Dungeon_15_Pad = {
           ContentJP = "ここをタップすると設定を保存できます"
         },
@@ -23012,7 +23027,15 @@ local Data = {
         },
         Message_Guide_Pet_09 = {
           ContentJP = "ここで所有しているジェネモンの確認や育成ができるよ。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Pet_10",
+    MaxKey = "Minigame_Textmap_100307",
+    Loader = function()
+      return {
         Message_Guide_Pet_10 = {
           ContentJP = "ここをタップして連れて行くジェネモンを選択しましょう"
         },
@@ -23027,15 +23050,7 @@ local Data = {
         },
         Message_Guide_Qianji_1 = {
           ContentJP = "我が下僕よ、さあ<H>機巧制御盤</>を装備して、コウショウ師匠に私たちの腕前を見せてやろう！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Qianji_2",
-    MaxKey = "Minigame_Textmap_100312",
-    Loader = function()
-      return {
+        },
         Message_Guide_Qianji_2 = {
           ContentJP = "ここをタップすると、<H>機巧制御盤</>などの探索用アイテムを確認できる。"
         },
@@ -23618,7 +23633,15 @@ local Data = {
         },
         Minigame_Textmap_100307 = {
           ContentJP = "推理リスト"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Minigame_Textmap_100308",
+    MaxKey = "ModFilter_SelectAll",
+    Loader = function()
+      return {
         Minigame_Textmap_100308 = {ContentJP = "事件"},
         Minigame_Textmap_100309 = {
           ContentJP = "手がかりなし"
@@ -23631,15 +23654,7 @@ local Data = {
         },
         Minigame_Textmap_100312 = {
           ContentJP = "手がかりなし"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Minigame_Textmap_100313",
-    MaxKey = "ModFilter_SubTitle_SlotType",
-    Loader = function()
-      return {
+        },
         Minigame_Textmap_100313 = {
           ContentJP = "深く考える"
         },
@@ -24202,7 +24217,15 @@ local Data = {
         },
         ModFilter_SelectAll = {
           ContentJP = "すべて選択"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "ModFilter_SelectNone",
+    MaxKey = "Mon_Name_10002301",
+    Loader = function()
+      return {
         ModFilter_SelectNone = {
           ContentJP = "選択項目がありません"
         },
@@ -24217,15 +24240,7 @@ local Data = {
         },
         ModFilter_SubTitle_SlotType = {
           ContentJP = "適用スロット"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "ModFilter_SubTitle_TypeName",
-    MaxKey = "Mon_Name_10005001",
-    Loader = function()
-      return {
+        },
         ModFilter_SubTitle_TypeName = {ContentJP = "タイプ"},
         ModFilter_Title = {
           ContentJP = "フィルター"
@@ -24798,7 +24813,15 @@ local Data = {
         Mon_Name_10002001 = {ContentJP = "応天尉"},
         Mon_Name_10002301 = {
           ContentJP = "エレキ・ベノム・フレイム-応天尉"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_10003001",
+    MaxKey = "Mon_Name_6016017",
+    Loader = function()
+      return {
         Mon_Name_10003001 = {ContentJP = "玄狴"},
         Mon_Name_10003301 = {
           ContentJP = "ウィザー・フレイム・ブリザード-玄狴"
@@ -24809,15 +24832,7 @@ local Data = {
         },
         Mon_Name_10005001 = {
           ContentJP = "制御を失った応天侍"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_10005011",
-    MaxKey = "Mon_Name_6016023",
-    Loader = function()
-      return {
+        },
         Mon_Name_10005011 = {
           ContentJP = "フロスト・制御を失った応天侍"
         },
@@ -25402,7 +25417,15 @@ local Data = {
         },
         Mon_Name_6016017 = {
           ContentJP = "ガーディアン・花蝕の穢獣"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_6016018",
+    MaxKey = "Mon_Name_7013024",
+    Loader = function()
+      return {
         Mon_Name_6016018 = {
           ContentJP = "リベンジャー・花蝕の穢獣"
         },
@@ -25417,15 +25440,7 @@ local Data = {
         },
         Mon_Name_6016023 = {
           ContentJP = "レイズ・花蝕の穢獣"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_6016024",
-    MaxKey = "Mon_Name_7014012",
-    Loader = function()
-      return {
+        },
         Mon_Name_6016024 = {
           ContentJP = "シャドウ・花蝕の穢獣"
         },
@@ -26000,7 +26015,15 @@ local Data = {
         },
         Mon_Name_7013024 = {
           ContentJP = "シャドウ-遠征兵Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_7013201",
+    MaxKey = "Mon_Name_8513015",
+    Loader = function()
+      return {
         Mon_Name_7013201 = {
           ContentJP = "レイズ・ボム-遠征兵Ⅱ"
         },
@@ -26015,15 +26038,7 @@ local Data = {
         },
         Mon_Name_7014012 = {
           ContentJP = "ボム-突撃兵Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_7014013",
-    MaxKey = "Mon_Name_8513020",
-    Loader = function()
-      return {
+        },
         Mon_Name_7014013 = {
           ContentJP = "ベノム-突撃兵Ⅱ"
         },
@@ -26590,7 +26605,15 @@ local Data = {
         },
         Mon_Name_8513015 = {
           ContentJP = "ブラッド-恩寵の求道者"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_8513016",
+    MaxKey = "Mon_Name_9511024",
+    Loader = function()
+      return {
         Mon_Name_8513016 = {
           ContentJP = "ウィザー-恩寵の求道者"
         },
@@ -26605,15 +26628,7 @@ local Data = {
         },
         Mon_Name_8513020 = {
           ContentJP = "フレイム-恩寵の求道者"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_8513021",
-    MaxKey = "Mon_Name_9804001",
-    Loader = function()
-      return {
+        },
         Mon_Name_8513021 = {
           ContentJP = "バーサーク-恩寵の求道者"
         },
@@ -27184,7 +27199,15 @@ local Data = {
         },
         Mon_Name_9511024 = {
           ContentJP = "シャドウ・くるみ割り人形"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_9512001",
+    MaxKey = "Name_200209",
+    Loader = function()
+      return {
         Mon_Name_9512001 = {ContentJP = "イブ"},
         Mon_Name_9801001 = {
           ContentJP = "白いオオカミ"
@@ -27193,15 +27216,7 @@ local Data = {
         Mon_Name_9803001 = {ContentJP = "銀殻鼠"},
         Mon_Name_9804001 = {
           ContentJP = "チュウチュウウグイス"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_9805001",
-    MaxKey = "Name_200214",
-    Loader = function()
-      return {
+        },
         Mon_Name_9805001 = {
           ContentJP = "サヲウロ"
         },
@@ -27746,7 +27761,15 @@ local Data = {
         },
         Name_200209 = {
           ContentJP = "危険な処方箋"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Name_200210",
+    MaxKey = "PET_406_PASSIVE",
+    Loader = function()
+      return {
         Name_200210 = {
           ContentJP = "下水道の枯れ木"
         },
@@ -27759,15 +27782,7 @@ local Data = {
         },
         Name_200214 = {
           ContentJP = "ハロー！アイスレイク"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Name_200215",
-    MaxKey = "PET_408_SKILL",
-    Loader = function()
-      return {
+        },
         Name_200215 = {
           ContentJP = "末席の料理人"
         },
@@ -28302,7 +28317,15 @@ local Data = {
         },
         PET_406_PASSIVE = {
           ContentJP = "自身と戦友の光属性攻撃力+#1、最大HP+#2。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PET_406_SKILL",
+    MaxKey = "Pack_Name_16_Gacha4",
+    Loader = function()
+      return {
         PET_406_SKILL = {
           ContentJP = "周囲の敵にメインキャラの攻撃力#1に相当する光属性ダメージを与え、#3秒間敵に与えダメージ#2ダウンを付与する。"
         },
@@ -28317,15 +28340,7 @@ local Data = {
         },
         PET_408_SKILL = {
           ContentJP = "自身と味方に被ダメージ#1ダウンを付与する（#2秒継続）。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PET_409_PASSIVE",
-    MaxKey = "Pack_Name_17_Pack_02",
-    Loader = function()
-      return {
+        },
         PET_409_PASSIVE = {
           ContentJP = "攻撃力+#1、最大HP+#2、防御力+#3。"
         },
@@ -28508,6 +28523,9 @@ local Data = {
         Pack_Des_MainChar_General_5 = {
           ContentJP = "月狩り人の「奔放」テーマスキンを獲得できます。"
         },
+        Pack_Des_MainChar_General_6 = {
+          ContentJP = "蒼白の死神の「スターライト」テーマ外見を獲得できます。"
+        },
         Pack_Des_Mod_01 = {
           ContentJP = "白ランク魔の楔を獲得"
         },
@@ -28636,6 +28654,15 @@ local Data = {
         },
         Pack_Desc_PopupPack1 = {
           ContentJP = "『ノクターンスノー』で60回探求"
+        },
+        Pack_Desc_PopupPack10 = {
+          ContentJP = "【怪笑の宵】で60回探求済み"
+        },
+        Pack_Desc_PopupPack11 = {
+          ContentJP = "【怪笑の宵】で120回探求済み"
+        },
+        Pack_Desc_PopupPack12 = {
+          ContentJP = "【怪笑の宵】で180回探求済み"
         },
         Pack_Desc_PopupPack2 = {
           ContentJP = "『ノクターンスノー』で120回探求"
@@ -28894,7 +28921,15 @@ local Data = {
         },
         Pack_Name_16_Gacha4 = {
           ContentJP = "白ウサギの万華補給ボックス・Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_16_Gacha5",
+    MaxKey = "Pack_Name_Shop_Songlu01",
+    Loader = function()
+      return {
         Pack_Name_16_Gacha5 = {
           ContentJP = "白ウサギの万華補給ボックス・Ⅲ"
         },
@@ -28921,15 +28956,7 @@ local Data = {
         },
         Pack_Name_17_Pack_02 = {
           ContentJP = "灯火の万華・染料ギフトボックス・Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_17_Pack_03",
-    MaxKey = "Pack_Name_Ticket1",
-    Loader = function()
-      return {
+        },
         Pack_Name_17_Pack_03 = {
           ContentJP = "灯火の万華・万華補給ボックス・Ⅰ"
         },
@@ -29248,6 +29275,12 @@ local Data = {
         Pack_Name_MainChar_General_1 = {
           ContentJP = "月狩り人スキンボックス・スターライト"
         },
+        Pack_Name_MainChar_General_181 = {
+          ContentJP = "月狩り人外見ボックス・スターライト"
+        },
+        Pack_Name_MainChar_General_182 = {
+          ContentJP = "蒼白の死神外見ボックス・スターライト"
+        },
         Pack_Name_MainChar_General_2 = {
           ContentJP = "月狩り人外見ボックス・エメラルドグリーン"
         },
@@ -29496,7 +29529,15 @@ local Data = {
         },
         Pack_Name_Shop_Songlu01 = {
           ContentJP = "陽光の製粉所パック"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_Shop_Songlu02",
+    MaxKey = "PartyReward_Name_150401",
+    Loader = function()
+      return {
         Pack_Name_Shop_Songlu02 = {
           ContentJP = "陽光の製粉所-キャラメルパック"
         },
@@ -29529,15 +29570,7 @@ local Data = {
         },
         Pack_Name_Ticket1 = {
           ContentJP = "依頼手帳補給ボックス・Ⅰ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_Ticket2",
-    MaxKey = "PartyReward_Name_210201",
-    Loader = function()
-      return {
+        },
         Pack_Name_Ticket2 = {
           ContentJP = "依頼手帳補給ボックス・Ⅱ"
         },
@@ -30096,7 +30129,15 @@ local Data = {
         },
         PartyReward_Name_150401 = {
           ContentJP = "陽だまりのウパシ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyReward_Name_150402",
+    MaxKey = "PartyTopic_Name_150301",
+    Loader = function()
+      return {
         PartyReward_Name_150402 = {
           ContentJP = "携帯用トランク"
         },
@@ -30129,15 +30170,7 @@ local Data = {
         },
         PartyReward_Name_210201 = {
           ContentJP = "白兎の風船"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyReward_Name_210202",
-    MaxKey = "PartyTopic_Name_210101",
-    Loader = function()
-      return {
+        },
         PartyReward_Name_210202 = {
           ContentJP = "少女の丸めた紙くず"
         },
@@ -30678,7 +30711,15 @@ local Data = {
         },
         PartyTopic_Name_150301 = {
           ContentJP = "剣を抱く童子、深林に隠る"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyTopic_Name_150302",
+    MaxKey = "Pet_Name_407",
+    Loader = function()
+      return {
         PartyTopic_Name_150302 = {ContentJP = "因縁"},
         PartyTopic_Name_150303 = {ContentJP = "濁酒"},
         PartyTopic_Name_150304 = {ContentJP = "夢路"},
@@ -30705,15 +30746,7 @@ local Data = {
         },
         PartyTopic_Name_210101 = {
           ContentJP = "愛を育む"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyTopic_Name_210102",
-    MaxKey = "Pet_Name_4093",
-    Loader = function()
-      return {
+        },
         PartyTopic_Name_210102 = {
           ContentJP = "唯一無二の相手"
         },
@@ -31250,7 +31283,15 @@ local Data = {
         },
         Pet_Name_407 = {
           ContentJP = "ハローボックス"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pet_Name_4071",
+    MaxKey = "Polarity_2_Name",
+    Loader = function()
+      return {
         Pet_Name_4071 = {
           ContentJP = "ミラクル‐ハローボックス"
         },
@@ -31283,15 +31324,7 @@ local Data = {
         },
         Pet_Name_4093 = {
           ContentJP = "ピカピカ‐ミスタードリーム"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pet_Name_411",
-    MaxKey = "Positioning_Des_MaxSP",
-    Loader = function()
-      return {
+        },
         Pet_Name_411 = {
           ContentJP = "フユカイ"
         },
@@ -31586,6 +31619,9 @@ local Data = {
         PhantomTalk_3202_Chest = {
           ContentJP = "運もまた、財を成す手段のひとつよ。さあ、これを受け取って。"
         },
+        PhantomTalk_3203_Chest = {
+          ContentJP = "宝箱があるの？ふふっ、それじゃ遠慮なくいただいちゃおう～"
+        },
         PhantomTalk_3301_Chest = {
           ContentJP = "宝物のにおいがする！今日も大収穫だよーっ！"
         },
@@ -31847,7 +31883,15 @@ local Data = {
           ContentJP = "クエストエリアのクエスト地点はまだ未解放です。マップを探索すると解放できます"
         },
         Polarity_1_Name = {ContentJP = "強襲"},
-        Polarity_2_Name = {ContentJP = "生存"},
+        Polarity_2_Name = {ContentJP = "生存"}
+      }
+    end
+  },
+  {
+    MinKey = "Polarity_3_Name",
+    MaxKey = "QuestDesc_100303sp204",
+    Loader = function()
+      return {
         Polarity_3_Name = {ContentJP = "異能"},
         Polarity_4_Name = {ContentJP = "特化"},
         Polarity_5_Name = {
@@ -31879,15 +31923,7 @@ local Data = {
         },
         Positioning_Des_MaxSP = {
           ContentJP = "キャラクターのスキル効果は主に自身の最大SPに依存する。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Positioning_Des_Minion",
-    MaxKey = "QuestDesc_10030506",
-    Loader = function()
-      return {
+        },
         Positioning_Des_Minion = {
           ContentJP = "キャラクターは召喚ユニットを召喚できる。"
         },
@@ -32439,7 +32475,15 @@ local Data = {
         },
         QuestDesc_100303sp204 = {
           ContentJP = "いくつもの障害を越え、ようやく割り当てられたエリアへ入れるようになった。すぐに向かおう。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestDesc_100303sp205",
+    MaxKey = "QuestName_10030202",
+    Loader = function()
+      return {
         QuestDesc_100303sp205 = {
           ContentJP = "周囲の確認を終え、クレフに報告しようとするも、リズムの通信機が故障しているようで、クレフの声が聞き取れなかった。修理できるか試してみよう。"
         },
@@ -32475,15 +32519,7 @@ local Data = {
         },
         QuestDesc_10030506 = {
           ContentJP = "あの能天気が本当にやってのけるとは……もう後戻りはできない。逃げるんだ、人間として――生き延びるために。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestDesc_10030507",
-    MaxKey = "QuestName_10030215",
-    Loader = function()
-      return {
+        },
         QuestDesc_10030507 = {
           ContentJP = "あの能天気が本当にやってのけるとは……もう後戻りはできない。逃げるんだ、人間として――生き延びるために。"
         },
@@ -33043,7 +33079,15 @@ local Data = {
         },
         QuestName_10030202 = {
           ContentJP = "先に進む"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestName_10030203",
+    MaxKey = "READ_DESC_2000074",
+    Loader = function()
+      return {
         QuestName_10030203 = {
           ContentJP = "先に進む"
         },
@@ -33079,15 +33123,7 @@ local Data = {
         },
         QuestName_10030215 = {
           ContentJP = "軍立病院へ向かう"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_10030216",
-    MaxKey = "READ_DESC_2000086",
-    Loader = function()
-      return {
+        },
         QuestName_10030216 = {
           ContentJP = "フィッシャーの秘密基地へ向かう"
         },
@@ -33649,7 +33685,15 @@ local Data = {
         },
         READ_DESC_2000074 = {
           ContentJP = "機枢派を宣伝するための歌と思われるが、歌詞は意味不明で一行も理解できない。文字を見るだけで、誰かの断末魔の叫びが頭に響くかのようだ。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_DESC_2000075",
+    MaxKey = "READ_NAME_2000134",
+    Loader = function()
+      return {
         READ_DESC_2000075 = {
           ContentJP = "いい加減なタイトルの長編連載小説。「チョウツエエエ」という名の少年が龍淵の上卿に選ばれたことから始まる冒険譚で、華胥の若者たちに大人気。"
         },
@@ -33685,15 +33729,7 @@ local Data = {
         },
         READ_DESC_2000086 = {
           ContentJP = "著名な旅人・徐行客が公式の依頼で執筆した連載記事。彼の「行跡」シリーズに収録され、故郷の各地についての所感が綴られている。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_DESC_2000087",
-    MaxKey = "READ_NAME_20608",
-    Loader = function()
-      return {
+        },
         READ_DESC_2000087 = {
           ContentJP = "星織人の内部関係者が編んだ記録書。星織人の歴代の人物史が伝記形式でまとめられている。年月とともに人も移り変わり、筆者も代々引き継がれてきた。"
         },
@@ -34253,7 +34289,15 @@ local Data = {
         },
         READ_NAME_2000134 = {
           ContentJP = "血染めの助けを求める手紙"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_NAME_2000135",
+    MaxKey = "READ_TEXT_20613",
+    Loader = function()
+      return {
         READ_NAME_2000135 = {
           ContentJP = "エリック・ウッドヴィルの供述"
         },
@@ -34289,15 +34333,7 @@ local Data = {
         },
         READ_NAME_20608 = {
           ContentJP = "アイスレイク城 その1"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_NAME_20609",
-    MaxKey = "READ_TEXT_20634",
-    Loader = function()
-      return {
+        },
         READ_NAME_20609 = {
           ContentJP = "アイスレイク城‐その2"
         },
@@ -34855,7 +34891,15 @@ local Data = {
         },
         READ_TEXT_20613 = {
           ContentJP = "私は何度も<H>倒れた柱の根元</>から青い光が出るのを見た！発光装置らしきものはないのに！これは絶対に幽霊だよ！\nきっと過労死した鉱夫の霊が憑りついているんだ……だからあれほど長い間修理されなかったんだ……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_TEXT_20614",
+    MaxKey = "RESOURCE_DESC_12076",
+    Loader = function()
+      return {
         READ_TEXT_20614 = {
           ContentJP = "こんにちは、初めまして、私は探険家だよ。\nこの洞窟、ほんとうにすごいよね！まるで童話に出てくる雪の精の家みたいだ！透明で巨大な氷柱、古びてしっかりした天上樹の枯れ根、それにまるで天然の迷宮みたいに複雑で不思議な地形……心が躍ること間違いなし！\nここまで来たきみ、途中で諦めずに進み続けてね。上の方に行けば、もっと壮大な景色が広がってるから。私は<H>洞窟の最上層</>で、きみのためにプレゼントと少しの物資を準備しておいたから、安心して進んでくれ。\nきみもこの探険の魅力を感じてくれるといいな。命が続く限り、旅は続くんだよ！"
         },
@@ -34891,15 +34935,7 @@ local Data = {
         },
         READ_TEXT_20634 = {
           ContentJP = "ここ塵砂の荒海がひどく危険な場所だという噂は、ずっと前から耳にしていたが、今日こうして探検してみて、そのスリルと興奮は実に病みつきになるものだと身をもって知った。よくよく見れば景観もなかなかに趣深く、穢獣さえはびこっていなければ、名勝として名を馳せていてもおかしくない。\n とはいえ、見渡すかぎり四方は岩山と枯れ木ばかりで、どうにも方角を見失いやすい。さきほど腰を下ろして一息ついたときに荷物を一つ落としてしまったようで、うろ覚えではどこかの<H>山の洞窟</>の中だったはずなのだが……このあたりを半日探し回っても入口すら見つからない。これ以上探していたら、日が暮れてしまいそうだ。\n もういい、あとは縁ある者に託すとしよう……"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_TEXT_20640",
-    MaxKey = "RESOURCE_DESC_12088",
-    Loader = function()
-      return {
+        },
         READ_TEXT_20640 = {
           ContentJP = "椒桂や沈檀はよい香りを放ち、蘭蕙に竜脳、麝香は馥郁と薫る。\n 宝物はどこにあるのかと問えば、牧童は遥か彼方の金庭の樹を指した。"
         },
@@ -35463,7 +35499,15 @@ local Data = {
         },
         RESOURCE_DESC_12076 = {
           ContentJP = "設計図どおりに精密に造られた銀白の勅令の部品。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_12077",
+    MaxKey = "RESOURCE_DESC_29001",
+    Loader = function()
+      return {
         RESOURCE_DESC_12077 = {
           ContentJP = "設計図どおりに精密に造られた銀白の勅令の部品。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。"
         },
@@ -35499,15 +35543,7 @@ local Data = {
         },
         RESOURCE_DESC_12088 = {
           ContentJP = "設計図どおりに精密に造られた幽影のシャークの部品。まっすぐであろうと、弧を描いていようと、重かろうが軽かろうが、すべての鋭い刃は戦いのために生まれた。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_12089",
-    MaxKey = "RESOURCE_DESC_3000006",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_12089 = {
           ContentJP = "設計図どおりに精密に造られた幽影のシャークの部品。まっすぐであろうと、弧を描いていようと、重かろうが軽かろうが、すべての鋭い刃は戦いのために生まれた。"
         },
@@ -36071,7 +36107,15 @@ local Data = {
         },
         RESOURCE_DESC_29001 = {
           ContentJP = "パーガトリー島の各地で集めた徽章。一定数を集めてアイスレイク城の広場にいるルーナ族の探検家に渡すことで、探検における勇気・知恵・忍耐力の証として、さまざまな報酬と交換できる。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_29002",
+    MaxKey = "RESOURCE_DESC_49995",
+    Loader = function()
+      return {
         RESOURCE_DESC_29002 = {
           ContentJP = "アイスレイク城の各地で集めた徽章。一定数を集めてアイスレイク城の広場にいるルーナ族の探検家に渡すことで、探検における勇気・知恵・忍耐力の証として、さまざまな報酬と交換できる。"
         },
@@ -36107,15 +36151,7 @@ local Data = {
         },
         RESOURCE_DESC_3000006 = {
           ContentJP = "アヴァールが大切に身に着けている写真。彼と幼少期のダフネが一緒に写っている。黄ばんで古い写真だが、二人の輝く笑顔は色あせることなく、まぶしく輝いている。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_3000007",
-    MaxKey = "RESOURCE_DESC_5012010",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_3000007 = {
           ContentJP = "アヴァールが大切に身に着けている写真。彼と幼少期のダフネが一緒に写っている。二人の輝く笑顔はどす黒い血痕に覆われてしまっている。"
         },
@@ -36679,7 +36715,15 @@ local Data = {
         },
         RESOURCE_DESC_49995 = {
           ContentJP = "剣を御し風に乗り来たる。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_49996",
+    MaxKey = "RESOURCE_FUNCTION_10024",
+    Loader = function()
+      return {
         RESOURCE_DESC_49996 = {
           ContentJP = "ブーブー？ ブーブー。ブーブー！"
         },
@@ -36715,15 +36759,7 @@ local Data = {
         },
         RESOURCE_DESC_5012010 = {
           ContentJP = "口元の長いヒゲが特徴的な淡水魚。日中は泥に潜んでおり、日が沈むと活動を始める。長寿な種でもある。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_5012020",
-    MaxKey = "RESOURCE_FUNCTION_110026",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_5012020 = {
           ContentJP = "斑点模様の大型魚。最大で2メートルにもなり、幼魚が親の尾びれにぴったりと寄り添って泳ぐ姿が微笑ましい。"
         },
@@ -37013,7 +37049,7 @@ local Data = {
           ContentJP = "水属性キャラクターの召喚ユニットがダメージを与える際、対象の防御を一部無視する。"
         },
         RESOURCE_DESC_7001004 = {
-          ContentJP = "火属性キャラクターがスキルダメージを与えると、一定の確率で対象に火耐性ダウンを付加する。一定時間持続する。"
+          ContentJP = "火属性キャラクターがスキルダメージを与えた時、確率で対象に火属性弱点を付与する（受ける火属性ダメージが増加）。一定時間持続する。"
         },
         RESOURCE_DESC_7001005 = {
           ContentJP = "風属性キャラクターの武器与ダメージが、チャージ威力の一定割合分アップする。"
@@ -37279,7 +37315,15 @@ local Data = {
         },
         RESOURCE_FUNCTION_10022 = {ContentJP = "なし"},
         RESOURCE_FUNCTION_10023 = {ContentJP = "なし"},
-        RESOURCE_FUNCTION_10024 = {ContentJP = "なし"},
+        RESOURCE_FUNCTION_10024 = {ContentJP = "なし"}
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_FUNCTION_10302501",
+    MaxKey = "RESOURCE_NAME_10024",
+    Loader = function()
+      return {
         RESOURCE_FUNCTION_10302501 = {
           ContentJP = "駅がジェネモンたちのために特注した金属製勲章。試合で選手を応援したり、報酬と交換したりするために使用する。"
         },
@@ -37315,15 +37359,7 @@ local Data = {
         },
         RESOURCE_FUNCTION_110026 = {
           ContentJP = "使用すると、ランダムでレジェンドの風属性ヒュドラの魔の楔を1個獲得する"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_FUNCTION_110027",
-    MaxKey = "RESOURCE_NAME_1004101",
-    Loader = function()
-      return {
+        },
         RESOURCE_FUNCTION_110027 = {
           ContentJP = "使用すると、ランダムでレジェンドの火属性ヒュドラの魔の楔を1個獲得する"
         },
@@ -37541,7 +37577,7 @@ local Data = {
           ContentJP = "カラーリングに使用可能"
         },
         RESOURCE_FUNCTION_EQUIP_PREVIEW = {
-          ContentJP = "昇華装備"
+          ContentJP = "ランダム昇華装備"
         },
         RESOURCE_FUNCTION_EXPLORE = {
           ContentJP = "探索アイテム"
@@ -37877,7 +37913,15 @@ local Data = {
         },
         RESOURCE_NAME_10024 = {
           ContentJP = "穢獣細胞の培養プレート"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_1002401",
+    MaxKey = "RESOURCE_NAME_12011",
+    Loader = function()
+      return {
         RESOURCE_NAME_1002401 = {
           ContentJP = "想いの欠片·フーシュ"
         },
@@ -37913,15 +37957,7 @@ local Data = {
         },
         RESOURCE_NAME_1004101 = {
           ContentJP = "想いの欠片·リズム"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_1004102",
-    MaxKey = "RESOURCE_NAME_12023",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_1004102 = {
           ContentJP = "想いの欠片·シリュウ"
         },
@@ -38481,7 +38517,15 @@ local Data = {
         },
         RESOURCE_NAME_12011 = {
           ContentJP = "サイレントソウアーの銃身"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_12012",
+    MaxKey = "RESOURCE_NAME_15021",
+    Loader = function()
+      return {
         RESOURCE_NAME_12012 = {
           ContentJP = "パニッシュメントベルの銃把"
         },
@@ -38517,15 +38561,7 @@ local Data = {
         },
         RESOURCE_NAME_12023 = {
           ContentJP = "セイレーンのくちづけの刃"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_12024",
-    MaxKey = "RESOURCE_NAME_15033",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_12024 = {
           ContentJP = "罪業の逆鱗の柄"
         },
@@ -39089,7 +39125,15 @@ local Data = {
         },
         RESOURCE_NAME_15021 = {
           ContentJP = "溶鋳・ランチャーの悟り"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_15022",
+    MaxKey = "RESOURCE_NAME_31004005",
+    Loader = function()
+      return {
         RESOURCE_NAME_15022 = {
           ContentJP = "溶鋳・ショットガンの悟り"
         },
@@ -39125,15 +39169,7 @@ local Data = {
         },
         RESOURCE_NAME_15033 = {
           ContentJP = "風の晶塊"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_15034",
-    MaxKey = "RESOURCE_NAME_31005009",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_15034 = {
           ContentJP = "雷の晶塊"
         },
@@ -39675,7 +39711,15 @@ local Data = {
         },
         RESOURCE_NAME_31004005 = {
           ContentJP = "《戯れの日々》"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_31004006",
+    MaxKey = "RESOURCE_NAME_41044",
+    Loader = function()
+      return {
         RESOURCE_NAME_31004006 = {
           ContentJP = "《アスフォデロス》"
         },
@@ -39709,15 +39753,7 @@ local Data = {
         },
         RESOURCE_NAME_31005009 = {
           ContentJP = "《霊鳥の試練II》"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_31005010",
-    MaxKey = "RESOURCE_NAME_41056",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_31005010 = {
           ContentJP = "『リリコの歌謡・黒鉄のゆりかご』"
         },
@@ -40243,7 +40279,15 @@ local Data = {
         },
         RESOURCE_NAME_41044 = {
           ContentJP = "たまやー・インディゴ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_41045",
+    MaxKey = "RESOURCE_NAME_5034011",
+    Loader = function()
+      return {
         RESOURCE_NAME_41045 = {
           ContentJP = "虹色の滝"
         },
@@ -40277,15 +40321,7 @@ local Data = {
         RESOURCE_NAME_41055 = {
           ContentJP = "機枢ファンタジー・エメラルドグリーン"
         },
-        RESOURCE_NAME_41056 = {ContentJP = "パンチ"}
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_41057",
-    MaxKey = "RESOURCE_NAME_5110400",
-    Loader = function()
-      return {
+        RESOURCE_NAME_41056 = {ContentJP = "パンチ"},
         RESOURCE_NAME_41057 = {
           ContentJP = "シュガーステップ"
         },
@@ -40845,7 +40881,15 @@ local Data = {
         },
         RESOURCE_NAME_5034011 = {
           ContentJP = "水浸しの布袋・変異種"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_5034020",
+    MaxKey = "RESOURCE_TEXT_20024",
+    Loader = function()
+      return {
         RESOURCE_NAME_5034020 = {
           ContentJP = "ガラクタの破片"
         },
@@ -40881,15 +40925,7 @@ local Data = {
         },
         RESOURCE_NAME_5110400 = {
           ContentJP = "エキスパート竿"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_5110500",
-    MaxKey = "RESOURCE_TEXT_201",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_5110500 = {
           ContentJP = "マスター竿"
         },
@@ -40983,6 +41019,9 @@ local Data = {
         },
         RESOURCE_NAME_7001001 = {
           ContentJP = "宝石の欠片"
+        },
+        RESOURCE_NAME_7001002 = {
+          ContentJP = "昇華装備"
         },
         RESOURCE_NAME_7001003 = {
           ContentJP = "渦流を刻む指輪"
@@ -41446,7 +41485,15 @@ local Data = {
         },
         RESOURCE_TEXT_20024 = {
           ContentJP = "「切るならオレがいないときにしろって！見てられな、ぎゃああああああ！？」\n\n――悪魔の大泥棒 タビテ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_20025",
+    MaxKey = "RESOURCE_TEXT_5110300",
+    Loader = function()
+      return {
         RESOURCE_TEXT_20025 = {
           ContentJP = "「開けてもいい箱があれば、ダメな箱だってあるさ……常識だと思っていたんだが。その箱が母ちゃんのくれた祝日の贈り物なら遠慮せず開ければいいさ。だが錬鉄で作られていて、怪しげに光っていて、外側にでっかく「危険」と書かれてある箱なら、溝にでも捨てるべきだった。まあ誰も俺の言うことを聞いてくれなかったから、今ここで座っているのは俺ひとりだけ……はぁ」\n\n――とある事故後の供述記録"
         },
@@ -41485,15 +41532,7 @@ local Data = {
         },
         RESOURCE_TEXT_201 = {
           ContentJP = "「適切なタイミングで道具を使うのは、決して手抜きではありません。むしろ、戦いを効率よく終わらせうために欠かせない要素です。その結果、節約できた時間を有効活用すれば、疲れた体を休めたり、睡眠を満喫できるわけでして……」\n\n――ヒュペリア帝国軍将校 ランディー"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_2011",
-    MaxKey = "RESOURCE_TEXT_CANCELPHANTOM",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_2011 = {
           ContentJP = "「私はサンデルの意見に賛成です。最も古い版本において、オアネには邪悪さはなく、彼女は二面性を持つ歌姫として描かれています。『かの者の歌声は風の如く心を吹き抜け戦士たちに戦う勇気を与えた』との一節だけでなく、後世の詩にも、オアネが美しい歌声を持っていたことは確立した特徴として記録されています」 ――マイア\n\n「『二面性の領域』とオアネの語源は全く異なり、この主張を支持する言語学的な根拠は今のところ存在しません。無理にこじつけた解釈に過ぎません」 ――トリナ\n\n「何を言ってるんだ？さっぱり意味が分からない！」 ――ライス\n\n「ちょっと！無駄にページを占領するような話はやめてよ！」 ――ミティ"
         },
@@ -42054,7 +42093,15 @@ local Data = {
         },
         RESOURCE_TEXT_5110300 = {
           ContentJP = "「魚も欲しいし、熊の掌も欲しい。しかし両方を手に入れることはできない。だから魚が釣れなかったら、すぐ熊の掌を取れ」\n\n——刀を研いでいる釣り名人"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_5110400",
+    MaxKey = "RLBlessing_Desc_715",
+    Loader = function()
+      return {
         RESOURCE_TEXT_5110400 = {
           ContentJP = "私はその夜を覚えている。時計の針がちょうど深夜を過ぎた頃、ダクリギョが私の釣り針に掛かった。空は真っ暗だったけど、その魚が少なくとも8キロはあると感じた。しかし、当時使っていた竿はあまりにも脆くて、魚との力比べの最中に真ん中から折れてしまった！でも仕方がない、釣りは魚を釣ることだけが目的じゃない、修行のようなものだから。結果なんて重要じゃないんだ。長らく釣りをしていたが、君に言われなかったら、忘れるとこだったよ。さて、今日の竿を見てくれ！丈夫だろう！ダクリギョに怪物でもいない限り、どんな魚だって、かみちぎれんぞ！はははは……\n\n——涙を浮かべた釣り名人"
         },
@@ -42093,15 +42140,7 @@ local Data = {
         },
         RESOURCE_TEXT_CANCELPHANTOM = {
           ContentJP = "幼子よ、出会いに喜ぶことなかれ。別れに悲しむことなかれ。私たちの存在そのものが、時の流れのなかの一瞬にすぎないのだから。\n\n――ニヴルヘイムの導き手 ニフル夫人"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_HYPERWEAPONPROTOTYPE",
-    MaxKey = "RLBlessing_Name_113",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_HYPERWEAPONPROTOTYPE = {
           ContentJP = "父なる神は言った。「あの被造物たちを見なさい。輪廻に入れぬ者たちは、苦難に打ち勝つことができない。涙で目を曇らせ、ついには見えなくなり、塩辛い水の中で波にもまれながら浮き沈みし、街や路上で意識を失っている。\n 私はただ、彼らが手を上げるのを助けてやっただけだ。お前は彼らを憐れまず、愛さず、顧みもしなかった。ならば私がそうするまでのこと。何がいけない？」\n \n ——アースガルド部族の伝承"
         },
@@ -42652,7 +42691,15 @@ local Data = {
         },
         RLBlessing_Desc_715 = {
           ContentJP = "HP割合が<Highlight>40%</>未満の場合、背水が<Highlight>$2</>アップする。HP割合が<Highlight>40%</>以上の場合、背水が<Highlight>$1</>アップする。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_Name_101",
+    MaxKey = "RLBlessing_SimpleDesc_704",
+    Loader = function()
+      return {
         RLBlessing_Name_101 = {
           ContentJP = "鍛冶の刃"
         },
@@ -42691,15 +42738,7 @@ local Data = {
         },
         RLBlessing_Name_113 = {
           ContentJP = "アサルトバースト"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_Name_114",
-    MaxKey = "RLBlessing_UnlockCon_101",
-    Loader = function()
-      return {
+        },
         RLBlessing_Name_114 = {
           ContentJP = "熾烈なる火"
         },
@@ -43256,7 +43295,15 @@ local Data = {
         },
         RLBlessing_SimpleDesc_704 = {
           ContentJP = "最大HPアップ。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_SimpleDesc_705",
+    MaxKey = "RLTreasureGroup_Name_101",
+    Loader = function()
+      return {
         RLBlessing_SimpleDesc_705 = {
           ContentJP = "防御アップ。ダメージを受けた時、与ダメージがアップする。"
         },
@@ -43295,15 +43342,7 @@ local Data = {
         },
         RLBlessing_UnlockCon_101 = {
           ContentJP = "キャンドルの芯未解放"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_UnlockCon_102",
-    MaxKey = "RLTreasure_Desc_10109",
-    Loader = function()
-      return {
+        },
         RLBlessing_UnlockCon_102 = {
           ContentJP = "キャンドルの芯未解放"
         },
@@ -43860,7 +43899,15 @@ local Data = {
         },
         RLTreasureGroup_Name_101 = {
           ContentJP = "護衛騎士"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasureGroup_Name_102",
+    MaxKey = "RLTreasure_Name_15201",
+    Loader = function()
+      return {
         RLTreasureGroup_Name_102 = {
           ContentJP = "繁栄の神"
         },
@@ -43899,15 +43946,7 @@ local Data = {
         },
         RLTreasure_Desc_10109 = {
           ContentJP = "スキルダメージが<Highlight>$1</>アップする。遠隔武器ダメージが<Highlight>$1</>ダウンする。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_Desc_10110",
-    MaxKey = "RLTreasure_SimpleDesc_10112",
-    Loader = function()
-      return {
+        },
         RLTreasure_Desc_10110 = {
           ContentJP = "近接武器ダメージが<Highlight>$1</>アップする。スキルダメージが<Highlight>$1</>ダウンする。"
         },
@@ -44468,7 +44507,15 @@ local Data = {
         },
         RLTreasure_Name_15201 = {
           ContentJP = "幽惘の術士の折れ矢"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_Name_Unknown",
+    MaxKey = "RaceLottery_PlayerName_4083",
+    Loader = function()
+      return {
         RLTreasure_Name_Unknown = {
           ContentJP = "未知のレリック"
         },
@@ -44507,15 +44554,7 @@ local Data = {
         },
         RLTreasure_SimpleDesc_10112 = {
           ContentJP = "遠隔武器ダメージアップ、スキルダメージダウン。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_SimpleDesc_10113",
-    MaxKey = "RaidDungeon_Buff_Title",
-    Loader = function()
-      return {
+        },
         RLTreasure_SimpleDesc_10113 = {
           ContentJP = "遠隔武器ダメージアップ、近接武器ダメージダウン。"
         },
@@ -45060,7 +45099,15 @@ local Data = {
         RaceLottery_PlayerName_4073 = {ContentJP = "北へ"},
         RaceLottery_PlayerName_4083 = {
           ContentJP = "ラビットインパクト"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RaceLottery_PlayerName_4093",
+    MaxKey = "RegionReputation_RecurringTask_27",
+    Loader = function()
+      return {
         RaceLottery_PlayerName_4093 = {
           ContentJP = "心地よく眠れる"
         },
@@ -45099,15 +45146,7 @@ local Data = {
         },
         RaidDungeon_Buff_Title = {
           ContentJP = "支援ボーナス"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RaidDungeon_DungeonLocked_Toast",
-    MaxKey = "RegionReputation_Title",
-    Loader = function()
-      return {
+        },
         RaidDungeon_DungeonLocked_Toast = {
           ContentJP = "挑戦未解放"
         },
@@ -45626,7 +45665,15 @@ local Data = {
         },
         RegionReputation_RecurringTask_27 = {
           ContentJP = "1時間以内に風属性キャラで任意の依頼を累計完了"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RegionReputation_RecurringTask_28",
+    MaxKey = "RougeLike_Room382_Char01",
+    Loader = function()
+      return {
         RegionReputation_RecurringTask_28 = {
           ContentJP = "ヒュペリア地域の霊鳥チャレンジを累計<highlight>%s</>回クリア"
         },
@@ -45661,15 +45708,7 @@ local Data = {
         RegionReputation_TaskTitle = {
           ContentJP = "名を上げる"
         },
-        RegionReputation_Title = {ContentJP = "名声"}
-      }
-    end
-  },
-  {
-    MinKey = "RegionReputation_Title01",
-    MaxKey = "RougeLike_RoomName_308",
-    Loader = function()
-      return {
+        RegionReputation_Title = {ContentJP = "名声"},
         RegionReputation_Title01 = {
           ContentJP = "ヒュペリア"
         },
@@ -46206,7 +46245,15 @@ local Data = {
         },
         RougeLike_Room382_Char01 = {
           ContentJP = "鳥面怪人"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RougeLike_RoomName_101",
+    MaxKey = "SKILL_110104_DESC",
+    Loader = function()
+      return {
         RougeLike_RoomName_101 = {
           ContentJP = "朦朧の暗影"
         },
@@ -46245,15 +46292,7 @@ local Data = {
         },
         RougeLike_RoomName_308 = {
           ContentJP = "永久の花色"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RougeLike_RoomName_309",
-    MaxKey = "SKILL_110302_DESC",
-    Loader = function()
-      return {
+        },
         RougeLike_RoomName_309 = {
           ContentJP = "愛しき所在"
         },
@@ -46401,16 +46440,16 @@ local Data = {
           ContentJP = "優先予備武器は使用中です。戦友は別の武器を使用します"
         },
         S01_110201_DESC = {
-          ContentJP = "<H>フローラ</>の[アンサンブル]が{int}#1スタックを超えている場合、#2秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象が{int}#3体未満なら、コンボポイントを追加で{int}#4獲得する。<H>1stルート</>の効果が、[シンフォニー]を1スタック消費するごとに[花のトゲ]を1スタック獲得する効果に変化する。"
+          ContentJP = "<H>フローラ</>バトルスキルLv.+10。[アンサンブル]が{int}#1スタックを超えている場合、#2秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象が{int}#3体未満なら、コンボポイントを追加で{int}#4獲得する。<H>1stルート</>の効果が、[シンフォニー]を1スタック消費するごとに[花のトゲ]を1スタック獲得する効果に変化する。"
         },
         S01_1801_Skill01 = {
-          ContentJP = "<H>フィーナ</>の[「あるうららかな午後のこと」]の効果が変化する。遠隔武器の[最大弾薬数]の#1に相当する弾薬を弾倉から消費し（上限{int}#6発）、前方範囲内の敵に[消費量×#2]の光属性ダメージを与える。このダメージは遠隔武器ダメージとみなされる。また、このスキルの与ダメージが独立して#4アップし、最大{int}#5回まで重ねがけできる。その後、[ナイチンゲール]がその場に残り、#3秒ごとに上記の効果を繰り返す。このスキルを長押しで発動するか、弾倉の残弾数が0になると終了し、与ダメージアップ効果がリセットされる。"
+          ContentJP = "<H>フィーナ</>バトルスキルLv.+10。[「あるうららかな午後のこと」]の効果が変化する。遠隔武器の[最大弾薬数]の#1に相当する弾薬を弾倉から消費し（上限{int}#6発）、前方範囲内の敵に[消費量×#2]の光属性ダメージを与える。このダメージは遠隔武器ダメージとみなされる。また、このスキルの与ダメージが独立して#4アップし、最大{int}#5回まで重ねがけできる。その後、[ナイチンゲール]がその場に残り、#3秒ごとに上記の効果を繰り返す。このスキルを長押しで発動するか、弾倉の残弾数が0になると終了し、与ダメージアップ効果がリセットされる。"
         },
         S01_1801_Skill02 = {
-          ContentJP = "<H>フィーナ</>の[にぎやかなお茶会]の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に登場し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを#3付加する（単一の強化効果）。#1秒ごとに領域内の敵に、各属性のダメージをそれぞれ#2ずつ1回与える。このダメージは遠隔武器ダメージとみなされ、[「物語はまだ続く」]が1回発動する（解放が必要）。領域の持続中は、ダメージを受けてものけ反らなくなる。また、領域の切り替え効果と[「あるうららかな午後のこと」]の変化効果は無効になる。"
+          ContentJP = "<H>フィーナ</>必殺技Lv.+10。[にぎやかなお茶会]の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に登場し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを#3付加する（単一の強化効果）。#1秒ごとに領域内の敵に、各属性のダメージをそれぞれ#2ずつ1回与える。このダメージは遠隔武器ダメージとみなされ、[「物語はまだ続く」]が1回発動する（解放が必要）。領域の持続中は、ダメージを受けてものけ反らなくなる。また、領域の切り替え効果と[「あるうららかな午後のこと」]の変化効果は無効になる。"
         },
         S01_4201_HeavyAttack01 = {
-          ContentJP = "[流星群]および[星川凋零]の発動時、SPを#1消費する必要がある。発動後に空中へ戻り、[玉山崩れ]を1回発動したものとみなされる。\nコンボLvSで[星川凋零]を発動すると、与えるダメージが対象の防御を#2無視し、すべてのコンボポイントを消費する。"
+          ContentJP = "<H>ユーミン</>バトルスキルLv.+10。[流星群]および[星川凋零]の発動時、SPを#1消費する必要がある。発動後に空中へ戻り、[玉山崩れ]を1回発動したものとみなされる。\nコンボLvSで[星川凋零]を発動すると、与えるダメージが対象の防御を#2無視し、すべてのコンボポイントを消費する。"
         },
         SCEREAD_NAME_1000001 = {ContentJP = "{空格}"},
         SCEREAD_NAME_1000002 = {ContentJP = "{空格}"},
@@ -46709,7 +46748,7 @@ local Data = {
           ContentJP = "限界・波動"
         },
         SKILL_10699_03_DESC = {
-          ContentJP = "遠隔武器のダメージで効果が発動した時、災厄値を<H>#1</>獲得する。"
+          ContentJP = "遠隔武器のダメージで追加効果が発動した時、災厄値を<H>#1</>獲得する。"
         },
         SKILL_10699_03_Name = {
           ContentJP = "無明・瞑想"
@@ -46721,13 +46760,13 @@ local Data = {
           ContentJP = "限界・感知"
         },
         SKILL_10699_05_DESC = {
-          ContentJP = "[研鑽]に追加効果：スタック数の上限+5。さらに、遠隔武器の射線の長さが<H>#1</>延長される。"
+          ContentJP = "[研鑽]に追加効果：スタック数の上限+5。さらに、通常遠隔武器の射線の長さが<H>#1</>延長される。"
         },
         SKILL_10699_05_Name = {
           ContentJP = "無明・搏殺"
         },
         SKILL_10699_06_DESC = {
-          ContentJP = "[研鑽]を獲得するたびに弾倉を補充し、弾薬箱を1個生成する。\n[研鑽]が5スタックに達すると、遠隔武器の攻撃力がアップする（同調武器を除く）。上昇量は限界無明の対応するステータスの<H>#1</>。\n[研鑽]が10スタックに達すると、遠隔武器のクリティカルダメージがアップする。上昇量は限界無明の対応するステータスの<H>#2</>。\n[研鑽]が15スタックに達すると、遠隔武器のクリティカル率がアップする。上昇量は限界無明の対応するステータスの<H>#3</>。"
+          ContentJP = "[研鑽]を獲得するたびに、弾倉を補充し、弾薬箱を1つ生成する。\n[研鑽]のスタック数が5に達すると、通常遠距離武器の攻撃力が上昇する（同調武器を除く）。上昇量は限界無明の該当ステータスの<H>#1</>となる。\n[研鑽]のスタック数が10に達すると、通常遠距離武器のクリティカルダメージが上昇する。上昇量は限界無明の該当ステータスの<H>#2</>となる。\n[研鑽]のスタック数が15に達すると、通常遠距離武器のクリティカル率が上昇する。上昇量は限界無明の該当ステータスの<H>#3</>となる。"
         },
         SKILL_10699_06_Name = {
           ContentJP = "限界・境界"
@@ -46778,7 +46817,15 @@ local Data = {
         },
         SKILL_110104_DESC = {
           ContentJP = "「ゲヘナ」を発動後、次に「ルミネセンス」を発動する際、SPが消費されない。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_110104_NAME",
+    MaxKey = "SKILL_310001_DESC",
+    Loader = function()
+      return {
         SKILL_110104_NAME = {ContentJP = "余焔"},
         SKILL_110105_DESC = {
           ContentJP = "【ユミル】の5段目の剣気でダメージを与えると、対象の【闇属性乱調】を3スタック消費して、対象に追加で#1の闇属性チャージダメージを1回与える。このダメージは同調武器ダメージと見なされる。消費に成功すると、自身が【焦土】を1スタック獲得する。効果は#2秒間持続し、最大#3スタックまで重ねがけでき、重ねがけ時に残り時間が更新される。\n 【焦土】1スタックごとに、自身の全属性貫通が#4、スキル威力が#5、武器の攻撃速度が#6、武器の発動確率が#7アップする。"
@@ -46815,15 +46862,7 @@ local Data = {
         },
         SKILL_110302_DESC = {
           ContentJP = "「獣化」状態になる。「獣化」状態ではSPを持続的に消費し、0になると「獣化」を解除する。\n「獣化」状態では、武器の使用は禁止される。\n近接攻撃は「怒りの爪」に切り替わり、最大4段の連続攻撃を行い、闇属性ダメージを与える。空中で発動すると、地面に落下して周囲の一定範囲内の敵に闇属性ダメージを与える。\n遠隔攻撃は「悲嘆の咆哮」に切り替わり、エネルギービームで攻撃し、闇属性ダメージを与える。\n「怒りの爪」の3段目の攻撃と「悲嘆の咆哮」でダメージを与えると、「デュエット」を発動する。「怒りの爪」の4段目の攻撃と空中からの落下攻撃でダメージを与えると、「終止符」を発動する。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_110302_NAME",
-    MaxKey = "SKILL_310201_NAME",
-    Loader = function()
-      return {
+        },
         SKILL_110302_NAME = {ContentJP = "幕開け"},
         SKILL_110303_DESC = {
           ContentJP = "「獣化」状態では自身の最大SPに応じて攻撃力がアップする。\n自身はスキルを発動することで「イマージョン」を得る。「イマージョン」の上限は最大SPと同じ。「レチタティーヴォ」「アリア」を発動すると、一定量の「イマージョン」を得る。「獣化」状態では1秒ごとに一定量の「イマージョン」を得る。\n「獣化」では「イマージョン」が上限に達した場合、自動的に「獣化‐サクリファイス」状態になる。"
@@ -47019,7 +47058,7 @@ local Data = {
           ContentJP = "クリティカルダメージ+<H>#1</>。この武器で目標を倒すと、<H>#3</>秒間クリティカル率が<H>#2</>アップする（最大<H>#4</>スタックまで重ねがけ可）。他の武器に切り替えると、この効果は消える。"
         },
         SKILL_20105_DESC = {
-          ContentJP = "多重射撃+<H>#1</>。火属性キャラクターがこの武器で射撃する際、この武器の発動確率に基づき、予備弾薬を消費せずに弾丸を1発追加で発射する。命中時、この武器の攻撃力の<H>#2</>の範囲ダメージを与える。この効果が発動すると、自身と味方は多重射撃が<H>#3</>アップする効果を1スタック獲得する。<H>#4</>秒間持続し、最大<H>#5</>スタックまで重ねがけできる。"
+          ContentJP = "多重射撃+<H>#1</>。火属性キャラクターがこの武器で射撃する際、この武器の発動確率に基づき、予備弾薬を消費せずに弾丸を1発追加で発射する。命中時、この武器の攻撃力の<H>#2</>の範囲ダメージを与える。スキルダメージで追加効果が発動すると、自身と味方は多重射撃が<H>#3</>アップする効果を1スタック獲得する。<H>#4</>秒間持続し、最大<H>#5</>スタックまで重ねがけできる。"
         },
         SKILL_20201_DESC = {
           ContentJP = "スキル威力+<H>#1</>。"
@@ -47360,7 +47399,15 @@ local Data = {
         },
         SKILL_310001_DESC = {
           ContentJP = "<H>「戦友時のみ発動」</>\n 自身および近くにいる火属性の味方の攻撃力がアップする。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_310001_NAME",
+    MaxKey = "SKILL_DESC_1103Skill01Sustain",
+    Loader = function()
+      return {
         SKILL_310001_NAME = {
           ContentJP = "無煙の炎威"
         },
@@ -47399,15 +47446,7 @@ local Data = {
         },
         SKILL_310201_NAME = {
           ContentJP = "高温につきご注意を"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_310202_DESC",
-    MaxKey = "SKILL_DESC_1501DmgdDown",
-    Loader = function()
-      return {
+        },
         SKILL_310202_DESC = {
           ContentJP = "周囲の敵に火属性ダメージを与えて武装解除をする。敵1体に命中するごとにヒルダの周囲に「小型掃除機」1台を展開し、すべての「小型掃除機」の持続時間をリセットする。同時に展開できる「小型掃除機」は最大6台まで。\n「大型掃除機」を2台所持する。「大型掃除機」と「小型掃除機」は自動的に周囲を捜索しながら敵へと照準を合わせ、3秒ごとに1回の射撃を行い、火属性ダメージを与える。"
         },
@@ -47956,7 +47995,15 @@ local Data = {
         SKILL_DESC_1103Skill01SpCost = {ContentJP = "SP消費"},
         SKILL_DESC_1103Skill01Sustain = {
           ContentJP = "「プレスト」持続時間"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_1103Skill02Msp",
+    MaxKey = "SKILL_DESC_4102Skill02_Sp03",
+    Loader = function()
+      return {
         SKILL_DESC_1103Skill02Msp = {
           ContentJP = "「獣化」で1秒ごとに獲得する「イマージョン」"
         },
@@ -47991,15 +48038,7 @@ local Data = {
         SKILL_DESC_1201Skill02HpCost = {ContentJP = "HP減少"},
         SKILL_DESC_1501DmgdDown = {
           ContentJP = "「不堅忍」被ダメージダウン"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_1501ExtraTime",
-    MaxKey = "SKILL_DESC_4103Skill02_Time",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_1501ExtraTime = {
           ContentJP = "「不堅忍」持続時間"
         },
@@ -48554,7 +48593,15 @@ local Data = {
         },
         SKILL_DESC_4102Skill02_Sp03 = {
           ContentJP = "「天地照明」SP消費"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_4102Skill02_Sustain02",
+    MaxKey = "SKILL_DESC_SkillExecuteDamage",
+    Loader = function()
+      return {
         SKILL_DESC_4102Skill02_Sustain02 = {
           ContentJP = "「雷風四方陣」領域持続時間"
         },
@@ -48591,15 +48638,7 @@ local Data = {
         },
         SKILL_DESC_4103Skill02_Time = {
           ContentJP = "[狙撃銃]の照準調整に必要な時間"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_4201DebuffRadius",
-    MaxKey = "SKILL_DESC_SpCost_Min",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_4201DebuffRadius = {
           ContentJP = "「酣戦」効果半径"
         },
@@ -49136,7 +49175,15 @@ local Data = {
         },
         SKILL_DESC_SkillExecuteDamage = {
           ContentJP = "スキル発動ダメージ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_SkillExecuteDamageRadius",
+    MaxKey = "StarterQuest_Des_102001_9_3",
+    Loader = function()
+      return {
         SKILL_DESC_SkillExecuteDamageRadius = {
           ContentJP = "スキル発動ダメージ半径"
         },
@@ -49173,15 +49220,7 @@ local Data = {
         SKILL_DESC_SpCost = {ContentJP = "SP消費"},
         SKILL_DESC_SpCost_Min = {
           ContentJP = "最小SP消費"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_SpIncrease",
-    MaxKey = "StoryDungeon05_Des",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_SpIncrease = {ContentJP = "SP回復"},
         SKILL_DESC_SpIncreaseProb = {
           ContentJP = "SP回復確率"
@@ -49698,7 +49737,15 @@ local Data = {
         },
         StarterQuest_Des_102001_9_3 = {
           ContentJP = "レジェンド以上の異なる種類の魔の楔10件をLv.5まで強化する"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "StarterQuest_Des_102001_9_4",
+    MaxKey = "TARGET_DUNGEON_RougeLike_101",
+    Loader = function()
+      return {
         StarterQuest_Des_102001_9_4 = {
           ContentJP = "キャラ5体をLv.60まで強化する"
         },
@@ -49733,15 +49780,7 @@ local Data = {
         },
         StoryDungeon05_Des = {
           ContentJP = "皓京西の郊外は森林地帯が中心で、人影もまばらだ。皓京市街は双龍の乱で一部の建造物が損傷したため、西郊が今回の大会の最終会場として設けられた。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "StoryDungeon05_Title",
-    MaxKey = "TARGET_DUNGEON_TESTING_101",
-    Loader = function()
-      return {
+        },
         StoryDungeon05_Title = {
           ContentJP = "皓京西の郊外"
         },
@@ -50244,7 +50283,15 @@ local Data = {
         TARGET_DUNGEON_RougeLike_100 = {ContentJP = "戦闘"},
         TARGET_DUNGEON_RougeLike_101 = {
           ContentJP = "影を払う"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TARGET_DUNGEON_RougeLike_102",
+    MaxKey = "TERM_4202_Skill01Buff",
+    Loader = function()
+      return {
         TARGET_DUNGEON_RougeLike_102 = {
           ContentJP = "探索を続ける"
         },
@@ -50275,15 +50322,7 @@ local Data = {
         TARGET_DUNGEON_TESTING_100 = {ContentJP = "退治"},
         TARGET_DUNGEON_TESTING_101 = {
           ContentJP = "敵をすべて退治する"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TARGET_DUNGEON_TRAINING_101",
-    MaxKey = "TERM_5401_Debuff",
-    Loader = function()
-      return {
+        },
         TARGET_DUNGEON_TRAINING_101 = {ContentJP = "訓練"},
         TARGET_DUNGEON_TRAINING_102 = {
           ContentJP = "すべての敵を撃破"
@@ -50800,7 +50839,15 @@ local Data = {
         TERM_4202_Skill01 = {ContentJP = "バリア"},
         TERM_4202_Skill01Buff = {
           ContentJP = "残業の怨み"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TERM_4301_Skill01",
+    MaxKey = "TextMap_AnswerName_100402",
+    Loader = function()
+      return {
         TERM_4301_Skill01 = {
           ContentJP = "軍団懲戒"
         },
@@ -50833,15 +50880,7 @@ local Data = {
         },
         TERM_5401_Debuff = {
           ContentJP = "腐蝕処方"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TERM_Common_AdditionalDmg",
-    MaxKey = "TextMap_AnswerName_120708",
-    Loader = function()
-      return {
+        },
         TERM_Common_AdditionalDmg = {
           ContentJP = "追加ダメージ"
         },
@@ -51354,7 +51393,15 @@ local Data = {
         },
         TextMap_AnswerName_100402 = {
           ContentJP = "現場の雪上にイコル液が数滴落ちている"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TextMap_AnswerName_100403",
+    MaxKey = "TitleFrame_10052",
+    Loader = function()
+      return {
         TextMap_AnswerName_100403 = {
           ContentJP = "犯人の体に大量のイコル液が付着している"
         },
@@ -51393,15 +51440,7 @@ local Data = {
         },
         TextMap_AnswerName_120708 = {
           ContentJP = "レイの暗殺計画は、姉に降りかかった不幸と関係している"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TextMap_AnswerName_120709",
-    MaxKey = "Title_10001",
-    Loader = function()
-      return {
+        },
         TextMap_AnswerName_120709 = {
           ContentJP = "レイがジョンソン中佐を捜している本当の目的は復讐だ"
         },
@@ -51946,7 +51985,15 @@ local Data = {
         },
         TitleFrame_10052 = {
           ContentJP = "A級月狩り人 Ⅵ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TitleFrame_10053",
+    MaxKey = "Title_20058",
+    Loader = function()
+      return {
         TitleFrame_10053 = {
           ContentJP = "B級月狩り人 Ⅵ"
         },
@@ -51983,15 +52030,7 @@ local Data = {
         TitleFrame_Des = {
           ContentJP = "称号スタイルで装備できます"
         },
-        Title_10001 = {ContentJP = "裕福な"}
-      }
-    end
-  },
-  {
-    MinKey = "Title_10002",
-    MaxKey = "Title_20071",
-    Loader = function()
-      return {
+        Title_10001 = {ContentJP = "裕福な"},
         Title_10002 = {
           ContentJP = "緋紅の{空格}"
         },
@@ -52376,7 +52415,15 @@ local Data = {
         Title_20057 = {
           ContentJP = "潜在的な危機"
         },
-        Title_20058 = {ContentJP = "隠者"},
+        Title_20058 = {ContentJP = "隠者"}
+      }
+    end
+  },
+  {
+    MinKey = "Title_20059",
+    MaxKey = "Title_Talent_100144",
+    Loader = function()
+      return {
         Title_20059 = {
           ContentJP = "魔法使い"
         },
@@ -52403,15 +52450,7 @@ local Data = {
         },
         Title_20071 = {
           ContentJP = "リズベル"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Title_20072",
-    MaxKey = "Title_Talent_100157",
-    Loader = function()
-      return {
+        },
         Title_20072 = {
           ContentJP = "ニフル夫人"
         },
@@ -52864,7 +52903,15 @@ local Data = {
         },
         Title_Talent_100144 = {
           ContentJP = "武器クリティカル率"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Title_Talent_100145",
+    MaxKey = "UIGUIDE_TITLE_WIKI",
+    Loader = function()
+      return {
         Title_Talent_100145 = {
           ContentJP = "武器クリティカルダメージ"
         },
@@ -52897,15 +52944,7 @@ local Data = {
         Title_Talent_100156 = {ContentJP = "最大HP"},
         Title_Talent_100157 = {
           ContentJP = "武器クリティカル率"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Title_Talent_100158",
-    MaxKey = "UIGuide_AutoChess_1",
-    Loader = function()
-      return {
+        },
         Title_Talent_100158 = {
           ContentJP = "スキル効率"
         },
@@ -53390,7 +53429,15 @@ local Data = {
         },
         UIGUIDE_TITLE_WIKI = {
           ContentJP = "百科事典"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Abyss_1",
+    MaxKey = "UIGuide_PetPan_01",
+    Loader = function()
+      return {
         UIGuide_Abyss_1 = {
           ContentJP = "装置を起動すると、体験型劇場が始まり、対応する試練に挑戦できる。"
         },
@@ -53429,15 +53476,7 @@ local Data = {
         },
         UIGuide_AutoChess_1 = {
           ContentJP = "手前が自陣の盤面、奥が敵陣の盤面\n 対局前に敵側のからくり人形の配置を確認し、状況に応じて自陣にからくり人形を配置します；\n 対局開始後、双方のからくり人形は自動で戦闘を開始し、いずれか一方のからくり人形が全滅するまで続きます；\n 敵のからくり人形をすべて撃破すれば勝利"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_AutoChess_2_1",
-    MaxKey = "UIGuide_Phantom_3_3",
-    Loader = function()
-      return {
+        },
         UIGuide_AutoChess_2_1 = {
           ContentJP = "所持しているからくり人形を選択し、盤面の空きマスをタップすると配置できます。"
         },
@@ -53998,7 +54037,15 @@ local Data = {
         },
         UIGuide_PetPan_01 = {
           ContentJP = "パーンジェネモン、一番賢いジェネモン！いろんなところで彼らの痕跡を見つけることができます。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_PetPan_02",
+    MaxKey = "UIGuide_Title_TurnTable",
+    Loader = function()
+      return {
         UIGuide_PetPan_02 = {
           ContentJP = "これらの痕跡をたどって彼らを見つけると、思わぬサプライズが得られるかもしれません。"
         },
@@ -54037,15 +54084,7 @@ local Data = {
         },
         UIGuide_Phantom_3_3 = {
           ContentJP = "<H>悪夢の残響</>で戦友が戦闘不能になった場合、<H>再召喚</>も<H>救援</>もできません。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Phantom_4_1",
-    MaxKey = "UIGuide_YanQueFeiXing_1",
-    Loader = function()
-      return {
+        },
         UIGuide_Phantom_4_1 = {
           ContentJP = "戦友も戦闘中にSPや弾薬を消費し、戦闘中に敵が落とした弾薬に近づくと補充できます。"
         },
@@ -54126,6 +54165,60 @@ local Data = {
         },
         UIGuide_Saiqi_2_Phone = {
           ContentJP = "ボタンを押すと、サイキが「羽化」状態となって飛行能力を得る。「羽化」状態中はスキルと射撃以外の攻撃ができず、スキル「繭から紡ぐ夢」が「フロウライト」に置き換わる。「フロウライト」：前方へ突進し、「光の鱗粉」を発射する。発射物はランダムな敵をロックオンし、命中した敵に風属性ダメージを与える。"
+        },
+        UIGuide_SeasonAbyss_1 = {
+          ContentJP = "螺旋の迷境には、資源を獲得できる<H>豊穣の迷境</>と、ランキングタイムアタックに挑戦する<H>栄光の迷境</>がある。\n いずれかの迷境をクリアすると、より高い階層が解放される。残り時間が多いほど、より多くの階層が解放され、最大<H>250階層</>まで挑戦できる。"
+        },
+        UIGuide_SeasonAbyss_2 = {
+          ContentJP = "豊穣の迷境では、ステージ内の追加チャレンジを達成すると、追加ドロップボーナスを獲得できる。\n  敵を倒すとポイントを獲得でき、一定ポイントに達すると次のエリアが解放される。\n  累計ポイントが進行ゲージの必要値に達するとボスが出現し、ボスを倒すとその階層のチャレンジクリアとなる。"
+        },
+        UIGuide_SeasonAbyss_3 = {
+          ContentJP = "栄光の迷境をクリアすると、ランキングスコアを獲得できる。\n ソロでは総合ランキングに参加でき、使用キャラクターに応じたキャラクター別ランキングにも参加できる。マルチプレイではマルチランキングに参加できる。\n総合ランキングで1000位以内、またはいずれかのキャラクター別ランキングで200位以内に入賞すると、シーズン報酬を獲得できます。"
+        },
+        UIGuide_SeasonBag_1 = {
+          ContentJP = "旅路で獲得した装備やアイテムはすべてバッグに保管される"
+        },
+        UIGuide_SeasonBag_2 = {
+          ContentJP = "バッグには容量制限があり、上限を超えたアイテムは一時バッグに保管される"
+        },
+        UIGuide_SeasonBoss_1 = {
+          ContentJP = "左下の難易度ボタンをタップすると挑戦する難易度を切り替えられる。難易度が高いほどボスが強くなり、宝箱の報酬も豪華になる。"
+        },
+        UIGuide_SeasonBoss_2 = {
+          ContentJP = "ボスを倒すと対応する宝箱が出現する。\n カウントダウンが終了する前に、対応する鍵を消費して宝箱を開け、報酬を受け取ろう。"
+        },
+        UIGuide_SeasonEquipment_1 = {
+          ContentJP = "装備を選択すると詳細情報を確認できる"
+        },
+        UIGuide_SeasonEquipment_2 = {
+          ContentJP = "装備改造画面で装備を強化できる"
+        },
+        UIGuide_SeasonEquipment_4 = {
+          ContentJP = "回収：アイテムを分解して素材を獲得するか、売却して資源を獲得できる"
+        },
+        UIGuide_SeasonEquipment_5 = {
+          ContentJP = "ソケット加工：セットした装備にスロットを追加したり、宝石を装着・取り外したりできる。"
+        },
+        UIGuide_SeasonEquipment_6 = {
+          ContentJP = "精鍛：精鍛すると、アイテムの追加効果の数値が上昇します"
+        },
+        UIGuide_SeasonEquipment_7 = {
+          ContentJP = "エンチャント：エンチャントすると、既存の追加効果1つが新しい追加効果に置き換わります"
+        },
+        UIGuide_SeasonEquipment_8 = {
+          ContentJP = "焼き入れ：焼き入れすると、装備に追加効果を1つ付与できます"
+        },
+        UIGuide_SeasonQuest_1 = {
+          ContentJP = "旅路の重要クエストをクリアして報酬を受け取り、次の段階のクエストを解放しよう"
+        },
+        UIGuide_SeasonQuest_2 = {
+          ContentJP = "旅路ボーナスは、旅路クエストの達成で獲得できる旅路記録を使って強化でき、各種アイテムの獲得量を増やせる"
+        },
+        UIGuide_SeasonTalent_1 = {
+          ContentJP = "依頼、螺旋の迷境、悪夢の迷境をクリアすると昇華経験値を獲得できる。昇華レベルを上げると天賦の鍵を獲得でき、天賦を解放することで大幅なステータスボーナスを得られる"
+        },
+        UIGuide_SeasonTalent_2 = {
+          ContentJP = "上級ノードを解放すると、螺旋の迷境で獲得した天賦の鍵を使ってノードを強化できる。ノードが特定のレベルに達すると、追加のステータスボーナスが解放される"
         },
         UIGuide_Shadow_1 = {
           ContentJP = "<H>戦友シジル</>を使用して戦友を召喚できます。キャラクター画面からタクティカルバッグの設定画面を開き、キャラクターの戦友シジルをタクティカルバッグに設定しましょう。"
@@ -54469,6 +54562,19 @@ local Data = {
         UIGuide_Title_Run = {
           ContentJP = "ダッシュ"
         },
+        UIGuide_Title_SeasonAbyss_2 = {
+          ContentJP = "豊穣の迷境"
+        },
+        UIGuide_Title_SeasonAbyss_3 = {
+          ContentJP = "栄光の迷境"
+        },
+        UIGuide_Title_SeasonBag = {
+          ContentJP = "バックパック"
+        },
+        UIGuide_Title_SeasonBoss_2 = {
+          ContentJP = "宝箱報酬"
+        },
+        UIGuide_Title_SeasonEquipment = {ContentJP = "装備"},
         UIGuide_Title_Shadow_1 = {ContentJP = "戦友"},
         UIGuide_Title_Shadow_2 = {
           ContentJP = "戦友を召喚する"
@@ -54519,7 +54625,15 @@ local Data = {
         },
         UIGuide_Title_TurnTable = {
           ContentJP = "ホイール型魔法ロック"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Title_ValveMechanism",
+    MaxKey = "UI_Accessory_Desc_12008",
+    Loader = function()
+      return {
         UIGuide_Title_ValveMechanism = {
           ContentJP = "ポインタ型魔法ロック"
         },
@@ -54627,15 +54741,7 @@ local Data = {
         },
         UIGuide_YanQueFeiXing_1 = {
           ContentJP = "このコンテンツを開始するには、あらかじめタクティカルバッグに道具[機巧制御盤・邪払]を装備しておく必要があります。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_YanQueFeiXing_2",
-    MaxKey = "UI_Accessory_Desc_20011",
-    Loader = function()
-      return {
+        },
         UIGuide_YanQueFeiXing_2 = {
           ContentJP = "からくり偃雀の経路誘導システムに不具合が発生しています。[機巧制御盤・邪払]で目的地まで誘導し、調整を行ってください。"
         },
@@ -55117,7 +55223,15 @@ local Data = {
         },
         UI_Accessory_Desc_12008 = {
           ContentJP = "過程は少し奇妙で混乱していたが、とにかく確かにヘーゼルナッツが選び抜いたものだ。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Desc_12009",
+    MaxKey = "UI_Accessory_Name_00156",
+    Loader = function()
+      return {
         UI_Accessory_Desc_12009 = {
           ContentJP = "柔らかく白い雲の下には、ひと休みの心地よさが隠れている。"
         },
@@ -55225,15 +55339,7 @@ local Data = {
         },
         UI_Accessory_Desc_20011 = {
           ContentJP = "視野を広げ、世界を見渡そう。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Desc_20026",
-    MaxKey = "UI_Accessory_Name_10037",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Desc_20026 = {
           ContentJP = "たとえ過ぎ去った日々でも、生きる者としての夢と証をどうか忘れないで。"
         },
@@ -55715,7 +55821,15 @@ local Data = {
         },
         UI_Accessory_Name_00156 = {
           ContentJP = "沈黙の荊冠・鉛灰"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_10001",
+    MaxKey = "UI_Accessory_Name_12026",
+    Loader = function()
+      return {
         UI_Accessory_Name_10001 = {
           ContentJP = "ひょこちゃん"
         },
@@ -55817,15 +55931,7 @@ local Data = {
         },
         UI_Accessory_Name_10037 = {
           ContentJP = "気分‐肯定"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_10038",
-    MaxKey = "UI_Accessory_Name_13013",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_10038 = {
           ContentJP = "気分‐驚き"
         },
@@ -56311,7 +56417,15 @@ local Data = {
         },
         UI_Accessory_Name_12026 = {
           ContentJP = "千糸結び"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_12027",
+    MaxKey = "UI_Accessory_Name_20119",
+    Loader = function()
+      return {
         UI_Accessory_Name_12027 = {
           ContentJP = "ガーディアンの冠・インディゴ"
         },
@@ -56417,15 +56531,7 @@ local Data = {
         },
         UI_Accessory_Name_13013 = {
           ContentJP = "猫の尻尾（ロング）・アイボリー"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_13014",
-    MaxKey = "UI_Accessory_Name_30022",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_13014 = {
           ContentJP = "猫の尻尾（ロング）・エメラルドグリーン"
         },
@@ -56915,7 +57021,15 @@ local Data = {
         },
         UI_Accessory_Name_20119 = {
           ContentJP = "霊狐のお面・マリーゴールド"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_21002",
+    MaxKey = "UI_Accessory_Name_60005",
+    Loader = function()
+      return {
         UI_Accessory_Name_21002 = {
           ContentJP = "星の航路"
         },
@@ -57015,15 +57129,7 @@ local Data = {
         },
         UI_Accessory_Name_30022 = {
           ContentJP = "人形のおとぎ話・チェリーホワイト"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_30023",
-    MaxKey = "UI_Accessory_Name_70087",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_30023 = {
           ContentJP = "人形のおとぎ話・ジェットブラック"
         },
@@ -57511,7 +57617,15 @@ local Data = {
         },
         UI_Accessory_Name_60005 = {
           ContentJP = "水墨の龍舞"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_70001",
+    MaxKey = "UI_Achievement_Des_1301",
+    Loader = function()
+      return {
         UI_Accessory_Name_70001 = {
           ContentJP = "揺らめく軌跡"
         },
@@ -57619,15 +57733,7 @@ local Data = {
         },
         UI_Accessory_Name_70087 = {
           ContentJP = "花影の糸・ペルシアンレッド"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_70088",
-    MaxKey = "UI_Achievement_Des_17002016",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_70088 = {
           ContentJP = "魔女の足跡・チェリーホワイト"
         },
@@ -58109,7 +58215,15 @@ local Data = {
         },
         UI_Achievement_Des_1301 = {
           ContentJP = "累積ログイン<highlight>#1</>日<highlight>（夜明けへの旅限定実績）</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_1302",
+    MaxKey = "UI_Achievement_Des_50309",
+    Loader = function()
+      return {
         UI_Achievement_Des_1302 = {
           ContentJP = "累積ログイン<highlight>#1</>日<highlight>（夜明けへの旅限定実績）</>"
         },
@@ -58217,15 +58331,7 @@ local Data = {
         },
         UI_Achievement_Des_17002016 = {
           ContentJP = "屋敷の「記憶の断片」でカミラの星霜のアンソロジーをすべて読む"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_17002017",
-    MaxKey = "UI_Achievement_Des_5064002",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_17002017 = {
           ContentJP = "屋敷の「記憶の断片」でマギーの星霜のアンソロジーをすべて読む"
         },
@@ -58717,7 +58823,15 @@ local Data = {
         },
         UI_Achievement_Des_50309 = {
           ContentJP = "依頼「爆弾処理」を3分以内にクリア"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_5031",
+    MaxKey = "UI_Achievement_Des_9414",
+    Loader = function()
+      return {
         UI_Achievement_Des_5031 = {
           ContentJP = "最高難易度の「探検 ∞」 1回のソロ挑戦で<highlight>#1</>体以上の敵を撃破してクリア"
         },
@@ -58825,15 +58939,7 @@ local Data = {
         },
         UI_Achievement_Des_5064002 = {
           ContentJP = "ソロで最高難易度の「護送」依頼を<highlight>300</>秒以内にクリア"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_5064003",
-    MaxKey = "UI_Achievement_Name_101003",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_5064003 = {
           ContentJP = "ソロで最高難易度の「護送」依頼を<highlight>180</>秒以内にクリア"
         },
@@ -59325,7 +59431,15 @@ local Data = {
         },
         UI_Achievement_Des_9414 = {
           ContentJP = "「ラビリンス」で1回の攻撃で<highlight>#1</>以上の火属性ダメージを与える"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_9415",
+    MaxKey = "UI_Achievement_Name_17003024",
+    Loader = function()
+      return {
         UI_Achievement_Des_9415 = {
           ContentJP = "「ラビリンス」で1回の攻撃で<highlight>#1</>以上の雷属性ダメージを与える"
         },
@@ -59431,15 +59545,7 @@ local Data = {
         },
         UI_Achievement_Name_101003 = {
           ContentJP = "信仰の聖光 Ⅲ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_10100301",
-    MaxKey = "UI_Achievement_Name_200702",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_10100301 = {
           ContentJP = "水の中、草の中、要塞の中"
         },
@@ -59931,7 +60037,15 @@ local Data = {
         },
         UI_Achievement_Name_17003024 = {
           ContentJP = "休みのひととき・アウトサイダー"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_17003025",
+    MaxKey = "UI_Achievement_Name_500302",
+    Loader = function()
+      return {
         UI_Achievement_Name_17003025 = {
           ContentJP = "休みのひととき・サイキ"
         },
@@ -60039,15 +60153,7 @@ local Data = {
         },
         UI_Achievement_Name_200702 = {
           ContentJP = "少し手強い相手 Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_200703",
-    MaxKey = "UI_Achievement_Name_502201",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_200703 = {
           ContentJP = "少し手強い相手 Ⅲ"
         },
@@ -60539,7 +60645,15 @@ local Data = {
         },
         UI_Achievement_Name_500302 = {
           ContentJP = "悪夢の終焉・羽化せし者 Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_500303",
+    MaxKey = "UI_Achievement_Name_7014301",
+    Loader = function()
+      return {
         UI_Achievement_Name_500303 = {
           ContentJP = "悪夢の終焉・羽化せし者 Ⅲ"
         },
@@ -60645,15 +60759,7 @@ local Data = {
         },
         UI_Achievement_Name_502201 = {
           ContentJP = "物理的仲裁・ソロ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_502301",
-    MaxKey = "UI_Achievement_Name_910202",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_502301 = {
           ContentJP = "ルーナ族の守護者・ソロ"
         },
@@ -61135,7 +61241,15 @@ local Data = {
         },
         UI_Achievement_Name_7014301 = {
           ContentJP = "大風、起つ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_7014401",
+    MaxKey = "UI_AppearanceScore_NotHoldChar",
+    Loader = function()
+      return {
         UI_Achievement_Name_7014401 = {
           ContentJP = "わっ、幽霊だ！"
         },
@@ -61241,15 +61355,7 @@ local Data = {
         },
         UI_Achievement_Name_910202 = {
           ContentJP = "守りし者に光を Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_910301",
-    MaxKey = "UI_Archive_ModCollectionExp",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_910301 = {
           ContentJP = "剣を取る者に勇気を Ⅰ"
         },
@@ -61691,7 +61797,15 @@ local Data = {
         UI_AppearanceScore_NotHold = {ContentJP = "未所持"},
         UI_AppearanceScore_NotHoldChar = {
           ContentJP = "このキャラクターはまだ解放されていません"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AppearanceScore_Rank",
+    MaxKey = "UI_AsyncCombat_ConditionNotMet",
+    Loader = function()
+      return {
         UI_AppearanceScore_Rank = {
           ContentJP = "ランキング"
         },
@@ -61783,15 +61897,7 @@ local Data = {
         },
         UI_Archive_ModCollectionExp = {
           ContentJP = "初回収集で<H>%d</>の冒険Expを獲得"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Archive_Progress",
-    MaxKey = "UI_AsyncCombat_HostLimitExceeded",
-    Loader = function()
-      return {
+        },
         UI_Archive_Progress = {ContentJP = "%s/%s"},
         UI_Archive_Special = {ContentJP = "冒険"},
         UI_Archive_SpecialCollectionDes = {
@@ -62237,7 +62343,15 @@ local Data = {
         },
         UI_AsyncCombat_ConditionNotMet = {
           ContentJP = "必要条件を満たしていません"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AsyncCombat_ConfirmBecomeHost",
+    MaxKey = "UI_AutoChess_ExtraBuffDesc_28",
+    Loader = function()
+      return {
         UI_AsyncCombat_ConfirmBecomeHost = {
           ContentJP = "主演になりますか？主演になると、今回のMVP報酬を獲得できません。"
         },
@@ -62335,15 +62449,7 @@ local Data = {
         },
         UI_AsyncCombat_HostLimitExceeded = {
           ContentJP = "回数が上限に達しています"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AsyncCombat_HostRewardDesc",
-    MaxKey = "UI_AutoChess_ExtraBuffDesc_8",
-    Loader = function()
-      return {
+        },
         UI_AsyncCombat_HostRewardDesc = {
           ContentJP = "主演報酬<H>%d%%</>/貢献度報酬<H>%d%%</>"
         },
@@ -62785,7 +62891,15 @@ local Data = {
         },
         UI_AutoChess_ExtraBuffDesc_28 = {
           ContentJP = "<Title>タグ効果:</> ダメージを与えた時、自身の攻撃速度が<H>#1</>アップする。最大<H>#2</>スタックまで重ねがけ可、対象を切り替えるとリセットされる。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AutoChess_ExtraBuffDesc_29",
+    MaxKey = "UI_BPTitle_100006",
+    Loader = function()
+      return {
         UI_AutoChess_ExtraBuffDesc_29 = {
           ContentJP = "<Title>タグ効果:</> ダメージを与えた時、対象とのHP差が<H>#1</>ごとに、そのダメージが<H>#2</>アップする。最大<H>#3</>スタックまで重ねがけ可。"
         },
@@ -62893,15 +63007,7 @@ local Data = {
         },
         UI_AutoChess_ExtraBuffDesc_8 = {
           ContentJP = "<Title>タグ効果:</> ダメージを受けた時、自身の攻撃力<H>#1</>、防御力<H>#2</>がアップする。最大<H>#3</>スタックまで重ねがけ可、<H>10</>秒間持続。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AutoChess_ExtraBuffDesc_9",
-    MaxKey = "UI_BackpackItem_AskKnife",
-    Loader = function()
-      return {
+        },
         UI_AutoChess_ExtraBuffDesc_9 = {
           ContentJP = "<Title>タグ効果:</> ダメージを与えた時、自身の攻撃力<H>#1</>、防御力<H>#2</>がアップする。最大<H>#3</>スタックまで重ねがけ可、<H>10</>秒間持続。"
         },
@@ -63321,7 +63427,15 @@ local Data = {
         },
         UI_BPTitle_100006 = {
           ContentJP = "詩歌集・朝の気分Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_BPTitle_100007",
+    MaxKey = "UI_BattlePass_QuestFinished",
+    Loader = function()
+      return {
         UI_BPTitle_100007 = {
           ContentJP = "詩歌集：ミッドナイトロックⅠ"
         },
@@ -63415,15 +63529,7 @@ local Data = {
         UI_BackpackItem_Ammo = {ContentJP = "弾薬"},
         UI_BackpackItem_AskKnife = {
           ContentJP = "アスクの鉄枝"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_BackpackPuzzle_BackgroundPosition",
-    MaxKey = "UI_Btn_Armory_PetStared",
-    Loader = function()
-      return {
+        },
         UI_BackpackPuzzle_BackgroundPosition = {ContentJP = "潜龍居"},
         UI_BackpackPuzzle_HighestScore = {
           ContentJP = "最高スコア"
@@ -63616,6 +63722,12 @@ local Data = {
         UI_Banner_Get_17_2 = {
           ContentJP = "イベント「三途川の夜話」で獲得"
         },
+        UI_Banner_Get_18_1 = {
+          ContentJP = "イベント「星月奇譚」で獲得"
+        },
+        UI_Banner_Get_18_2 = {
+          ContentJP = "イベント「祈りの反響」で入手"
+        },
         UI_Banner_MonthlyCard = {
           ContentJP = "月間オーダー"
         },
@@ -63659,6 +63771,9 @@ local Data = {
         UI_Banner_SubMachinegun = {
           ContentJP = "ライフル武器スキン"
         },
+        UI_Banner_SubPistol = {
+          ContentJP = "ピストル武器スキン"
+        },
         UI_Banner_SubSword = {
           ContentJP = "片手剣武器スキン"
         },
@@ -63667,6 +63782,9 @@ local Data = {
         },
         UI_Banner_SwitchWeapon = {
           ContentJP = "武器切り替え"
+        },
+        UI_Banner_Tab_HotSale = {
+          ContentJP = "人気商品"
         },
         UI_Banner_Tab_New = {
           ContentJP = "期間限定新登場"
@@ -63695,6 +63813,9 @@ local Data = {
         },
         UI_Banner_Tab_ReGacha = {
           ContentJP = "イベント限定復刻万華"
+        },
+        UI_Banner_Tab_ReNew = {
+          ContentJP = "期間限定復刻"
         },
         UI_Banner_Tab_Sale111 = {
           ContentJP = "期間限定92%オフ"
@@ -63862,7 +63983,15 @@ local Data = {
         UI_BattlePass_PreviewPortal = {
           ContentJP = "スキンプレビュー"
         },
-        UI_BattlePass_QuestFinished = {ContentJP = "達成済"},
+        UI_BattlePass_QuestFinished = {ContentJP = "達成済"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_BattlePass_QuestJump",
+    MaxKey = "UI_CHAR_DATA_TEXT_15040101",
+    Loader = function()
+      return {
         UI_BattlePass_QuestJump = {ContentJP = "GO"},
         UI_BattlePass_QuestRewardClaim = {ContentJP = "受取"},
         UI_BattlePass_QuestToBeFinish = {ContentJP = "進行中"},
@@ -63955,15 +64084,7 @@ local Data = {
         },
         UI_Btn_Armory_PetStared = {
           ContentJP = "このジェネモンをピン留め"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Button01_SaiqiBossWarning",
-    MaxKey = "UI_CHAR_DATA_TEXT_21010102",
-    Loader = function()
-      return {
+        },
         UI_Button01_SaiqiBossWarning = {ContentJP = "確認"},
         UI_Button02_SaiqiBossWarning = {
           ContentJP = "準備へ向かう"
@@ -64428,7 +64549,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_15040101 = {
           ContentJP = "とある流れ者が、あなたにひとつの秘密を教えてくれた。スーイーに向かって褒め言葉をひたすら浴びせ続けると、スーイーは三段階で変化するのだという。\n 第一段階：得意げに胸を張り、うんうん頷いて「そうそう、その通り。わかってるじゃない」と同意する。\n 第二段階：頬どころか耳まで真っ赤になり、声が少し上ずる。「べ、別に……そこまででもないし……」と小さくぶつぶつ言い出す。\n 第三段階：ぷいと顔を背け、声がやけに大きくなる。「もう、いい！ ほんとにいいから！ そ、そんなこと言われても嬉しくなんかないんだからね！！」\n 「そのタイミングでお願い事をさっさと口にすりゃいい。人道に反しない限り、うちのスーちゃんはだいたい聞いてくれるからな」\n 流れ者は指を一本立て、得意げにひらひらと振ってみせた。\n 照れやすい――それがスーイーのいちばん分かりやすい弱点だ。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_15040102",
+    MaxKey = "UI_CHAR_DATA_TEXT_32010403",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_15040102 = {
           ContentJP = "スーイーは、自作の折りたたみ工具箱を常に持ち歩いている。大きさは手のひらほどで、中には基本的な工具と部品が入っている。これなら山外山の機枢設備をいつでも点検・修理できるし、ひらめきが来た瞬間に、場所を選ばず研究を始められる。\n 体積は小さくできたものの、重さ自体は変わらない。そこでスーイーは浮遊モジュールを取り付け、外形も作り替え、さらに火力システムまで組み込んだ……。\n そうしてついに、「空を飛ぶ箱」が誕生した。"
         },
@@ -64551,15 +64680,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_21010102 = {
           ContentJP = "うっかりレベッカの肌に触れてしまった。雨水で洗ったかのような、滑らかな感触だった。急いで引っ込めた手には麻痺した感覚が広がる。彼女はいつものようにほほ笑んで、あなたを見つめた――何かを期待している様子で……"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_21010103",
-    MaxKey = "UI_CHAR_DATA_TEXT_33010102",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_21010103 = {
           ContentJP = "レベッカが真っ白でふわふわな動物をなでているのを見かけた。それはミニウサギなのだが体に触れても反応はなく、ただただレベッカの手のひらの上で元気なく横たわっている。\n「多分この子も、愛の神様から試練を受けているのかも」\nレベッカは興味深げに言った。この大陸には昔から奇妙な動物が存在している。例えばこのミニウサギのような存在が。見た目は美しいが、生まれつき心臓が発育不全で、同族の群れから仲間はずれにされる運命にある。"
         },
@@ -65036,7 +65157,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32010403 = {
           ContentJP = "典獄としての人生の中でヘルファイアは数え切れないほど犯罪者を尋問してきたが、かつての同僚と取調室で向かい合わせになるのは流石に初めての経験だ。\n副官エルディン・ノルンはヘルファイアと正反対の人間である。人に対して穏和であり、犯罪者にさえ冷酷非情には振る舞わず、同情する余地のある犯人ならば名前を記憶して、服役先の監獄に差し入れを送るほどのお人好しだった。それでいて不手際は一度も起こしたことがない。ヘルファイアが心置きなく犯人を追跡できていたのは、エルディンの用意周到な情報支援があったのも起因している。\nだからこそ自らの手で調べた証拠がなければ、信じられなかったであろう。かつて他にはいないほど信頼していた存在が、密かに賄賂を受け取って犯罪者を逃していたとは。\n「そんな目で俺を睨んでもしょうがないだろう、ヘルファイア」昔の同僚は瞳を逸らすことなく背筋をピンと伸ばして、ヘルファイアの失望と憤怒の視線を真っ直ぐ受け止める。「とうの昔からこの職務には嫌気がさしていたんだ。日向のない薄暗い穴倉に吐き気すら催していた……お前も知っているだろう？全員の手が血染めな昨今、外で戦っている連中はヒュペリアの栄光だとよばれているのに、俺たちはいったい何だ？帝国軍の飼い犬でしかない！貴族のご主人様たちに侮辱されて、犯人たちに恨まれて、外の平民どもは口汚く罵っている！俺たちが汚れ仕事に懸命になっても、なんの価値だって見出しちゃくれない！うんざりなんだ。光差す場所を求めて何が悪い！？」\nヘルファイアは彼を責めるに至れなかった――諜報活動の際に運悪く察知されてしまったせいで、エルディンの左耳の聴力は今も回復していない。\n誰もが自分のように怪物として扱われることに慣れているわけではないことも理解していた。彼女はエルディンが在職中に残した功績を整理して、情状酌量の余地ありと裁判官に提出した。\n軍事監獄にはエルディンのような考えを持つ人物が一定数いる。人々は光の当たる場所で秩序を守ることこそが崇高だとしており、甘んじて暗闇で腐敗を取り除こうとは思わないのだ。しかしヘルファイアは漆黒の運命を背負っている。悪名を恐れず、闇夜も恐れない。罪に満ちた夜を煉獄の炎で照らせるのならば、彼女は喜んでその道を受け入れる。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_32010404",
+    MaxKey = "UI_CHAR_DATA_TEXT_51020404",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_32010404 = {
           ContentJP = "ヘルファイアが典獄として犯した唯一の過ちは、ヘルファイアが生涯で犯した唯一の過ちだとも言い換えられる。\nある罪人のために罪を隠蔽し、証拠を破棄し、彼女を逃がした。しかしその罪人はヘルファイアの期待を裏切った。再び軽やかな足取りでヒュペリアの地に踏み入り、甘い笑顔と慣れた手口で許しがたい犯行を重ねたのだ。ヘルファイアには到底理解できなかった――自らの鉄則を破ってまで唯一の改心するチャンスを与えたのに、彼女はなぜ更生でなく嘘、欺瞞、裏切りで返答して来たのか？\n「どうしてわからないの？」ヘルファイアの頭にアロマを漂わせた罪人の嘲笑する姿が浮かんでくる。「私はあなたの揺るがない芯が好きだったのよ。なのに自分の公平と正義を裏切るなんて……私のためだとしても、がっかり」\n身を灼く裏切りと嘲りを飲みくだすと、胸に広がるのは憎しみと怨み、そして「唯一の過ち」を必ず正すという決意――ヘルファイアはあの罪人に然るべき罪を与えるつもりだ。彼女の頭だけは自ら放つ弾丸で貫かねばならない。"
         },
@@ -65159,15 +65288,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_33010102 = {
           ContentJP = "街について理解を深める方法は数あれど、マギーが教えてくれたのは個性的な方法だった。\n「処方箋」、「折り紙の星」、「古びた鍵」。3個の関連性の感じられないアイテムにはそれぞれ謎が1つずつ。まるで高名な探偵のように、あなたは手がかりから真実を追い、アイスレイク城の各地で繰り広げられている愛や憎しみのエピソードを3つ耳にした。謎に隠された真実をマギーに伝えると、改めてマギーはアイスレイク城へようこそと歓迎の意を示す。その時に色彩に乏しいと思っていた街を、真っ白な地図として思い描けなくなった。憎悪、後悔、自責、希望……物語の織りなした感情が芽生えさせる。アイスレイク城に対するあなた独自の見解を。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_33010103",
-    MaxKey = "UI_CHAR_DATA_UNLOCK_20",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_33010103 = {
           ContentJP = "マギーは時折アスフォデロスのカミラの元へ顔を見せにいくこともあるが、基本的にはいつもひとりで忙しなくあちらこちらと移動している。そんな彼女にもアイスレイク城にいる孤児たちと同じく、語るには難しい複雑な過去があるのだろうと思っていたが、実際はそうではなかった。\nごくありふれた日の午後のこと、何気ない雑談の中でマギーは父親についての話を持ち出す。ゴミ箱の管理を自分に丸投げして、当の本人は毎日どこで何をしているのかさっぱりだと、彼の振舞いには不満を感じているようだった。しかしマギーが話す日常のエピソードを聞いていると、この親子はお互いに自分なりの応援をして、相手を励ましているのだなと感じられた。\nいつも厳しい寒さに包まれているアイスレイク城において、マギーが変わらず小さな太陽のように輝けている理由として、恐らくそれがひとつにあるのかもしれない。"
         },
@@ -65644,7 +65765,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_51020404 = {
           ContentJP = "かさぶたを残すと心配を引き寄せられる。小さい頃のアウトサイダーは人々が傷に関心を寄せてくれるから、かさぶたを取る癖がついていた。\nしかし人々が彼から離れていくにつれ、傷跡は心配される理由でなく、むしろ弱さの象徴となってしまった。人々は彼の鮮血を恐れ、傷口を引き裂き、ひとつの傷跡が無数の傷跡となって、フィーナの冷たい手がその上をなでるまで、終わりなく広がり続けた。フィーナの心配そうな顔を見てアウトサイダーは気づく。苦痛、屈辱、絶叫、闘争、それらを抱える血塗れの傷跡が、今この瞬間、本当の意味を見つけたことに。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_53010101",
+    MaxKey = "UI_CHAR_SUBTITLE_5401",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_53010101 = {
           ContentJP = "初対面で、サイキはあなたの笑顔の裏の不安と悲しみを鋭く見抜いた。しかしそれはあなたの「演技」が拙かったわけでも、彼女が人並み外れた洞察力を備えているからでもないと、ずいぶん後になってからあなたは理解した。背負う重荷は異なるが、負った傷を隠している点ではふたりは似たもの同士だからだ。"
         },
@@ -65767,15 +65896,7 @@ local Data = {
         },
         UI_CHAR_DATA_UNLOCK_20 = {
           ContentJP = "キャラクターレベルが20に到達"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_UNLOCK_30",
-    MaxKey = "UI_CMNpc_Chezhan_Name_Babuen",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_UNLOCK_30 = {
           ContentJP = "キャラクターレベルが30に到達"
         },
@@ -66168,7 +66289,15 @@ local Data = {
         },
         UI_CHAR_SUBTITLE_5401 = {
           ContentJP = "雨行く者"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMName_Name_AotePhantom",
+    MaxKey = "UI_CMNpc_Name_HaSheng",
+    Loader = function()
+      return {
         UI_CMName_Name_AotePhantom = {
           ContentJP = "アウトサイダーの幻影"
         },
@@ -66279,15 +66408,7 @@ local Data = {
         },
         UI_CMNpc_Chezhan_Name_Babuen = {
           ContentJP = "バブーン"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMNpc_Chezhan_Name_BeitongYoung",
-    MaxKey = "UI_CMNpc_Name_Kloy",
-    Loader = function()
-      return {
+        },
         UI_CMNpc_Chezhan_Name_BeitongYoung = {
           ContentJP = "悲嘆に暮れる青年"
         },
@@ -66688,7 +66809,15 @@ local Data = {
         },
         UI_CMNpc_Name_HaSheng = {
           ContentJP = "ウンショウ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Name_HaiZi200401",
+    MaxKey = "UI_CMNpc_Yanjindu_Name_YangJRAndZhangJR",
+    Loader = function()
+      return {
         UI_CMNpc_Name_HaiZi200401 = {
           ContentJP = "貴族の子ども"
         },
@@ -66791,15 +66920,7 @@ local Data = {
         },
         UI_CMNpc_Name_Keni = {ContentJP = "コニー"},
         UI_CMNpc_Name_Kenong = {ContentJP = "コノン"},
-        UI_CMNpc_Name_Kloy = {ContentJP = "クロエ"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMNpc_Name_KongDaLi",
-    MaxKey = "UI_COMMONPOP_TEXT_100029",
-    Loader = function()
-      return {
+        UI_CMNpc_Name_Kloy = {ContentJP = "クロエ"},
         UI_CMNpc_Name_KongDaLi = {ContentJP = "コウ"},
         UI_CMNpc_Name_Kongkongjiaojiao = {
           ContentJP = "ルーナ族のボケボケ丸"
@@ -67194,7 +67315,15 @@ local Data = {
         },
         UI_CMNpc_Yanjindu_Name_YangJRAndZhangJR = {
           ContentJP = "ヨウ＆チョウ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Yanjindu_Name_YiSheng",
+    MaxKey = "UI_CONFIRM_OPENMAP",
+    Loader = function()
+      return {
         UI_CMNpc_Yanjindu_Name_YiSheng = {ContentJP = "ギセイ"},
         UI_CMNpc_Yanjindu_Name_YuXia = {ContentJP = "ヨカ"},
         UI_CMNpc_Yanjindu_Name_YuXian = {
@@ -67311,15 +67440,7 @@ local Data = {
         },
         UI_COMMONPOP_TEXT_100029 = {
           ContentJP = "キャラがランク%sまで限界突破すると開放"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_COMMONPOP_TEXT_100030",
-    MaxKey = "UI_CTL_Details",
-    Loader = function()
-      return {
+        },
         UI_COMMONPOP_TEXT_100030 = {
           ContentJP = "冒険Lv.%sが必要"
         },
@@ -67772,7 +67893,15 @@ local Data = {
         },
         UI_CONFIRM_OPENMAP = {
           ContentJP = "マップを開く"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CONFIRM_OPENRLBSHOP",
+    MaxKey = "UI_CanChatWithGuildMembers",
+    Loader = function()
+      return {
         UI_CONFIRM_OPENRLBSHOP = {
           ContentJP = "キャンドルの芯交換"
         },
@@ -67875,15 +68004,7 @@ local Data = {
         UI_CTL_DeputeInfo = {
           ContentJP = "依頼内容"
         },
-        UI_CTL_Details = {ContentJP = "詳細"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_CTL_DownloadAll",
-    MaxKey = "UI_CharPreview_Cannot_Equip",
-    Loader = function()
-      return {
+        UI_CTL_Details = {ContentJP = "詳細"},
         UI_CTL_DownloadAll = {
           ContentJP = "すべてをダウンロードする"
         },
@@ -68292,7 +68413,15 @@ local Data = {
         },
         UI_CanChatWithGuildMembers = {
           ContentJP = "協会メンバーと個人チャットできます"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Carhorn",
+    MaxKey = "UI_Chat_Imagine68",
+    Loader = function()
+      return {
         UI_Carhorn = {
           ContentJP = "クラクション"
         },
@@ -68387,15 +68516,7 @@ local Data = {
         },
         UI_CharPreview_Cannot_Equip = {
           ContentJP = "プレビュー中は装備不可"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CharTrial_AccessWalnut",
-    MaxKey = "UI_Chat_InputHint",
-    Loader = function()
-      return {
+        },
         UI_CharTrial_AccessWalnut = {
           ContentJP = "想いの欠片の出所"
         },
@@ -68716,7 +68837,15 @@ local Data = {
         },
         UI_Chat_Imagine68 = {
           ContentJP = "奇妙な魚遊び・サイキ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Chat_Imagine69",
+    MaxKey = "UI_ClueName_120207",
+    Loader = function()
+      return {
         UI_Chat_Imagine69 = {
           ContentJP = "奇妙な魚遊び・フーシュ"
         },
@@ -68815,15 +68944,7 @@ local Data = {
         },
         UI_Chat_InputHint = {
           ContentJP = "入力してください"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Chat_InviteLeague",
-    MaxKey = "UI_CommonPopup_SaveLayout_Content",
-    Loader = function()
-      return {
+        },
         UI_Chat_InviteLeague = {
           ContentJP = "ギルドに招待"
         },
@@ -69282,7 +69403,15 @@ local Data = {
         },
         UI_ClueName_120207 = {
           ContentJP = "「太陽」エリオ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ClueName_120208",
+    MaxKey = "UI_DGNpc_Name_NPC_Zhiliu",
+    Loader = function()
+      return {
         UI_ClueName_120208 = {
           ContentJP = "「月」セレナ"
         },
@@ -69401,15 +69530,7 @@ local Data = {
         },
         UI_CommonPopup_SaveLayout_Content = {
           ContentJP = "変更を保存しますか？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CommonQuestRefresh",
-    MaxKey = "UI_DNASeasonEquipBaseName_1033",
-    Loader = function()
-      return {
+        },
         UI_CommonQuestRefresh = {
           ContentJP = "日付更新により、内容がリセットされました"
         },
@@ -69564,6 +69685,9 @@ local Data = {
           ContentJP = "プレイヤー情報を閉じる"
         },
         UI_Controller_Go = {ContentJP = "GO"},
+        UI_Controller_HideDetails = {
+          ContentJP = "詳細を閉じる"
+        },
         UI_Controller_Introduction = {
           ContentJP = "紹介を見る"
         },
@@ -69827,7 +69951,15 @@ local Data = {
         },
         UI_DGNpc_Name_NPC_Zhiliu = {
           ContentJP = "シリュウ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DGNpc_Name_NPC_ZhiliuNoname",
+    MaxKey = "UI_DUNGEON_AUTOCHESS_129",
+    Loader = function()
+      return {
         UI_DGNpc_Name_NPC_ZhiliuNoname = {
           ContentJP = "異国情緒あふれる女性"
         },
@@ -69849,6 +69981,18 @@ local Data = {
         },
         UI_DGNpc_Name_bodyguard = {
           ContentJP = "ボディーガードらしき人"
+        },
+        UI_DNASEASONDUNGEON_TYPE_DEFENCE = {
+          ContentJP = "ガード／迷境古銭をより多く獲得"
+        },
+        UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE = {
+          ContentJP = "退治／昇華装備をより多く獲得"
+        },
+        UI_DNASEASONDUNGEON_TYPE_SURVIVAL = {
+          ContentJP = "探検／昇華経験値をより多く獲得"
+        },
+        UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO = {
+          ContentJP = "サバイバル／精錬素材をより多く獲得"
         },
         UI_DNASeasonActivity_Shop = {
           ContentJP = "素材交換"
@@ -69951,15 +70095,7 @@ local Data = {
         },
         UI_DNASeasonEquipBaseName_1033 = {
           ContentJP = "セイレーンの典籍"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DNASeasonEquipName_1001",
-    MaxKey = "UI_DUNGEON_AUTOCHESS_26",
-    Loader = function()
-      return {
+        },
         UI_DNASeasonEquipName_1001 = {
           ContentJP = "ハイパワー"
         },
@@ -70081,7 +70217,7 @@ local Data = {
           ContentJP = "情熱の号令の護符"
         },
         UI_DNASeasonEquip_CrossSeason = {
-          ContentJP = "イベント終了：製造・分解はできません。売却価格は0です"
+          ContentJP = "イベント終了：改造・分解はできません。売却価格は0です"
         },
         UI_DNASeasonEquip_EmptyGroove = {
           ContentJP = "ソケット"
@@ -70096,7 +70232,9 @@ local Data = {
         },
         UI_DNASeasonEquip_Location_Equipped = {ContentJP = "装着中"},
         UI_DNASeasonEquip_Location_Stash = {ContentJP = "倉庫"},
-        UI_DNASeasonEquip_Lock = {ContentJP = "ロック"},
+        UI_DNASeasonEquip_Lock = {
+          ContentJP = "お気に入り"
+        },
         UI_DNASeasonEquip_Masterwork = {
           ContentJP = "精鍛 Lv.%d"
         },
@@ -70168,14 +70306,12 @@ local Data = {
           ContentJP = "この難易度はまだ解放されていません"
         },
         UI_DNASeasonTier_Name_1 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>10</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "イージー"
         },
         UI_DNASeasonTier_Name_2 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>25</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "ノーマル"
         },
-        UI_DNASeasonTier_Name_3 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>45</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ"
-        },
+        UI_DNASeasonTier_Name_3 = {ContentJP = "ハード"},
         UI_DNASeasonTier_Name_4 = {
           ContentJP = "チャレンジ"
         },
@@ -70186,16 +70322,16 @@ local Data = {
           ContentJP = "・獲得する昇華装備の強度上限 <Highlight>5</>"
         },
         UI_DNASeasonTier_Tips_10 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+280%</>\n・迷境古銭獲得量 <Highlight>+210%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+140%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "非常に歯ごたえのある難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+280%</>\n・迷境古銭の獲得量 <Highlight>+210%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+140%</>\n ・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_11 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+320%</>\n・迷境古銭獲得量 <Highlight>+240%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "非常に歯ごたえのある難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+320%</>\n・迷境古銭の獲得量 <Highlight>+240%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_12 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+360%</>\n・迷境古銭獲得量 <Highlight>+270%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "非常に挑戦が難しい難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n <Qua0>「昇華追加効果」付き装備</>を数点入手してから挑戦することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+360%</>\n・迷境古銭の獲得量 <Highlight>+270%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_13 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+400%</>\n・迷境古銭獲得量 <Highlight>+300%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "挑戦には十分な準備が必要な難易度です。昇華装備の<Qua0>「焼き入れ」と最終段階の「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をすべて強化することをおすすめします。\n <Qua0>「昇華追加効果」付き装備</>を数点入手してから挑戦することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+400%</>\n・迷境古銭の獲得量 <Highlight>+300%</>\n・昇華素材、精錬素材および流光ノ楔の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_1_2 = {
           ContentJP = "・獲得する昇華装備の強度上限 <Highlight>10</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
@@ -70216,19 +70352,19 @@ local Data = {
           ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+40%</>\n・迷境古銭獲得量 <Highlight>+30%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+20%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
         },
         UI_DNASeasonTier_Tips_5 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+80%</>\n・迷境古銭獲得量 <Highlight>+60%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+80%</>\n・迷境古銭の獲得量 <Highlight>+60%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_6 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+120%</>\n・迷境古銭獲得量 <Highlight>+90%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+60%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+120%</>\n・迷境古銭の獲得量 <Highlight>+90%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+60%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_7 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+160%</>\n・迷境古銭獲得量 <Highlight>+120%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+160%</>\n・迷境古銭の獲得量 <Highlight>+120%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_8 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+200%</>\n・迷境古銭獲得量 <Highlight>+150%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "歯ごたえのある難易度です。昇華装備の<Qua0>「精鍛」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>の強化もおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+200%</>\n・迷境古銭の獲得量 <Highlight>+150%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_Tips_9 = {
-          ContentJP = "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+240%</>\n・迷境古銭獲得量 <Highlight>+180%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ"
+          ContentJP = "非常に歯ごたえのある難易度です。昇華装備の<Qua0>「焼き入れ」「精鍛」</>および<Qua0>「ソケット加工」</>をおすすめします。\n 昇華天賦の<Qua0>上級ノード</>をさらに強化することをおすすめします。\n・昇華装備の獲得時の最大強度 <Highlight>50</>\n・昇華経験値の獲得量 <Highlight>+240%</>\n・迷境古銭の獲得量 <Highlight>+180%</>\n・昇華素材、精鍛素材および流光ノ楔の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率アップ"
         },
         UI_DNASeasonTier_TitleCondition = {
           ContentJP = "解放条件"
@@ -70365,7 +70501,15 @@ local Data = {
         },
         UI_DUNGEON_AUTOCHESS_129 = {
           ContentJP = "無限の棋局109"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_AUTOCHESS_13",
+    MaxKey = "UI_DUNGEON_DES_TRAINING_24",
+    Loader = function()
+      return {
         UI_DUNGEON_AUTOCHESS_13 = {
           ContentJP = "コウショウの棋局13"
         },
@@ -70503,15 +70647,7 @@ local Data = {
         },
         UI_DUNGEON_AUTOCHESS_26 = {
           ContentJP = "無限の棋局006"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_AUTOCHESS_27",
-    MaxKey = "UI_DUNGEON_DROP_WEAPONEXP",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_AUTOCHESS_27 = {
           ContentJP = "無限の棋局007"
         },
@@ -70961,7 +71097,15 @@ local Data = {
           ContentJP = "フォーセイクン同盟"
         },
         UI_DUNGEON_DES_TRAINING_23 = {ContentJP = "その他"},
-        UI_DUNGEON_DES_TRAINING_24 = {ContentJP = "登場数"},
+        UI_DUNGEON_DES_TRAINING_24 = {ContentJP = "登場数"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_DES_TRAINING_25",
+    MaxKey = "UI_Disabled_Des_Rouge",
+    Loader = function()
+      return {
         UI_DUNGEON_DES_TRAINING_25 = {
           ContentJP = "選択済み"
         },
@@ -71085,15 +71229,7 @@ local Data = {
         UI_DUNGEON_DROP_WEAPONBREAK = {
           ContentJP = "武器限界突破素材"
         },
-        UI_DUNGEON_DROP_WEAPONEXP = {ContentJP = "武器Exp"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_DROP_WEAPONMOD",
-    MaxKey = "UI_Dispatch_PhantomConfirm_Title",
-    Loader = function()
-      return {
+        UI_DUNGEON_DROP_WEAPONEXP = {ContentJP = "武器Exp"},
         UI_DUNGEON_DROP_WEAPONMOD = {
           ContentJP = "武器の魔の楔"
         },
@@ -71505,7 +71641,15 @@ local Data = {
         },
         UI_Disabled_Des_Rouge = {
           ContentJP = "ラビリンスは現在使用不可"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Disabled_Des_SetTime",
+    MaxKey = "UI_Dungeon_Tab_WalnutDungeon",
+    Loader = function()
+      return {
         UI_Disabled_Des_SetTime = {
           ContentJP = "晨昏は現在使用不可"
         },
@@ -71635,15 +71779,7 @@ local Data = {
         },
         UI_Dispatch_PhantomConfirm_Title = {
           ContentJP = "派遣確認"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Dispatch_StopConfirm_Text",
-    MaxKey = "UI_EXPLOREMOUNT_DES",
-    Loader = function()
-      return {
+        },
         UI_Dispatch_StopConfirm_Text = {
           ContentJP = "派遣クエスト中のキャラクターです。即時出撃しますか？"
         },
@@ -72023,7 +72159,15 @@ local Data = {
         },
         UI_Dungeon_Tab_WalnutDungeon = {
           ContentJP = "依頼密書"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Dungeon_Title_Event",
+    MaxKey = "UI_Event_CumulativeTopUpEvent_CreditGetRuleTitle",
+    Loader = function()
+      return {
         UI_Dungeon_Title_Event = {
           ContentJP = "依頼イベント"
         },
@@ -72145,15 +72289,7 @@ local Data = {
         },
         UI_EXPLOREMOUNT_DES = {
           ContentJP = "制限時間内に十分なスコアを獲得し、ゴールに到達する"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_EXPLOREMOUNT_TITLE",
-    MaxKey = "UI_Event_ModDrop_DropRemain",
-    Loader = function()
-      return {
+        },
         UI_EXPLOREMOUNT_TITLE = {
           ContentJP = "騎乗挑戦"
         },
@@ -72301,6 +72437,9 @@ local Data = {
         UI_EquipCraft_ConfirmEnhance = {
           ContentJP = "強化を確定"
         },
+        UI_EquipCraft_EnchantConfirmPrompt = {
+          ContentJP = "装備1個につき、置き換える追加効果は1つだけ選べます。エンチャントしますか？"
+        },
         UI_EquipCraft_EnchantCurrentAffix = {
           ContentJP = "現在のエンチャント追加効果"
         },
@@ -72326,7 +72465,7 @@ local Data = {
           ContentJP = "エンチャントする追加効果を選択"
         },
         UI_EquipCraft_EnchantSelectTip = {
-          ContentJP = "装備1個につき、置き換える追加効果は1つだけ選べます。エンチャントしますか？"
+          ContentJP = "新しい追加効果を1つ選択する"
         },
         UI_EquipCraft_EnchantTitle = {
           ContentJP = "エンチャント"
@@ -72357,7 +72496,7 @@ local Data = {
           ContentJP = "一括選択"
         },
         UI_EquipCraft_RecycleSellAutoSelectTip = {
-          ContentJP = "現在のバックパック内のロックされていないアイテムをすべて自動選択する"
+          ContentJP = "現在のバッグ内にある未登録のお気に入りアイテムをすべて自動選択する。"
         },
         UI_EquipCraft_RecycleSellHolder = {
           ContentJP = "回収するアイテムを選択してください"
@@ -72526,7 +72665,15 @@ local Data = {
         },
         UI_Event_CumulativeTopUpEvent_CreditGetRuleTitle = {
           ContentJP = "報酬獲得の説明"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Event_CumulativeTopUpEvent_CreditHistoryTab",
+    MaxKey = "UI_Extraction_TM_31",
+    Loader = function()
+      return {
         UI_Event_CumulativeTopUpEvent_CreditHistoryTab = {
           ContentJP = "ポイント履歴"
         },
@@ -72651,15 +72798,7 @@ local Data = {
         UI_Event_ModDrop_DropDes_2 = {ContentJP = "+%d%%"},
         UI_Event_ModDrop_DropRemain = {
           ContentJP = "本日残りボーナス回数："
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Event_ModDrop_Exhausted",
-    MaxKey = "UI_ExtreactionTreasure_Name_17",
-    Loader = function()
-      return {
+        },
         UI_Event_ModDrop_Exhausted = {
           ContentJP = "本日の挑戦回数は全て消費済み"
         },
@@ -73078,7 +73217,15 @@ local Data = {
         },
         UI_Extraction_TM_31 = {
           ContentJP = "得点不足"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Extraction_TM_32",
+    MaxKey = "UI_Friend_BlackList",
+    Loader = function()
+      return {
         UI_Extraction_TM_32 = {
           ContentJP = "クエストを受け取る"
         },
@@ -73201,15 +73348,7 @@ local Data = {
         },
         UI_ExtreactionTreasure_Name_17 = {
           ContentJP = "金製麻雀牌（白）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ExtreactionTreasure_Name_18",
-    MaxKey = "UI_GACHA_PROB",
-    Loader = function()
-      return {
+        },
         UI_ExtreactionTreasure_Name_18 = {ContentJP = "兼毫筆"},
         UI_ExtreactionTreasure_Name_19 = {
           ContentJP = "鳥の紋様の酒器"
@@ -73608,7 +73747,15 @@ local Data = {
         },
         UI_Friend_BlackList = {
           ContentJP = "ブロックリスト"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Friend_BlackListEmpty",
+    MaxKey = "UI_GuildBoss_StatsAfterSettlement",
+    Loader = function()
+      return {
         UI_Friend_BlackListEmpty = {
           ContentJP = "ブロックリストなし"
         },
@@ -73735,15 +73882,7 @@ local Data = {
         },
         UI_GACHA_PROB = {
           ContentJP = "星%sの排出確率%s%%"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_GACHA_PROBDETAIL",
-    MaxKey = "UI_GuildNameAlreadyUsed",
-    Loader = function()
-      return {
+        },
         UI_GACHA_PROBDETAIL = {
           ContentJP = "確率詳細"
         },
@@ -74144,7 +74283,15 @@ local Data = {
         },
         UI_GuildBoss_StatsAfterSettlement = {
           ContentJP = "演習完了後に集計します"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_GuildBoss_StrongEnemyPoint",
+    MaxKey = "UI_HeadFrame_Des_10027",
+    Loader = function()
+      return {
         UI_GuildBoss_StrongEnemyPoint = {
           ContentJP = "強敵対策ポイント"
         },
@@ -74265,15 +74412,7 @@ local Data = {
         UI_GuildName = {ContentJP = "協会名"},
         UI_GuildNameAlreadyUsed = {
           ContentJP = "使用済の名称です"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_GuildNameChangeCooldown",
-    MaxKey = "UI_HeadFrame_Name_10029",
-    Loader = function()
-      return {
+        },
         UI_GuildNameChangeCooldown = {
           ContentJP = "名前を変更後、%s日間は再度変更できません"
         },
@@ -74680,7 +74819,15 @@ local Data = {
         },
         UI_HeadFrame_Des_10027 = {
           ContentJP = "英雄たちが競い合い、その勢いは空を貫く。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_HeadFrame_Des_10028",
+    MaxKey = "UI_IronSurvival_DropSelectTitle",
+    Loader = function()
+      return {
         UI_HeadFrame_Des_10028 = {
           ContentJP = "身には流雲をまとい、心は太虚を遊ぶ。"
         },
@@ -74722,6 +74869,9 @@ local Data = {
         },
         UI_HeadFrame_Des_10042 = {
           ContentJP = "グワッ――——！"
+        },
+        UI_HeadFrame_Des_10054 = {
+          ContentJP = "ランキングの次回集計まで有効。"
         },
         UI_HeadFrame_Des_Common = {
           ContentJP = "アイコンフレームに使用できる。"
@@ -74801,15 +74951,7 @@ local Data = {
         UI_HeadFrame_Name_10028 = {ContentJP = "祥雲"},
         UI_HeadFrame_Name_10029 = {
           ContentJP = "色褪せた烈火"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_HeadFrame_Name_10030",
-    MaxKey = "UI_Keyboard_Map_OpenGM",
-    Loader = function()
-      return {
+        },
         UI_HeadFrame_Name_10030 = {
           ContentJP = "強い酒と薔薇"
         },
@@ -74872,7 +75014,7 @@ local Data = {
           ContentJP = "お菓子の家・ジェットブラック"
         },
         UI_HeadFrame_Name_10054 = {
-          ContentJP = "螺旋の迷境"
+          ContentJP = "螺旋の迷境（期間限定）"
         },
         UI_HeadFrame_Name_10055 = {
           ContentJP = "星月奇譚・チェリーホワイト"
@@ -74882,6 +75024,9 @@ local Data = {
         },
         UI_HeadFrame_Name_10057 = {
           ContentJP = "狂想の足跡"
+        },
+        UI_HeadFrame_Name_10058 = {
+          ContentJP = "スターライト"
         },
         UI_HeadFrame_None = {
           ContentJP = "アイコンフレーム未所持"
@@ -75206,7 +75351,15 @@ local Data = {
         },
         UI_IronSurvival_DropSelectTitle = {
           ContentJP = "指定ドロップ選択"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_IronSurvival_ExpeditionReward",
+    MaxKey = "UI_Locked_Des_4030009",
+    Loader = function()
+      return {
         UI_IronSurvival_ExpeditionReward = {
           ContentJP = "深境依頼報酬"
         },
@@ -75341,15 +75494,7 @@ local Data = {
         },
         UI_Keyboard_Map_OpenGM = {
           ContentJP = "GM画面を開く"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Keyboard_Map_OpenGuideBook",
-    MaxKey = "UI_Locked_Des_AppearanceScore",
-    Loader = function()
-      return {
+        },
         UI_Keyboard_Map_OpenGuideBook = {ContentJP = "ガイド"},
         UI_Keyboard_Map_OpenMap = {ContentJP = "マップ"},
         UI_Keyboard_Map_OpenMenu = {
@@ -75758,7 +75903,15 @@ local Data = {
         },
         UI_Locked_Des_4030009 = {
           ContentJP = "機枢ファンタジー・エメラルドグリーンを獲得"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Locked_Des_4030010",
+    MaxKey = "UI_MECHANISM_10460",
+    Loader = function()
+      return {
         UI_Locked_Des_4030010 = {
           ContentJP = "乗り物「太虚の飛剣・ナチュラル」を獲得"
         },
@@ -75895,15 +76048,7 @@ local Data = {
         },
         UI_Locked_Des_AppearanceScore = {
           ContentJP = "スキン未解放"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Locked_Des_Archive",
-    MaxKey = "UI_MECHANISM_10656",
-    Loader = function()
-      return {
+        },
         UI_Locked_Des_Archive = {
           ContentJP = "「ギャラリー」未解放"
         },
@@ -76324,7 +76469,15 @@ local Data = {
         UI_MECHANISM_10459 = {
           ContentJP = "古びたバックパック"
         },
-        UI_MECHANISM_10460 = {ContentJP = "ゴミ箱"},
+        UI_MECHANISM_10460 = {ContentJP = "ゴミ箱"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_MECHANISM_10463",
+    MaxKey = "UI_MapNpc_Name_DDBai",
+    Loader = function()
+      return {
         UI_MECHANISM_10463 = {
           ContentJP = "天然クリスタル"
         },
@@ -76455,15 +76608,7 @@ local Data = {
         UI_MECHANISM_10655 = {ContentJP = "山道"},
         UI_MECHANISM_10656 = {
           ContentJP = "生い茂る林"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_MECHANISM_10657",
-    MaxKey = "UI_ModEnhance_Max",
-    Loader = function()
-      return {
+        },
         UI_MECHANISM_10657 = {
           ContentJP = "開けた林"
         },
@@ -76878,7 +77023,15 @@ local Data = {
         },
         UI_MapNpc_Name_DDBai = {
           ContentJP = "ルーナエッグ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Map_Title_Level",
+    MaxKey = "UI_NPC_Name_Bainianchungongzuorenyuan_Sce",
+    Loader = function()
+      return {
         UI_Map_Title_Level = {
           ContentJP = "依頼選択"
         },
@@ -77019,15 +77172,7 @@ local Data = {
         },
         UI_ModEnhance_Max = {
           ContentJP = "増幅上限に達しました"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ModGuideBook_Archive_Mod",
-    MaxKey = "UI_NPC_Name_awan_Sce",
-    Loader = function()
-      return {
+        },
         UI_ModGuideBook_Archive_Mod = {
           ContentJP = "魔の楔図鑑"
         },
@@ -77450,7 +77595,15 @@ local Data = {
         UI_NPC_Name_Atu_Sce = {ContentJP = "トト"},
         UI_NPC_Name_Bainianchungongzuorenyuan_Sce = {
           ContentJP = "百年春のスタッフ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_Baiwen_Sce",
+    MaxKey = "UI_NPC_Name_wenbo_Sce",
+    Loader = function()
+      return {
         UI_NPC_Name_Baiwen_Sce = {
           ContentJP = "ハクブン"
         },
@@ -77561,15 +77714,7 @@ local Data = {
         },
         UI_NPC_Name_aqiao_Sce = {ContentJP = "キョウ"},
         UI_NPC_Name_asheng_Sce = {ContentJP = "ショウ"},
-        UI_NPC_Name_awan_Sce = {ContentJP = "アエン"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_awandeniang_Sce",
-    MaxKey = "UI_NPC_Name_zhouboyuan_Sce",
-    Loader = function()
-      return {
+        UI_NPC_Name_awan_Sce = {ContentJP = "アエン"},
         UI_NPC_Name_awandeniang_Sce = {
           ContentJP = "エンのお母さん"
         },
@@ -77938,7 +78083,15 @@ local Data = {
         },
         UI_NPC_Name_wenbo_Sce = {
           ContentJP = "ブンハク"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_wenjingchuan_Sce",
+    MaxKey = "UI_Name_Memory_1202_1202019",
+    Loader = function()
+      return {
         UI_NPC_Name_wenjingchuan_Sce = {
           ContentJP = "ケイセン"
         },
@@ -78055,15 +78208,7 @@ local Data = {
         UI_NPC_Name_zhongxun_Sce = {ContentJP = "ウー"},
         UI_NPC_Name_zhouboyuan_Sce = {
           ContentJP = "ハクユエン"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_zhouxiaotang_Sce",
-    MaxKey = "UI_Name_Walnut_151335",
-    Loader = function()
-      return {
+        },
         UI_NPC_Name_zhouxiaotang_Sce = {
           ContentJP = "ギョウトウ"
         },
@@ -78432,7 +78577,15 @@ local Data = {
         },
         UI_Name_Memory_1202_1202019 = {
           ContentJP = "運命交わる"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Memory_1202_1202020",
+    MaxKey = "UI_Name_Walnut_2021",
+    Loader = function()
+      return {
         UI_Name_Memory_1202_1202020 = {
           ContentJP = "彼女の笑顔"
         },
@@ -78573,15 +78726,7 @@ local Data = {
         },
         UI_Name_Walnut_151335 = {
           ContentJP = "密書：グリフォンの烈風・燈心"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Walnut_151336",
-    MaxKey = "UI_Name_Walnut_2070",
-    Loader = function()
-      return {
+        },
         UI_Name_Walnut_151336 = {
           ContentJP = "密書：グリフォンの天光・燈心"
         },
@@ -79034,7 +79179,15 @@ local Data = {
         },
         UI_Name_Walnut_2021 = {
           ContentJP = "密書：サイレントソウアー"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Walnut_2022",
+    MaxKey = "UI_Npc_Name_240069",
+    Loader = function()
+      return {
         UI_Name_Walnut_2022 = {
           ContentJP = "密書：溶骨ノ牙"
         },
@@ -79181,15 +79334,7 @@ local Data = {
         },
         UI_Name_Walnut_2070 = {
           ContentJP = "密書：鉄火砲"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_NeedApproval",
-    MaxKey = "UI_Npc_Name_250044",
-    Loader = function()
-      return {
+        },
         UI_NeedApproval = {
           ContentJP = "審査あり"
         },
@@ -79574,7 +79719,15 @@ local Data = {
         },
         UI_Npc_Name_240069 = {
           ContentJP = "落胆の声"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_240070",
+    MaxKey = "UI_Npc_Name_EnlikeVoice",
+    Loader = function()
+      return {
         UI_Npc_Name_240070 = {
           ContentJP = "ムユウセイ"
         },
@@ -79683,15 +79836,7 @@ local Data = {
         },
         UI_Npc_Name_250044 = {
           ContentJP = "失望した青年"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_250045",
-    MaxKey = "UI_Npc_Name_GoldMiner",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_250045 = {
           ContentJP = "あざ笑う女性"
         },
@@ -80066,7 +80211,15 @@ local Data = {
         },
         UI_Npc_Name_EnlikeVoice = {
           ContentJP = "ヘンリックの声"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_Eve",
+    MaxKey = "UI_Npc_Name_SuspiciousMan",
+    Loader = function()
+      return {
         UI_Npc_Name_Eve = {ContentJP = "イブ"},
         UI_Npc_Name_Ex01Temp = {
           ContentJP = "仮設トロリー機関（話しかけないで）"
@@ -80211,15 +80364,7 @@ local Data = {
         },
         UI_Npc_Name_GoldMiner = {
           ContentJP = "熱心な鉱山労働者"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Gongzuo",
-    MaxKey = "UI_Npc_Name_WuyoushengA&B",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_Gongzuo = {
           ContentJP = "スタッフ"
         },
@@ -80610,7 +80755,15 @@ local Data = {
         },
         UI_Npc_Name_SuspiciousMan = {
           ContentJP = "怪しい青年"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_SuspiciousMan_1",
+    MaxKey = "UI_OPTION_Goto",
+    Loader = function()
+      return {
         UI_Npc_Name_SuspiciousMan_1 = {
           ContentJP = "怪しい男性"
         },
@@ -80741,15 +80894,7 @@ local Data = {
         },
         ["UI_Npc_Name_WuyoushengA&B"] = {
           ContentJP = "ムユウセイ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_WuyoushengCuoshi",
-    MaxKey = "UI_OPTION_MaterialFilter",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_WuyoushengCuoshi = {
           ContentJP = "ムユウセイ"
         },
@@ -81130,7 +81275,15 @@ local Data = {
         },
         UI_OPTION_Goto = {
           ContentJP = "移動する"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_OPTION_HUDSize",
+    MaxKey = "UI_Option_Dropdown_3",
+    Loader = function()
+      return {
         UI_OPTION_HUDSize = {
           ContentJP = "グローバルUIスケーリングサイズ"
         },
@@ -81265,15 +81418,7 @@ local Data = {
         UI_OPTION_MFSR = {ContentJP = "Mobile FSR"},
         UI_OPTION_MaterialFilter = {
           ContentJP = "テクスチャフィルタリング"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_OPTION_MaterialQuality",
-    MaxKey = "UI_PRICE_NAME",
-    Loader = function()
-      return {
+        },
         UI_OPTION_MaterialQuality = {
           ContentJP = "テクスチャ品質"
         },
@@ -81634,7 +81779,15 @@ local Data = {
         UI_Option_Dropdown_29 = {ContentJP = "超高X16"},
         UI_Option_Dropdown_3 = {
           ContentJP = "21:9 画面"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Option_Dropdown_30",
+    MaxKey = "UI_PetEntry_Title15",
+    Loader = function()
+      return {
         UI_Option_Dropdown_30 = {
           ContentJP = "すべて非表示"
         },
@@ -81755,15 +81908,7 @@ local Data = {
         UI_PATCH_VERTIFYASSETS = {
           ContentJP = "リソースをチェック中"
         },
-        UI_PRICE_NAME = {ContentJP = "価格"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Pack",
-    MaxKey = "UI_PhotoEvent_Goto",
-    Loader = function()
-      return {
+        UI_PRICE_NAME = {ContentJP = "価格"},
         UI_Pack = {ContentJP = "パック"},
         UI_Pan_Push = {ContentJP = "移動"},
         UI_Pan_Survey = {ContentJP = "追跡"},
@@ -82140,7 +82285,15 @@ local Data = {
         UI_PetEntry_Title12 = {ContentJP = "頑健"},
         UI_PetEntry_Title13 = {ContentJP = "臆病"},
         UI_PetEntry_Title14 = {ContentJP = "鋭敏"},
-        UI_PetEntry_Title15 = {ContentJP = "博識"},
+        UI_PetEntry_Title15 = {ContentJP = "博識"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_PetEntry_Title16",
+    MaxKey = "UI_PlayerHead_Name_30033",
+    Loader = function()
+      return {
         UI_PetEntry_Title16 = {ContentJP = "器用"},
         UI_PetEntry_Title17 = {
           ContentJP = "のんびり"
@@ -82257,15 +82410,7 @@ local Data = {
         },
         UI_PhotoEvent_Goto = {
           ContentJP = "撮影に向かう"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PhotoEvent_Progress",
-    MaxKey = "UI_PlayerHead_Name_30082",
-    Loader = function()
-      return {
+        },
         UI_PhotoEvent_Progress = {
           ContentJP = "撮影進捗"
         },
@@ -82433,7 +82578,7 @@ local Data = {
           ContentJP = "フォルスのアイコンに変更できる。"
         },
         UI_PlayerHead_Des_10034 = {
-          ContentJP = "アイコンをカーチャの姿に変更できる。"
+          ContentJP = "アイコンをカーチャに変更できる。"
         },
         UI_PlayerHead_Des_10035 = {
           ContentJP = "リズム・焔を纏う者のアイコンに変更可能。"
@@ -82696,7 +82841,15 @@ local Data = {
         },
         UI_PlayerHead_Name_30033 = {
           ContentJP = "アイコン：ピカピカ‐モフボン"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PlayerHead_Name_30034",
+    MaxKey = "UI_Prop_ExploreItem",
+    Loader = function()
+      return {
         UI_PlayerHead_Name_30034 = {
           ContentJP = "アイコン：ミラクル‐ユカリウマ"
         },
@@ -82843,15 +82996,7 @@ local Data = {
         },
         UI_PlayerHead_Name_30082 = {
           ContentJP = "シビル・戦友"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PlayerHead_Name_30083",
-    MaxKey = "UI_QuitGuild",
-    Loader = function()
-      return {
+        },
         UI_PlayerHead_Name_30083 = {
           ContentJP = "イェール・戦闘不能"
         },
@@ -83199,17 +83344,21 @@ local Data = {
         UI_PleaseInput_2 = {
           ContentJP = "協会名または協会IDを入力してください"
         },
+        UI_PopUpTitle_NestBoss_NoKeys = {ContentJP = "鍵不足"},
         UI_PopUpTitle_TempBag_Full = {
           ContentJP = "重要なお知らせ"
         },
         UI_PopUp_ExtraExcelWeapon_ResourceConsume = {
           ContentJP = "以下の素材を消費して、<H>%s</>の追加熟練武器「<H>%s</>」をアンロックしますか？"
         },
+        UI_PopUp_NestBoss_NoKeys = {
+          ContentJP = "所持している鍵が不足しています。このまま挑戦をクリアしても報酬を獲得できません。それでも続けますか？"
+        },
         UI_PopUp_TempBag_Full = {
-          ContentJP = "臨時バックパックに未受取のアイテムがあるため、今回の挑戦では同種の報酬を獲得できません！"
+          ContentJP = "臨時バッグ内のアイテムを先に整理してください。整理しない場合、今回の挑戦では同種の報酬を獲得できません！"
         },
         UI_PopUp_TempBag_Full_Popup = {
-          ContentJP = " <Highlight>臨時バックパックに未受取のアイテムがあるため、今回の挑戦では同種の報酬を獲得できません！</>"
+          ContentJP = "<Highlight>今回の挑戦では一部の報酬を獲得できません！臨時バッグ内の未受取アイテムを先に整理してください</>"
         },
         UI_PopupPack_Bubble = {
           ContentJP = "期間限定ギフトボックスの期限がまもなく切れます"
@@ -83278,7 +83427,15 @@ local Data = {
         },
         UI_Prop_ExploreItem = {
           ContentJP = "探索アイテム"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Prop_Notenough",
+    MaxKey = "UI_RegionMap_MarkedNum",
+    Loader = function()
+      return {
         UI_Prop_Notenough = {
           ContentJP = "素材が不足しています"
         },
@@ -83429,15 +83586,7 @@ local Data = {
         },
         UI_QuitGuild = {
           ContentJP = "協会を脱退"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_QuitGuildCooldown",
-    MaxKey = "UI_ResetLangNow",
-    Loader = function()
-      return {
+        },
         UI_QuitGuildCooldown = {
           ContentJP = "前回の協会脱退から%s時間経っていないため、しばらくしてからお試しください"
         },
@@ -83824,7 +83973,15 @@ local Data = {
         UI_RegionMap_Mark = {ContentJP = "マーク"},
         UI_RegionMap_MarkedNum = {
           ContentJP = "マーク済み："
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_RegionMap_MaxMark",
+    MaxKey = "UI_Rift_UnlockNextAreaProgress",
+    Loader = function()
+      return {
         UI_RegionMap_MaxMark = {
           ContentJP = "マーク数が上限に達しました"
         },
@@ -83969,15 +84126,7 @@ local Data = {
         },
         UI_ResetLangNow = {
           ContentJP = "今すぐ切り替える"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ResetRemaining",
-    MaxKey = "UI_Rouge_Event_ReviewESC",
-    Loader = function()
-      return {
+        },
         UI_ResetRemaining = {
           ContentJP = "更新時間"
         },
@@ -84215,7 +84364,7 @@ local Data = {
           ContentJP = "現在操作中のキャラクターは%sグループです"
         },
         UI_Rift_MaterialRiftDesc = {
-          ContentJP = "迷境を一層ずつ探索し、追加のチャレンジを達成して、より多くの育成素材を獲得しよう。"
+          ContentJP = "迷境を1階層ずつ探索し、クリアして育成素材を獲得しよう。さらに、高難易度を解放できる。探索中に追加チャレンジを達成すると、より多くの素材報酬を獲得でき、効率よく強化できる。"
         },
         UI_Rift_MaterialRiftName = {
           ContentJP = "豊穣の迷境"
@@ -84249,11 +84398,14 @@ local Data = {
         UI_Rift_RankRewardMailTip = {
           ContentJP = "報酬はメールで配布されます"
         },
+        UI_Rift_RankRewardPeriodEnded = {
+          ContentJP = "今回の開催は終了しました"
+        },
         UI_Rift_RankRewardPreviewDesc = {
-          ContentJP = "総合ランキング上位%s名／キャラクターAグループ上位%s名が獲得"
+          ContentJP = "総合ランキングで%s位以内、またはいずれかのキャラクター別ランキングで%s位以内に入賞すると、期間限定のアイコンフレームを獲得できます。\n"
         },
         UI_Rift_RankRiftDesc = {
-          ContentJP = "制限時間内に強敵に挑み、より高い階層を目指して、シーズンランキングを競おう。"
+          ContentJP = "戦力を高めて強敵に挑み、スコアを更新しながら、シーズンランキングで栄光を競おう。栄光の迷境にはクリア報酬はなく、ランキングの集計期間終了時に期間限定の栄誉報酬が配布される。"
         },
         UI_Rift_RankRiftName = {
           ContentJP = "栄光の迷境"
@@ -84397,7 +84549,15 @@ local Data = {
         },
         UI_Rift_UnlockNextAreaProgress = {
           ContentJP = "次のエリアの解放進捗%s"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_RoleAdjustedSuccessfully",
+    MaxKey = "UI_SPECIALPOP_COMMON_CONTENT_1",
+    Loader = function()
+      return {
         UI_RoleAdjustedSuccessfully = {
           ContentJP = "役職変更に成功しました"
         },
@@ -84533,15 +84693,7 @@ local Data = {
         UI_Rouge_ESC_HalfwayOut = {
           ContentJP = "一時離脱"
         },
-        UI_Rouge_Event_ReviewESC = {ContentJP = "戻る"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Rouge_Shop_MainTab",
-    MaxKey = "UI_STAT_Sigil_Weapon_Config",
-    Loader = function()
-      return {
+        UI_Rouge_Event_ReviewESC = {ContentJP = "戻る"},
         UI_Rouge_Shop_MainTab = {
           ContentJP = "謎の行商人"
         },
@@ -84901,7 +85053,15 @@ local Data = {
         },
         UI_SPECIALPOP_COMMON_CONTENT_1 = {
           ContentJP = "スキップモード"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SPECIALPOP_COMMON_CONTENT_2",
+    MaxKey = "UI_SeasonBag_Temporary",
+    Loader = function()
+      return {
         UI_SPECIALPOP_COMMON_CONTENT_2 = {
           ContentJP = "通常モード"
         },
@@ -85041,15 +85201,7 @@ local Data = {
         },
         UI_STAT_Sigil_Weapon_Config = {
           ContentJP = "戦友の武器設定"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_STAT_Time",
-    MaxKey = "UI_Season_Talent_Title",
-    Loader = function()
-      return {
+        },
         UI_STAT_Time = {
           ContentJP = "戦闘時間"
         },
@@ -85275,6 +85427,9 @@ local Data = {
         UI_SeasonBag_Craft = {
           ContentJP = "装備改造"
         },
+        UI_SeasonBag_CraftToast_FeatureUnavailable = {
+          ContentJP = "装備改造の設定に誤りがあります"
+        },
         UI_SeasonBag_CraftToast_Limit_PunchAdd = {
           ContentJP = "この装備のソケット数は上限に達しています"
         },
@@ -85285,7 +85440,7 @@ local Data = {
           ContentJP = "装着可能なソケットがありません"
         },
         UI_SeasonBag_CraftToast_NotEquip_CannotRecycle = {
-          ContentJP = "装備以外のアイテムは回収できません"
+          ContentJP = "このアイテムは回収できません"
         },
         UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown = {
           ContentJP = "旧昇華装備は分解できません"
@@ -85410,9 +85565,17 @@ local Data = {
         },
         UI_SeasonBag_Temporary = {
           ContentJP = "臨時バックパック"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SeasonBag_Tip_BagFull",
+    MaxKey = "UI_SkillTree_NeedLevel",
+    Loader = function()
+      return {
         UI_SeasonBag_Tip_BagFull = {
-          ContentJP = "バックパックがいっぱいです"
+          ContentJP = "パックがいっぱいです"
         },
         UI_SeasonBag_Tip_Busy = {
           ContentJP = "処理中です。しばらくお待ちください"
@@ -85566,16 +85729,8 @@ local Data = {
           ContentJP = "第%s段階"
         },
         UI_Season_Talent_Title = {
-          ContentJP = "天賦を昇華"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SecPwd_ConfirmSetButton",
-    MaxKey = "UI_SkinPreview_Accessory_Waist",
-    Loader = function()
-      return {
+          ContentJP = "昇華天賦"
+        },
         UI_SecPwd_ConfirmSetButton = {
           ContentJP = "有効化する"
         },
@@ -85952,7 +86107,15 @@ local Data = {
         UI_SkillTree_Attr_Add = {ContentJP = "アップ"},
         UI_SkillTree_NeedLevel = {
           ContentJP = "キャラクターをLv.%dまで育成する必要があります"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SkillTree_NeedSkill",
+    MaxKey = "UI_Skin_Name_5401",
+    Loader = function()
+      return {
         UI_SkillTree_NeedSkill = {
           ContentJP = "キャラの<H>%s</>スキルを%dにアップする必要があります"
         },
@@ -86089,15 +86252,7 @@ local Data = {
         },
         UI_SkinPreview_Accessory_Waist = {
           ContentJP = "ウエスト"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SkinPreview_Accessory_Weapon",
-    MaxKey = "UI_SoloTreasure_EventProgress",
-    Loader = function()
-      return {
+        },
         UI_SkinPreview_Accessory_Weapon = {ContentJP = "武器"},
         UI_SkinPreview_CharNotOwned = {
           ContentJP = "未所持キャラクター"
@@ -86530,7 +86685,15 @@ local Data = {
         },
         UI_Skin_Name_5401 = {
           ContentJP = "ダフネのコスチューム"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Skin_NoChar",
+    MaxKey = "UI_SwitchedToGuildChannel",
+    Loader = function()
+      return {
         UI_Skin_NoChar = {
           ContentJP = "キャラクターを所持していません"
         },
@@ -86681,15 +86844,7 @@ local Data = {
         },
         UI_SoloTreasure_EventProgress = {
           ContentJP = "進行状況"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SoloTreasure_EventShop",
-    MaxKey = "UI_TELEPORTPOINT_NAME_102102_2",
-    Loader = function()
-      return {
+        },
         UI_SoloTreasure_EventShop = {
           ContentJP = "文武得点報酬"
         },
@@ -87086,7 +87241,15 @@ local Data = {
         },
         UI_SwitchedToGuildChannel = {
           ContentJP = "[%s]の駐屯地チャンネルに切り替えました"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_System_Tutorial",
+    MaxKey = "UI_TEMPLE_DES_80101",
+    Loader = function()
+      return {
         UI_System_Tutorial = {
           ContentJP = "ゲームシステム"
         },
@@ -87231,15 +87394,7 @@ local Data = {
         },
         UI_TELEPORTPOINT_NAME_102102_2 = {
           ContentJP = "ロンザ要塞‐模擬戦場"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TELEPORTPOINT_NAME_102102_3",
-    MaxKey = "UI_TEMPLE_DES_81501",
-    Loader = function()
-      return {
+        },
         UI_TELEPORTPOINT_NAME_102102_3 = {
           ContentJP = "ロンザ要塞‐中央制御室"
         },
@@ -87648,7 +87803,15 @@ local Data = {
         },
         UI_TEMPLE_DES_80101 = {
           ContentJP = "移動プラットフォームの規則を観察し、ルートを計画しよう"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_DES_80102",
+    MaxKey = "UI_Team_YouBeKicked",
+    Loader = function()
+      return {
         UI_TEMPLE_DES_80102 = {
           ContentJP = "移動プラットフォームの規則を観察し、ルートを計画しよう。"
         },
@@ -87807,15 +87970,7 @@ local Data = {
         },
         UI_TEMPLE_DES_81501 = {
           ContentJP = "回転トラップと同じ模様を持つ落下トラップは、最下段で自動的に消滅する。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TEMPLE_DES_81502",
-    MaxKey = "UI_Theater_PremiumReward",
-    Loader = function()
-      return {
+        },
         UI_TEMPLE_DES_81502 = {
           ContentJP = "回転トラップと同じ模様を持つ落下トラップは、最下段で自動的に消滅する。"
         },
@@ -88224,7 +88379,15 @@ local Data = {
         },
         UI_Team_YouBeKicked = {
           ContentJP = "チームから外されました"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Team_YouBecomeLeader",
+    MaxKey = "UI_Unlock_Des_RiftLayers_26",
+    Loader = function()
+      return {
         UI_Team_YouBecomeLeader = {
           ContentJP = "あなたはチームリーダーになりました"
         },
@@ -88369,15 +88532,7 @@ local Data = {
         },
         UI_Theater_PremiumReward = {
           ContentJP = "上級報酬"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Theater_Round",
-    MaxKey = "UI_Voucher_Unavailable",
-    Loader = function()
-      return {
+        },
         UI_Theater_Round = {
           ContentJP = "今日第%sラウンド"
         },
@@ -88733,7 +88888,7 @@ local Data = {
           ContentJP = "前提の難易度をクリアすると解放"
         },
         UI_Unlock_Des_NestBoss = {
-          ContentJP = "難易度ノーマルⅠを解放すると、悪夢の迷境が解放される"
+          ContentJP = "螺旋の迷境30階層をクリアすると悪夢の迷境が解放される"
         },
         UI_Unlock_Des_RiftLayers_1 = {
           ContentJP = "いずれかの螺旋の迷境の5層をクリア"
@@ -88775,16 +88930,24 @@ local Data = {
           ContentJP = "いずれかの螺旋の迷境の115層をクリア"
         },
         UI_Unlock_Des_RiftLayers_24 = {
-          ContentJP = "いずれかの螺旋の迷境の120層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の104層をクリア"
         },
         UI_Unlock_Des_RiftLayers_25 = {
           ContentJP = "いずれかの螺旋の迷境の125層をクリア"
         },
         UI_Unlock_Des_RiftLayers_26 = {
-          ContentJP = "いずれかの螺旋の迷境の130層をクリア"
-        },
+          ContentJP = "いずれかの螺旋の迷境の108層をクリア"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Unlock_Des_RiftLayers_28",
+    MaxKey = "UI_WEAPON_NAME_10699",
+    Loader = function()
+      return {
         UI_Unlock_Des_RiftLayers_28 = {
-          ContentJP = "いずれかの螺旋の迷境の140層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の112層をクリア"
         },
         UI_Unlock_Des_RiftLayers_29 = {
           ContentJP = "いずれかの螺旋の迷境の145層をクリア"
@@ -88793,31 +88956,31 @@ local Data = {
           ContentJP = "いずれかの螺旋の迷境の15層をクリア"
         },
         UI_Unlock_Des_RiftLayers_30 = {
-          ContentJP = "いずれかの螺旋の迷境の150層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の116層をクリア"
         },
         UI_Unlock_Des_RiftLayers_31 = {
           ContentJP = "いずれかの螺旋の迷境の155層をクリア"
         },
         UI_Unlock_Des_RiftLayers_32 = {
-          ContentJP = "いずれかの螺旋の迷境の160層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の120層をクリア"
         },
         UI_Unlock_Des_RiftLayers_34 = {
-          ContentJP = "いずれかの螺旋の迷境の170層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の124層をクリア"
         },
         UI_Unlock_Des_RiftLayers_35 = {
           ContentJP = "いずれかの螺旋の迷境の175層をクリア"
         },
         UI_Unlock_Des_RiftLayers_36 = {
-          ContentJP = "いずれかの螺旋の迷境の180層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の128層をクリア"
         },
         UI_Unlock_Des_RiftLayers_38 = {
-          ContentJP = "いずれかの螺旋の迷境の190層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の132層をクリア"
         },
         UI_Unlock_Des_RiftLayers_4 = {
           ContentJP = "いずれかの螺旋の迷境の20層をクリア"
         },
         UI_Unlock_Des_RiftLayers_40 = {
-          ContentJP = "いずれかの螺旋の迷境の200層をクリア"
+          ContentJP = "いずれかの螺旋の迷境の136層をクリア"
         },
         UI_Unlock_Des_RiftLayers_5 = {
           ContentJP = "いずれかの螺旋の迷境の25層をクリア"
@@ -88925,15 +89088,7 @@ local Data = {
         },
         UI_Voucher_Unavailable = {
           ContentJP = "使用可能な割引券はありません"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WALNUTDUNGEON_REFRESH_TOAST",
-    MaxKey = "UI_WEAPON_NAME_310101",
-    Loader = function()
-      return {
+        },
         UI_WALNUTDUNGEON_REFRESH_TOAST = {
           ContentJP = "依頼が更新されました。いったん依頼を終了してから再挑戦してください"
         },
@@ -89366,7 +89521,15 @@ local Data = {
         },
         UI_WEAPON_NAME_10699 = {
           ContentJP = "限界無明"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_110101",
+    MaxKey = "UI_WeaponAccessory_Name_10019",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_110101 = {ContentJP = "ユミル"},
         UI_WEAPON_NAME_150101 = {
           ContentJP = "サマエル"
@@ -89507,15 +89670,7 @@ local Data = {
         },
         UI_WEAPON_NAME_310101 = {
           ContentJP = "ヘンゼル&グレーテル"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_NAME_530101",
-    MaxKey = "UI_WeaponCardLevel_Popup_Normal",
-    Loader = function()
-      return {
+        },
         UI_WEAPON_NAME_530101 = {
           ContentJP = "イカルス"
         },
@@ -89795,7 +89950,7 @@ local Data = {
           ContentJP = "キャラクターのレベルが不足しています"
         },
         UI_Warning_TempBag_Full = {
-          ContentJP = "今回の挑戦では同種の報酬を獲得できません！"
+          ContentJP = "今回の挑戦では一部の報酬を獲得できません！"
         },
         UI_Watch_Quit_Alert = {
           ContentJP = "終了後、収集済みの情報は記録されません"
@@ -89934,7 +90089,15 @@ local Data = {
         },
         UI_WeaponAccessory_Name_10019 = {
           ContentJP = "ひょこちゃん‐キャラメル"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponAccessory_Name_10020",
+    MaxKey = "UI_WeaponStrength_Tab",
+    Loader = function()
+      return {
         UI_WeaponAccessory_Name_10020 = {
           ContentJP = "ひょこちゃん‐インディゴ"
         },
@@ -90091,15 +90254,7 @@ local Data = {
         },
         UI_WeaponCardLevel_Popup_Normal = {
           ContentJP = "選択された製錬素材を消費して製錬を行いますか？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeaponCardLevel_Popup_Overflow",
-    MaxKey = "UI_Wiki_Entrance",
-    Loader = function()
-      return {
+        },
         UI_WeaponCardLevel_Popup_Overflow = {
           ContentJP = "製錬レベルが上限より %s 超過します。消費した武器は返却されません。溶錬を続けますか？"
         },
@@ -90530,7 +90685,15 @@ local Data = {
           ContentJP = "製錬素材がありません"
         },
         UI_WeaponStrength_Strengthen = {ContentJP = "製錬"},
-        UI_WeaponStrength_Tab = {ContentJP = "製錬"},
+        UI_WeaponStrength_Tab = {ContentJP = "製錬"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponStrength_UpGrade",
+    MaxKey = "VoiceDes035",
+    Loader = function()
+      return {
         UI_WeaponStrength_UpGrade = {
           ContentJP = "製錬成功"
         },
@@ -90679,15 +90842,7 @@ local Data = {
         },
         UI_Wiki_Entrance = {
           ContentJP = "「アトラシア事典」"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Wiki_EntryUnlock",
-    MaxKey = "VoiceDes088",
-    Loader = function()
-      return {
+        },
         UI_Wiki_EntryUnlock = {
           ContentJP = "新用語解放"
         },
@@ -91044,7 +91199,15 @@ local Data = {
         VoiceDes032 = {ContentJP = "その2"},
         VoiceDes033 = {ContentJP = "その3"},
         VoiceDes034 = {ContentJP = "その4"},
-        VoiceDes035 = {ContentJP = "その5"},
+        VoiceDes035 = {ContentJP = "その5"}
+      }
+    end
+  },
+  {
+    MinKey = "VoiceDes036",
+    MaxKey = "WeaponVerify_LevelBuff04",
+    Loader = function()
+      return {
         VoiceDes036 = {ContentJP = "その6"},
         VoiceDes037 = {ContentJP = "その7"},
         VoiceDes038 = {ContentJP = "その8"},
@@ -91181,15 +91344,7 @@ local Data = {
         },
         VoiceDes088 = {
           ContentJP = "休憩とは"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "VoiceDes089",
-    MaxKey = "WikiText_20101305",
-    Loader = function()
-      return {
+        },
         VoiceDes089 = {
           ContentJP = "何をしているの？"
         },
@@ -91588,7 +91743,15 @@ local Data = {
         },
         WeaponVerify_LevelBuff04 = {
           ContentJP = "<H>敵の最大シールド値が大幅に増加</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WeaponVerify_LevelBuff05",
+    MaxKey = "WikiText_30400901",
+    Loader = function()
+      return {
         WeaponVerify_LevelBuff05 = {
           ContentJP = "<H>敵の最大HPが大幅に増加し、体勢がとても削れにくくなる。</>"
         },
@@ -91745,15 +91908,7 @@ local Data = {
         },
         WikiText_20101305 = {
           ContentJP = "数ヶ月前、アヴァールはアルカノ山に迷い込み、薬物の影響で数日間、「悪魔」アモンとして振る舞っていた。\nやがて正気を取り戻した彼は、触媒の秘密を突き止め、アルカノ山から脱出した。\nロンザ要塞の戦いで死の間際、彼はその秘密を{nickname2}に託した。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_20101401",
-    MaxKey = "WikiText_40500601",
-    Loader = function()
-      return {
+        },
         WikiText_20101401 = {
           ContentJP = "アンソニー・フルヴィス――ヒュペリア第十三軍団の大佐にして、「ロンザ特別作戦」の総司令官。\nヒュペリアの貴族家系に生まれ、元老院の爵位を足掛かりに軍団上層部へと登りつめた人物。しかし、実戦経験や指揮能力には乏しく、傲慢かつ自己中心的な性格で、作戦においてもしばしば部下の安否を顧みない無謀な判断を下す。"
         },
@@ -92194,7 +92349,15 @@ local Data = {
         },
         WikiText_30400901 = {
           ContentJP = "太古より伝わる幾つかの術式の一つ。魂の契（たましのちぎり）を結んだ契約者同士は、生命と力を共有することができる。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_40100101",
+    MaxKey = "voice_ch_char_Aote_vo_idle",
+    Loader = function()
+      return {
         WikiText_40100101 = {
           ContentJP = "パーガトリー島の山中に残る、古代エリュシオンの神殿の跡。およそ千年前に建立され、「満月と運命の女神」の彫像が祀られていた。\n千年前、「大移住」とともに起こった偶像破壊の波により、この神殿は一部損壊を受けた。以来、修復されることなく、いまもなお朽ちかけた姿のまま静かに佇んでいる。"
         },
@@ -92353,15 +92516,7 @@ local Data = {
         },
         WikiText_40500601 = {
           ContentJP = "アイスレイク城に伝わる伝統祭事で、その起源はヒュペリア建国初期にまでさかのぼるとされている。現在のアイスレイク城では、祭りの夜になると人々は仮面をつけ、衣装に身を包み、無数の灯火が輝くガレア劇場に集い、舞台を観賞し、夜明けまで歌い踊って楽しむ。\n厳格な秩序が支配するこの都市において、この日は唯一、身分や種族を忘れ、誰もが心のままに自分を解き放てる時間。だからこそ――都市の気風とは相容れぬこの銀燭祭りが、今なお受け継がれているのかもしれない。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_40500701",
-    MaxKey = "voice_ch_char_Baiheng_vo_topic_02_2",
-    Loader = function()
-      return {
+        },
         WikiText_40500701 = {
           ContentJP = "華胥で対外交易に従事する商人の総称。星織人（ほしおりびと）の当初の理想は、星座のように大陸に点在する孤立した地点をつなぎ合わせることにあり、名の由来となった。\n 星織人は遠洋航海と対外交易に長け、星宿を読んで方角を定める秘伝を掌握し、最も苛烈な航海も成し遂げれる。アトラシア大陸の最も辺鄙な隅々にも彼らの足跡がある。"
         },
@@ -92800,7 +92955,15 @@ local Data = {
         },
         voice_ch_char_Aote_vo_idle = {
           ContentJP = "今のこの安心感も悪くない。何年も経ってやっと、ここに少しだけ居場所を感じられた。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Aote_vo_lvup",
+    MaxKey = "voice_ch_char_Eve_vo_victory",
+    Loader = function()
+      return {
         voice_ch_char_Aote_vo_lvup = {
           ContentJP = "あんまり気にしないでくれよ、照れる……いや、何でもねえよ。"
         },
@@ -92959,15 +93122,7 @@ local Data = {
         },
         voice_ch_char_Baiheng_vo_topic_02_2 = {
           ContentJP = "おっしゃる通り、私は……かつて重い病を患い、生死の境をさまよったことがございます。もし再びあの試練を迎えることになったとして、果たして同じ選択を貫けるのか――正直、自信はありません。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Baiheng_vo_topic_03_1",
-    MaxKey = "voice_ch_char_Feina_vo_companio_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Baiheng_vo_topic_03_1 = {
           ContentJP = "病を癒し、命を救う場所でございます。"
         },
@@ -93408,7 +93563,15 @@ local Data = {
         },
         voice_ch_char_Eve_vo_victory = {
           ContentJP = "えへへ、言ったでしょ。わたしこそ、ワンダーランド一の兵だっ！！"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Eve_vo_welcome",
+    MaxKey = "voice_ch_char_Heitao_vo_topic_04_1",
+    Loader = function()
+      return {
         voice_ch_char_Eve_vo_welcome = {
           ContentJP = "ひぅ～♪今日は何をするのかなぁ？また依頼をいっぱい受けて、どばーっと片づけちゃう感じ？"
         },
@@ -93565,15 +93728,7 @@ local Data = {
         },
         voice_ch_char_Feina_vo_companio_01 = {
           ContentJP = "約束して。もう絶対に、絶対に絶対に……悪い呪い師がたくさんいる危険な場所には行かないで。いい？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Feina_vo_companio_02",
-    MaxKey = "voice_ch_char_Kajia_vo_topic_04_4",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Feina_vo_companio_02 = {
           ContentJP = "それは……何？ハムスターのお姉さんが飼っている妖精？不思議……きっとお姉さんを乗せて、どんなお城の壁でも飛び越えてしまうのね？"
         },
@@ -94014,7 +94169,15 @@ local Data = {
         },
         voice_ch_char_Heitao_vo_topic_04_1 = {
           ContentJP = "どう言えばいいかな。鋼鉄の城……いいえ、牢獄というべき場所ね。小さい頃、私は軍団で過ごしていた。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Heitao_vo_topic_04_2",
+    MaxKey = "voice_ch_char_Linen_vo_victory",
+    Loader = function()
+      return {
         voice_ch_char_Heitao_vo_topic_04_2 = {
           ContentJP = "ある人が私を連れ出してくれて、一緒にパーガトリー島に来た。それとあなたも。ただ……彼女については、これ以上は話せない……ごめんなさい。言わないって彼女と約束したから。"
         },
@@ -94173,15 +94336,7 @@ local Data = {
         },
         voice_ch_char_Kajia_vo_topic_04_4 = {
           ContentJP = "別に。なんであんたが謝るの？あんたのせいじゃないでしょ。あのババアは、自分が信じたものに裏切られただけ。技術で世界は変えられる、人の善意は悪意に勝てる……ねぇ、馬鹿みたいだと思わない？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Kajia_vo_topic_04_5",
-    MaxKey = "voice_ch_char_Maer_vo_companio_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Kajia_vo_topic_04_5 = {
           ContentJP = "私？そうねぇ……派手に一発吹き飛ばせば、面倒なことってだいたい単純になる。そこだけは信じてる♪"
         },
@@ -94622,7 +94777,15 @@ local Data = {
         },
         voice_ch_char_Linen_vo_victory = {
           ContentJP = "この程度かよ？三流のザコが。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Linen_vo_welcome",
+    MaxKey = "voice_ch_char_Saiqi_vo_battleidle",
+    Loader = function()
+      return {
         voice_ch_char_Linen_vo_welcome = {
           ContentJP = "用があるならサッサと言え。ないなら任務に向かうが。"
         },
@@ -94781,15 +94944,7 @@ local Data = {
         },
         voice_ch_char_Maer_vo_companio_01 = {
           ContentJP = "この生地、この紋章、この革！ヒルダお姉さま、もしやあなたはマジの神様なのでしょうか！？このような「イケナイモノ」を「適切に処理」するご用向きの際は、ぜひとも私をお呼びくださいませ！安心安全きれいさっぱり処理することをお約束しますので！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Maer_vo_companio_02",
-    MaxKey = "voice_ch_char_Shuimu_vo_be_hit_heavy_r01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Maer_vo_companio_02 = {
           ContentJP = "フィーナちゃん、おひさ～！んっ？『雪ネコ冒険者と茶トラ探偵』の続きを聞きたいって？オーケー、椅子を持ってくるから待ってて！座ってゆっくりとお話して進ぜよう！"
         },
@@ -95230,7 +95385,15 @@ local Data = {
         },
         voice_ch_char_Saiqi_vo_battleidle = {
           ContentJP = "この旅が終わらないことを願って……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Saiqi_vo_battlestart",
+    MaxKey = "voice_ch_char_Suyi_vo_idle",
+    Loader = function()
+      return {
         voice_ch_char_Saiqi_vo_battlestart = {
           ContentJP = "楽しみ……！ あなたと肩を並べて戦えるなんて……！"
         },
@@ -95385,15 +95548,7 @@ local Data = {
         },
         voice_ch_char_Shuimu_vo_be_hit_heavy_r01 = {
           ContentJP = "酷いことしないで。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Shuimu_vo_be_hit_heavy_r02",
-    MaxKey = "voice_ch_char_Tuosi_vo_fail",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Shuimu_vo_be_hit_heavy_r02 = {
           ContentJP = "なんて冷たい人なの！"
         },
@@ -95832,7 +95987,15 @@ local Data = {
         },
         voice_ch_char_Suyi_vo_idle = {
           ContentJP = "あんた、一人で外に出るの……？ ほんとに、私がいなくても大丈夫なの？"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Suyi_vo_lvup",
+    MaxKey = "voice_ch_char_Yeer_vo_be_hit_heavy_r02",
+    Loader = function()
+      return {
         voice_ch_char_Suyi_vo_lvup = {
           ContentJP = "そう。私こそ、あんたと一緒に戦う最高のパートナーなんだから。"
         },
@@ -95991,15 +96154,7 @@ local Data = {
         },
         voice_ch_char_Tuosi_vo_fail = {
           ContentJP = "悲劇は勇者の苦痛である。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Tuosi_vo_gain",
-    MaxKey = "voice_ch_char_Yuming_vo_skill02_r03",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Tuosi_vo_gain = {
           ContentJP = "最も夜が深まる刻に会おう。この病に蝕まれた醜い顔が、君を怯えさせぬように。"
         },
@@ -96440,7 +96595,15 @@ local Data = {
         },
         voice_ch_char_Yeer_vo_be_hit_heavy_r02 = {
           ContentJP = "イェール：や、やめて！"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Yeer_vo_birthday",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Yeer_vo_birthday = {
           ContentJP = "イェール：お、お誕生日、おめでとうです！あ、あの……プレゼント、用意してました。最新モデルの「キュートちゃん」です。僕たちふたりが、一緒に戦う様子も描いたもので……\nイェール：でも、描くたびにオリバーが、消してしまうし……最後には……爆発しちゃって。だ、だから、今日は、もうひとつ作りますので！約束です！\nオリバー：恥の上塗りだってのイェール！死にかけの穢獣2匹かよってくらい、おめぇの美的センスはぶっ飛んでんだよ！俺の言うことをきけ、この天才が「爆弾の神」を描いてやる！おい、{nickname}！大芸術家ってのは何かを見せてやんよ！"
         },
@@ -96595,15 +96758,7 @@ local Data = {
         },
         voice_ch_char_Yuming_vo_skill02_r03 = {
           ContentJP = "白刃に我が身を託す。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Yuming_vo_topic_01_1",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Yuming_vo_topic_01_1 = {
           ContentJP = "……物売りの星織人に尋ねるか、本で調べた方がいい。俺に聞くよりもずっと早いと思うが。"
         },

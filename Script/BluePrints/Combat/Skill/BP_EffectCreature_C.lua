@@ -16,6 +16,14 @@ function BP_EffectCreature_C:Active()
   local IsLooping = self.SkeletalMesh.AnimationData and self.SkeletalMesh.AnimationData.bSavedLooping or false
   self.SkeletalMesh:Play(IsLooping)
   self:RefreshEffectAnimation()
+  self:ApplyNotScaledByParent()
+end
+
+function BP_EffectCreature_C:ApplyNotScaledByParent()
+  local EffectCreatureConfig = DataMgr.EffectCreature[self:GetRealEffectCreatureId()]
+  if EffectCreatureConfig and EffectCreatureConfig.NotScaledByParent then
+    self:SetActorScale3D(Const.OneVector)
+  end
 end
 
 function BP_EffectCreature_C:TriggerCharTinColor()

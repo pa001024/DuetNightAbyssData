@@ -97,6 +97,7 @@ end
 
 function M:Recoverui()
   PersonInfoController:SetMainPageUIHidden(false)
+  self.PersonInfoMainPage.MainPanel:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self.Com_Tab_M:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self.MainPageItem:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self:SetMainPageBlurVisible(true)

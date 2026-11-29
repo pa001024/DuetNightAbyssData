@@ -183,6 +183,7 @@ function M:InitKeySetting()
   self.RepeatKeyDownEvents[self.RightTriggerKey] = self.OnCameraScrollForwardKeyDown
   self.KeyDownEvents[self.GamePadHideUIKey] = self.OnHideUIKeyDown
   self.KeyDownEvents[self.MenuKey] = self.OnMenuKeyDown
+  self.KeyUpEvents[self.MenuKey] = self.OnMenuKeyUp
   self.KeyDownEvents[self.ViewKey] = self.OnClickDyeingPreview
   self.KeyDownEvents[self.LeftThumbstickKey] = self.OnLTKeyDown
   self.KeyDownEvents[self.GamePadConfirmKey] = self.OnConfirmKeyDown

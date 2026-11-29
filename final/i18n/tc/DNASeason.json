@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅸ」</>或以上難度的<H>雪國的野獸</>",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅷ」</>或以上難度的<H>雪國的野獸</>",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -746,7 +746,7 @@
       "tips": "·獲取升華裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 180,
       "unlockCondition": 29005,
-      "unlockText": "通關任意螺旋迷鏡80層"
+      "unlockText": "通關任意螺旋迷境80層"
     },
     {
       "id": 7,
@@ -756,7 +756,7 @@
       "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 200,
       "unlockCondition": 29006,
-      "unlockText": "通關任意螺旋迷鏡100層",
+      "unlockText": "通關任意螺旋迷境100層",
       "dropBonus": [
         {
           "id": 2,
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅱ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "通關任意螺旋迷鏡120層",
+      "unlockText": "通關任意螺旋迷境104層",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅲ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "通關任意螺旋迷鏡130層",
+      "unlockText": "通關任意螺旋迷境108層",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅳ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "通關任意螺旋迷鏡140層",
+      "unlockText": "通關任意螺旋迷境112層",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅴ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "富有挑戰的難度，推薦對升華裝備進行<Qua0>「精鍛」</>\n推薦開始升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "通關任意螺旋迷鏡150層",
+      "unlockText": "通關任意螺旋迷境116層",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅵ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "極其富有挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "通關任意螺旋迷鏡160層",
+      "unlockText": "通關任意螺旋迷境120層",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅶ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "極其富有挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "通關任意螺旋迷鏡170層",
+      "unlockText": "通關任意螺旋迷境124層",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅷ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "極其富有挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "通關任意螺旋迷鏡180層",
+      "unlockText": "通關任意螺旋迷境128層",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅸ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "幾乎無法挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦進一步升級升華天賦中的<Qua0>高級節點</>\n推薦擁有數件<Qua0>升華詞綴裝備</>後嘗試\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "通關任意螺旋迷鏡190層",
+      "unlockText": "通關任意螺旋迷境132層",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅹ",
-      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "完全無法挑戰的難度，推薦對升華裝備進行<Qua0>「淬鍊」、最終「精鍛」</>和<Qua0>「鑲嵌」</>\n推薦完整升級升華天賦中的<Qua0>高級節點</>\n推薦擁有數件<Qua0>升華詞綴裝備</>後嘗試\n·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "通關任意螺旋迷鏡200層",
+      "unlockText": "通關任意螺旋迷境136層",
       "dropBonus": [
         {
           "id": 2,

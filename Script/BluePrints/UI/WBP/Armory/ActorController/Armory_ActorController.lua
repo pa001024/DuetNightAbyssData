@@ -155,7 +155,9 @@ function M:OnHelperBecomeViewTarget(PC)
   self:HideWeaponActor("ActorController_ChangeViewTarget", false)
   self:HidePetActor("ActorController_ChangeViewTarget", false)
   if self.ViewActorType == self.ViewActorTypes.Player then
-    self:RecoverToPlayerActor()
+    if not self.bSkipPlayerRecoveryOnViewTarget then
+      self:RecoverToPlayerActor()
+    end
   elseif self.ViewActorType == self.ViewActorTypes.SingleWeapon then
     self:RecoverToSingleWeapon()
   else
@@ -197,12 +199,7 @@ function M:RecoverToPlayerActor()
   if self.CurrentPetInfo then
     self:ChangePetModel(self.CurrentPetInfo)
   end
-  if self.LastArmoryPlayerLoc then
-    self:SetPlayerLocation(self.LastArmoryPlayerLoc)
-  end
-  if self.LastArmoryPlayerRot then
-    self:SetPlayerRotation(self.LastArmoryPlayerRot)
-  end
+  self:RestorePreviewPlayerTransform()
   if self.LastWeaponInfo then
     self:ChangeWeaponModel(self.LastWeaponInfo, true, true)
     if self.LastWeaponAppearanceInfo then
@@ -217,6 +214,15 @@ function M:RecoverToPlayerActor()
   else
     self.bPlaySameMontage = true
     self:SetArmoryMontageTag(self.CurMontageTag, self.LastShowOrHideWeapon)
+  end
+end
+
+function M:RestorePreviewPlayerTransform()
+  if self.LastArmoryPlayerLoc then
+    self:SetPlayerLocation(self.LastArmoryPlayerLoc)
+  end
+  if self.LastArmoryPlayerRot then
+    self:SetPlayerRotation(self.LastArmoryPlayerRot)
   end
 end
 
@@ -271,6 +277,7 @@ end
 
 function M:OnHelperEndViewTarget(PC)
   UIManager(self.ViewUI):HideOrShowOtherUINpcActor(false, "ActorController_BecomeViewTarget", 0)
+  self:RestorePreviewEmoIdle()
   self.IsControlled = false
   self.LastCharModelInfo = self.CurrentCharInfo
   self.LastWeaponInfo = self.CurrentWeaponInfo
@@ -303,11 +310,15 @@ function M:OnHelperEndViewTarget(PC)
   end
 end
 
-function M:OnOpened(Duration)
+function M:OnOpened(Duration, bRequirePreviewScene)
+  local Player = UE4.UGameplayStatics.GetPlayerCharacter(self.ViewUI, 0)
+  if not Player then
+    return
+  end
   local GameInstance = UE4.UGameplayStatics.GetGameInstance(self.ViewUI)
   local UIManager = GameInstance:GetGameUIManager()
   if not IsValid(self.ArmoryHelper) then
-    self.ArmoryHelper = UIManager:CreateUIActorCameraHelper(UE4.UGameplayStatics.GetPlayerCharacter(self.ViewUI, 0))
+    self.ArmoryHelper = UIManager:CreateUIActorCameraHelper(Player)
   end
   if IsValid(self.ArmoryHelper) then
     self.ArmoryHelper:BindViewTargetEvents({
@@ -323,12 +334,13 @@ function M:OnOpened(Duration)
     elseif self.EPreviewSceneType == CommonConst.EPreviewSceneType.PersonInfo then
       self.ArmoryHelper.PersonalPreview = true
     end
-  end
-  local Player = UE4.UGameplayStatics.GetPlayerCharacter(self.ViewUI, 0)
-  if not Player then
+  elseif bRequirePreviewScene then
     return
   end
   self:TryLoadPreviewScene()
+  if bRequirePreviewScene and not self.bPreviewSceneLoaded then
+    return
+  end
   self.UncalculatedTrans = self.PreviewSceneTrans or Player:GetTransform()
   self:UpdateHelperTrans(self.UncalculatedTrans)
   self:HideRealPlayer(true)
@@ -666,6 +678,15 @@ function M:BindEvent(Obj, Events)
   self.OnCharModelChanged = Events.OnCharModelChanged
 end
 
+function M:RestorePreviewEmoIdle()
+  for AnimInstance in pairs(self.SuppressedPreviewEmoIdle or {}) do
+    if IsValid(AnimInstance) then
+      AnimInstance.IsEmoIdleEnable = true
+    end
+  end
+  self.SuppressedPreviewEmoIdle = nil
+end
+
 function M:SetArmoryMontageTag(Tag, bShowOrHideWeapon)
   self.bShowOrHideWeapon = bShowOrHideWeapon
   Tag = Tag or "None"
@@ -680,6 +701,10 @@ function M:SetArmoryMontageTag(Tag, bShowOrHideWeapon)
   local Player = self:GetPlayerActor()
   local PlayerReflection = self:GetReflectionActor(Player)
   if bPlay then
+    if self.bSuppressPreviewEmoIdle then
+      self:RestorePreviewEmoIdle()
+      self.SuppressedPreviewEmoIdle = {}
+    end
     self:ResetActorRotation()
     self.IsMontagePaused = false
     self.bPlaySameMontage = false
@@ -688,6 +713,11 @@ function M:SetArmoryMontageTag(Tag, bShowOrHideWeapon)
     local function SetArmoryTag(PlayerCharacter)
       if not PlayerCharacter then
         return
+      end
+      local AnimInstance = PlayerCharacter.PlayerAnimInstance
+      if self.SuppressedPreviewEmoIdle and IsValid(AnimInstance) and AnimInstance.IsEmoIdleEnable then
+        self.SuppressedPreviewEmoIdle[AnimInstance] = true
+        PlayerCharacter:SetEmoIdleEnabled(false)
       end
       PlayerCharacter.UsingWeapon = nil
       if "Ultra" == Tag and not PlayerCharacter:GetWeaponByWeaponTag(Tag, 1) then
@@ -1042,6 +1072,7 @@ function M:OnDestruct()
   SelfObjCount = SelfObjCount - 1
   GWorld.GameInstance:SetDynamicResolution(self.UIName, false)
   self.bDestructed = true
+  self:RestorePreviewEmoIdle()
   EventManager:RemoveEvent(EventID.OnWindowResized, self)
   EventManager:RemoveEvent(EventID.LoadUI, self)
   EventManager:RemoveEvent(EventID.UnLoadUI, self)
@@ -1090,14 +1121,16 @@ end
 function M:Component_OnDestruct()
 end
 
-function M:ViewTarget()
+function M:ViewTarget(bSkipPlayerRecovery)
   if self.IsControlled or self.bDestructed then
     return
   end
   if not IsValid(self.ArmoryHelper) then
     return
   end
+  self.bSkipPlayerRecoveryOnViewTarget = bSkipPlayerRecovery
   self.ArmoryHelper:ViewTarget()
+  self.bSkipPlayerRecoveryOnViewTarget = nil
 end
 
 function M:OnAfterHelperEndViewTarget(NewTarget)
@@ -1236,9 +1269,11 @@ function M:Init(Params)
     [self.ViewUI] = self.ViewUIId
   }
   self.IsPreviewMode = Params.IsPreviewMode
+  self.bSuppressPreviewEmoIdle = Params.bSuppressPreviewEmoIdle
   self.EPreviewSceneType = Params.EPreviewSceneType
   self.PreviewSceneLocation = Params.PreviewSceneLocation
   self.PreviewInstanceKey = Params.PreviewInstanceKey
+  self.OnDeferredPreviewSceneLoadFailed = Params.OnDeferredPreviewSceneLoadFailed
   self.SkyBoxIndex = Params.SkyBoxIndex
   self.bNeedEndCamera = Params.bNeedEndCamera
   self.Avatar = Params.Avatar or ArmoryUtils:GetAvatar()

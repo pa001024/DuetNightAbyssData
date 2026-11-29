@@ -95,6 +95,29 @@ local function Remove(Comp, Uid)
   Comp.OwnerCharacter:RemovePassiveEffectByDNASeasonAffix(Uid)
 end
 
+local function Recover(Comp)
+  local Map = Comp.PassiveApplied
+  if not Map or not next(Map) then
+    return
+  end
+  local Character = Comp.OwnerCharacter
+  if not IsValid(Character) then
+    return
+  end
+  local Uids = {}
+  for Uid in pairs(Map) do
+    Uids[#Uids + 1] = Uid
+  end
+  table.sort(Uids)
+  for _, Uid in ipairs(Uids) do
+    local PassiveId = Map[Uid]
+    if PassiveId and DataMgr.PassiveEffect[PassiveId] then
+      Character:RemovePassiveEffectByDNASeasonAffix(Uid)
+      Character:AddPassiveEffectByDNASeasonAffix(PassiveId, Uid)
+    end
+  end
+end
+
 function PassiveColumnComponent:OnApplyAffix(Ctx)
   if IsConfigured(Ctx.Row) then
     Library.Guard(self, Ctx.Uid, ColumnName, Apply, self, Ctx)
@@ -103,6 +126,10 @@ end
 
 function PassiveColumnComponent:OnRemoveAffix(Uid)
   Library.Guard(self, nil, ColumnName, Remove, self, Uid)
+end
+
+function PassiveColumnComponent:OnCharacterRecover()
+  Library.Guard(self, nil, ColumnName, Recover, self)
 end
 
 function PassiveColumnComponent:EditorCollectRowInfo(Row, Info)

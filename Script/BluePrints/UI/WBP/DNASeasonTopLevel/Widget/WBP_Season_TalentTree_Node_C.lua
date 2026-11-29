@@ -3,6 +3,7 @@ local UI = require("BluePrints.UI.WBP.DNASeasonTopLevel.Common.DNASeasonTopLevel
 local ipairs = _ENV.ipairs
 local Common = require("BluePrints.UI.WBP.DNASeasonTopLevel.Common.DNASeasonTopLevelCommon")
 local M = Class("BluePrints.UI.BP_EMUserWidget_C")
+local UpgradeClickInterval = 0.35
 
 local function FindChild(Panel, Name)
   if not IsValid(Panel) then
@@ -20,6 +21,7 @@ function M:Initialize(Initializer)
   self.NodeInfo, self.TreeOwner, self.bActivated = nil, nil, nil
   self.BaseStateName, self.bReminding, self.FeedbackAnimation = nil, false, nil
   self.FeedbackCallback, self.FeedbackGeneration = nil, 0
+  self.LastUpgradeClickAt = nil
   self.IconResource, self.bSelected, self.ButtonAnimationNames = nil, nil, nil
 end
 
@@ -138,12 +140,21 @@ function M:Refresh(Info)
   self:ApplyNodeState()
 end
 
-function M:PlayOperationFeedback(Operation)
+function M:PlayOperationFeedback(Operation, RequestedAt)
   local Animation
   if Operation == Common.Operation.Activate then
     Animation = self.UnLock
   elseif Operation == Common.Operation.Upgrade and self.NodeInfo and self.NodeInfo.Style == "L" then
     Animation = self.LevelUp
+    local ClickAt = RequestedAt or UE4.UGameplayStatics.GetRealTimeSeconds(self)
+    local PreviousClickAt = self.LastUpgradeClickAt
+    self.LastUpgradeClickAt = ClickAt
+    if PreviousClickAt and ClickAt - PreviousClickAt < UpgradeClickInterval then
+      return
+    end
+    if IsValid(self.FeedbackAnimation) then
+      return
+    end
   end
   if not IsValid(Animation) then
     return
@@ -176,6 +187,15 @@ function M:CancelOperationFeedback()
       self:UnbindFromAnimationFinished(Animation, {self, Callback})
     end
     self:StopAnimation(Animation)
+    local Effect
+    if Animation == self.UnLock and IsValid(self.Image_Icon) then
+      Effect = FindChild(self.Image_Icon:GetParent(), "FX_Niagara")
+    elseif Animation == self.LevelUp then
+      Effect = self.NiagaraSystemWidget_68
+    end
+    if IsValid(Effect) then
+      Effect:SetAutoActivate(false)
+    end
   end
 end
 
@@ -280,7 +300,7 @@ function M:Destruct()
     self:StopAnimation(self.Remind_Normal)
   end
   StopBaseAnimation(self)
-  self.FeedbackCallback = nil
+  self.LastUpgradeClickAt = nil
   self.BaseStateName, self.bReminding, self.IconResource, self.bSelected, self.ButtonAnimationNames = nil, nil, nil, nil, nil
   self.NodeInfo, self.TreeOwner, self.bActivated = nil, nil, nil
 end

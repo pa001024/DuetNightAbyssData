@@ -467,8 +467,6 @@ function Session:OnRetry(Req)
       return
     end
     CacheExitToRiftMain()
-    self:SetInputBlocked(false)
-    self:CloseWidget()
   end)
 end
 
@@ -496,8 +494,6 @@ function Session:OnGotoFloor(Req)
       return
     end
     CacheExitToRiftMain()
-    self:SetInputBlocked(false)
-    self:CloseWidget()
   end, SquadId)
 end
 
@@ -539,14 +535,6 @@ function Session:OnClosed()
   end
 end
 
-function Session:CloseWidget()
-  local Widget = self.Widget
-  if not Widget then
-    return
-  end
-  Widget:Close()
-end
-
 function M.Open(LogicServerInfo)
   local UIManager = GetUIManager()
   if not UIManager then
@@ -582,6 +570,19 @@ function M.Open(LogicServerInfo)
   end
   M.Current = Instance
   return Widget
+end
+
+function M.OnSettlementBattleEnterFailed(Ret)
+  local Current = M.Current
+  if not Current or not IsValid(Current.Widget) then
+    return false
+  end
+  if not Current.bEntering then
+    return false
+  end
+  Log("服务端进本失败，恢复结算页 Ret=%s", tostring(Ret))
+  Current:OnEnterFailed()
+  return true
 end
 
 function M.OnRankUpdate(RunId)

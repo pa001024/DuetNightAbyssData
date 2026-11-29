@@ -475,7 +475,12 @@ local function BuildDraftFromConvertedCharInfos(CharInfos, WeaponInfos)
   local PreviewCharId = CharInfos[1] and CharInfos[1].RoleId or nil
   local BodyType = ResolveBodyTypeByCharId(PreviewCharId)
   Draft.Camera = BuildRelativeCharacterCamera(WeaponTag, BodyType) or Draft.Camera
-  return Draft, DummyAvatar, WeaponTag
+  return Draft, DummyAvatar, WeaponTag, {
+    CharId = PreviewCharId,
+    CharAppearance = NormalizedChar.AppearanceSuit,
+    WeaponId = NormalizedWeapon and NormalizedWeapon.WeaponId,
+    WeaponAppearance = NormalizedWeapon and NormalizedWeapon.AppearanceInfo
+  }
 end
 
 local function BuildDraftFromArmoryData(RankAccessoryInfo)
@@ -517,6 +522,92 @@ local function ExtractPreviewPayloadUid(Ret)
   return Uid
 end
 
+local function BuildPreviewSnapshot(Uid, bArmory, Draft, Appearance)
+  local Scene = Draft.Scene
+  local SceneId = Scene and Scene.SceneId
+  local Other = Draft.Other
+  return DisplayDraft:Clone({
+    Subject = {
+      Uid = Uid,
+      bArmory = bArmory,
+      Appearance = Appearance,
+      Camera = Draft.Camera,
+      Filter = Other and Other.Filter
+    },
+    Environment = {
+      SceneId = SceneId,
+      MapPath = DisplayConfig:GetScenePath(SceneId),
+      ColorIndex = DisplayConfig:GetSceneColorIndex(SceneId),
+      Light = Scene and Scene.LightParam
+    },
+    Sticker = Other and Other.Sticker
+  })
+end
+
+local function TryReusePreview(Context, Snapshot, Draft)
+  local Previous = Context.AppliedPreview
+  if not Previous or not DisplayDraft:IsEquivalent(Previous.Subject, Snapshot.Subject) then
+    return false
+  end
+  local bSameEnvironment = DisplayDraft:IsEquivalent(Previous.Environment, Snapshot.Environment)
+  if Snapshot.Subject.bArmory then
+    local UI = Context.UI
+    local Armory = UI.DefaultArmoryController
+    return bSameEnvironment and nil ~= Armory and UI.ActorController == Armory and not UI._bDefaultArmoryLevelUnloaded and Armory:IsViewTarget() and IsValid(Armory.ArmoryPlayer)
+  end
+  local Scene = Context.Scene
+  local Controller = Scene.Controller
+  if not (not Scene.bStackCovered and Scene.LastDraft and Controller and not Controller.IsPreviewSuspended and Controller.SceneService:IsSceneReady()) or Controller:GetDeferredEntityBuildResult() ~= true then
+    return false
+  end
+  if not bSameEnvironment and not Controller:ApplySceneSwitch(Draft, true) then
+    return false
+  end
+  Scene.LastDraft = Draft
+  return true
+end
+
+local function FinishPreview(Context, Uid, Snapshot, WeaponTag, Sticker, bApplySticker)
+  Context.PendingPreviewUid = nil
+  Context.PendingPreviewRankInfo = nil
+  Context.AppliedPreview = Snapshot
+  local UI = Context.UI
+  if UI then
+    UI._LastWeaponTag = WeaponTag or UI._LastWeaponTag
+    if bApplySticker and not Context.bBackgroundOnly and UI.ApplyRankingStickerPreview then
+      UI:ApplyRankingStickerPreview(Sticker, Uid)
+    end
+  end
+  return true
+end
+
+local function TrackCustomPreview(Context, Uid, Draft, Snapshot, WeaponTag)
+  local UI = Context.UI
+  local Build = {
+    Draft = Draft,
+    Snapshot = Snapshot,
+    RequestId = Context.PreviewRequestId
+  }
+  Context.BuildingPreview = Build
+  FinishPreview(Context, Uid, nil, WeaponTag, Snapshot.Sticker, true)
+  Context.Scene:AwaitPreviewReady(Draft, function(bReady, bPartial)
+    if not IsValid(UI) or UI._bStackCovered or Context.BuildingPreview ~= Build then
+      return
+    end
+    Context.BuildingPreview = nil
+    if Context.bBackgroundOnly or Build.RequestId ~= Context.PreviewRequestId then
+      return
+    end
+    if bReady then
+      Context.AppliedPreview = Build.Snapshot
+    elseif not bPartial then
+      Context.Scene.Controller:CancelDeferredEntityRebuild()
+      M:HandleRequestFailure(Context, Uid)
+    end
+  end)
+  return true
+end
+
 function M:HandlePreviewPayload(Context, Ret, Source)
   if not (Context and Context.PendingPreviewUid) or type(Ret) ~= "table" then
     return false
@@ -538,73 +629,96 @@ function M:HandlePreviewPayload(Context, Ret, Source)
   end
   local bHasCustomDisplay = type(RankAccessoryInfo) == "table" and "table" == type(RankAccessoryInfo.CharParamGroup)
   local bCustomSource = SourceType == CommonConst.DisplayAppearanceSourceType.PersonalInfoCustom or bHasCustomDisplay
-  local Draft, DummyAvatar, WeaponTag
+  local Draft, DummyAvatar, WeaponTag, Appearance
   if bCustomSource then
     Draft = BuildDraftFromCustomDisplay(RankAccessoryInfo)
     DisplayPersistence:ApplySaveDataToDraft(Draft, RankAccessoryInfo, nil)
-    WeaponTag = nil
+    if type(RankAccessoryInfo) == "table" then
+      Appearance = {
+        Characters = RankAccessoryInfo.CharParamGroup,
+        Pets = RankAccessoryInfo.PetParamGroup,
+        Items = RankAccessoryInfo.ItemParamGroup
+      }
+    end
   else
-    Draft, DummyAvatar, WeaponTag = BuildDraftFromArmoryData(RankAccessoryInfo)
+    Draft, DummyAvatar, WeaponTag, Appearance = BuildDraftFromArmoryData(RankAccessoryInfo)
   end
   if not Draft then
     DebugPrint(TAG .. " V2 build draft failed")
     return false
   end
   local DefaultSlot = not bCustomSource and DisplayDraft:GetCharacterSlot(Draft, 1) or nil
-  if DefaultSlot and DefaultSlot.CharData and type(Context.ShowDefaultPreview) == "function" then
-    local AppliedUid = Context.PendingPreviewUid
-    if not Context.ShowDefaultPreview(DummyAvatar, DefaultSlot.CharData, DefaultSlot.WeaponData, Context.bBackgroundOnly) then
-      return false
-    end
-    Context.PendingPreviewUid = nil
-    Context.PendingPreviewRankInfo = nil
-    if Context.UI then
-      Context.UI._LastWeaponTag = WeaponTag or Context.UI._LastWeaponTag
-      if not Context.bBackgroundOnly and Context.UI.ApplyRankingStickerPreview then
-        Context.UI:ApplyRankingStickerPreview(nil, AppliedUid)
-      end
-    end
-    return true
-  end
-  if "function" == type(Context.HideDefaultPreview) then
-    Context.HideDefaultPreview()
-  end
-  local SavedSceneId = tonumber(type(RankAccessoryInfo) == "table" and RankAccessoryInfo.SceneId or nil)
-  local bKeepCustomScene = bCustomSource and nil ~= SavedSceneId and SavedSceneId > 0
-  if not bKeepCustomScene then
-    local bKeepDraftScene = Context.Scene and Context.Scene.bKeepDraftScene == true
-    if bKeepDraftScene and type(RankAccessoryInfo) == "table" then
-      local KeepSceneId = tonumber(RankAccessoryInfo.SceneId)
-      if KeepSceneId then
-        Draft.Scene = "table" == type(Draft.Scene) and Draft.Scene or {}
-        Draft.Scene.SceneId = KeepSceneId
+  local bArmory = DefaultSlot and DefaultSlot.CharData and type(Context.ShowDefaultPreview) == "function" or false
+  if not bArmory then
+    local SavedSceneId = tonumber(type(RankAccessoryInfo) == "table" and RankAccessoryInfo.SceneId or nil)
+    local bKeepCustomScene = bCustomSource and nil ~= SavedSceneId and SavedSceneId > 0
+    if not bKeepCustomScene then
+      local bKeepDraftScene = Context.Scene and Context.Scene.bKeepDraftScene == true
+      if bKeepDraftScene and SavedSceneId then
+        Draft.Scene.SceneId = SavedSceneId
         if "table" == type(RankAccessoryInfo.LightParam) then
           Draft.Scene.LightParam = RankAccessoryInfo.LightParam
         end
       end
+      ApplyRankingDefaultScene(Draft, bKeepDraftScene)
     end
-    ApplyRankingDefaultScene(Draft, bKeepDraftScene)
-  end
-  if Context.bBackgroundOnly then
-    Draft = Context.Scene:BuildBackgroundDraft(Draft)
-  end
-  local bShown = Context.Scene:Show(Draft)
-  if not bShown then
-    if "LocalAvatar" ~= Source then
-      Context.PendingPreviewUid = nil
-      Context.PendingPreviewRankInfo = nil
+    if Context.bBackgroundOnly then
+      Draft = Context.Scene:BuildBackgroundDraft(Draft)
     end
-    return false
   end
-  local AppliedUid = Context.PendingPreviewUid
-  Context.PendingPreviewUid = nil
-  Context.PendingPreviewRankInfo = nil
-  Context.UI._LastWeaponTag = WeaponTag or Context.UI._LastWeaponTag
-  if not Context.bBackgroundOnly and Context.UI and Context.UI.ApplyRankingStickerPreview then
-    local StickerData = Draft.Other and Draft.Other.Sticker
-    Context.UI:ApplyRankingStickerPreview(StickerData, AppliedUid)
+  local Uid = Context.PendingPreviewUid
+  local Sticker = not bArmory and Draft.Other and Draft.Other.Sticker or nil
+  local Snapshot
+  if Context.Scene and Context.Scene.bKeepDraftScene and not Context.bBackgroundOnly and IsValid(Context.UI) and not Context.UI._bStackCovered then
+    Snapshot = BuildPreviewSnapshot(Uid, bArmory, Draft, Appearance)
+    local Build = Context.BuildingPreview
+    if Build and DisplayDraft:IsEquivalent(Build.Snapshot.Subject, Snapshot.Subject) and DisplayDraft:IsEquivalent(Build.Snapshot.Environment, Snapshot.Environment) then
+      local bStickerChanged = not DisplayDraft:IsEquivalent(Build.Snapshot.Sticker, Snapshot.Sticker)
+      Build.RequestId = Context.PreviewRequestId
+      Build.Snapshot = Snapshot
+      if bStickerChanged then
+        Build.Draft.Other.Sticker = Sticker
+      end
+      return FinishPreview(Context, Uid, nil, WeaponTag, Snapshot.Sticker, bStickerChanged)
+    end
+    if TryReusePreview(Context, Snapshot, Draft) then
+      local bWasHidden = nil ~= Context.HiddenPreview
+      if bWasHidden then
+        Context.UI:ConsumeHiddenRankPreview(true)
+      end
+      local bApplySticker = bWasHidden or not DisplayDraft:IsEquivalent(Context.AppliedPreview.Sticker, Snapshot.Sticker)
+      return FinishPreview(Context, Uid, Snapshot, WeaponTag, Sticker, bApplySticker)
+    end
   end
-  return true
+  Context.BuildingPreview = nil
+  if Context.HiddenPreview then
+    Context.UI:ConsumeHiddenRankPreview(false)
+  end
+  if bArmory then
+    local RequestId = Context.PreviewRequestId
+    if not Context.ShowDefaultPreview(DummyAvatar, DefaultSlot.CharData, DefaultSlot.WeaponData, Context.bBackgroundOnly) then
+      if "Event" == Source and Context.PreviewRequestId == RequestId and Context.PendingPreviewUid == Uid then
+        self:HandleRequestFailure(Context, Uid)
+      end
+      return false
+    end
+  else
+    if "function" == type(Context.HideDefaultPreview) then
+      Context.HideDefaultPreview()
+    end
+    if not Context.Scene:Show(Draft) then
+      Context.AppliedPreview = nil
+      if "LocalAvatar" ~= Source then
+        Context.PendingPreviewUid = nil
+        Context.PendingPreviewRankInfo = nil
+      end
+      return false
+    end
+    if Snapshot then
+      return TrackCustomPreview(Context, Uid, Draft, Snapshot, WeaponTag)
+    end
+  end
+  return FinishPreview(Context, Uid, Snapshot, WeaponTag, Sticker, true)
 end
 
 function M:BuildDraftFromLocalAvatar(Context)
@@ -641,6 +755,8 @@ function M:BuildDraftFromLocalAvatar(Context)
 end
 
 function M:HandleRequestFailure(Context, Uid)
+  Context.BuildingPreview = nil
+  Context.AppliedPreview = nil
   Context.PendingPreviewUid = nil
   Context.PendingPreviewRankInfo = nil
   if IsValid(Context.UI) and Context.UI.OnRankPreviewFailed then

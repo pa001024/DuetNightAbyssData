@@ -1832,57 +1832,57 @@
     {
       "id": 1001,
       "slot": 1,
-      "name": "– Puissance"
+      "name": " – Puissance"
     },
     {
       "id": 1002,
       "slot": 2,
-      "name": "– Raffinement"
+      "name": " – Raffinement"
     },
     {
       "id": 1003,
       "slot": 3,
-      "name": "– Robustesse"
+      "name": " – Robustesse"
     },
     {
       "id": 1004,
       "slot": 4,
-      "name": "– Tranchant"
+      "name": " – Tranchant"
     },
     {
       "id": 1005,
       "slot": 5,
-      "name": "– Perfection"
+      "name": " – Perfection"
     },
     {
       "id": 1006,
       "slot": 6,
-      "name": "– Prestige"
+      "name": " – Prestige"
     },
     {
       "id": 1007,
       "slot": 7,
-      "name": "– Antique"
+      "name": " – Antique"
     },
     {
       "id": 1008,
       "slot": 8,
-      "name": "– Excellence"
+      "name": " – Excellence"
     },
     {
       "id": 1009,
       "slot": 9,
-      "name": "– Massif"
+      "name": " – Massif"
     },
     {
       "id": 1010,
       "slot": 10,
-      "name": "– Mystère"
+      "name": " – Mystère"
     },
     {
       "id": 1011,
       "slot": 11,
-      "name": "– Mystère"
+      "name": " – Mystère"
     }
   ],
   "baseNames": [
@@ -1961,19 +1961,19 @@
     {
       "id": 1013,
       "slot": 5,
-      "name": "Boucles d’oreilles d’érosion marine",
+      "name": "Boucles d’érosion marine",
       "icon": "T_Season_010601"
     },
     {
       "id": 1014,
       "slot": 5,
-      "name": "Boucles d’oreilles de brume marine",
+      "name": "Boucles de brume marine",
       "icon": "T_Season_010603"
     },
     {
       "id": 1015,
       "slot": 5,
-      "name": "Boucles d’oreilles de sirène",
+      "name": "Boucles de sirène",
       "icon": "T_Season_010602"
     },
     {
@@ -7756,7 +7756,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Après un Bond Cyclonique, les dégâts de la prochaine Attaque plongeante augmentent de 900.0%."
+      "desc": "Après un Bond Cyclonique, les dégâts des Attaques plongeantes augmentent de 900.0% pendant 20.0 s."
     },
     {
       "id": 2002,
@@ -7812,7 +7812,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont 25.0% de chances d’appliquer 54.0% de Faiblesse Pyro à la cible pendant 8.0 s."
+      "desc": "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont 25.0% de chances d’appliquer 54.0% de Faiblesse Pyro (Dégâts Pyro reçus augmentés) à la cible pendant 8.0 s."
     },
     {
       "id": 2009,
@@ -7868,7 +7868,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Après avoir utilisé une Compétence ultime, les autres alliés obtiennent 430.0% de Vigueur pendant -1.0 s."
+      "desc": "Après avoir utilisé une Compétence ultime, les autres alliés obtiennent 430.0% de Vigueur et 80.0% de Vitesse de compétence sans limite de durée."
     },
     {
       "id": 3101,
@@ -9081,7 +9081,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Lorsque <H>Flora</> a plus de 36 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les 0.5 s. Lorsque les dégâts de [Symphonie] touchent moins de 3 cibles, elle obtient 9 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
+      "desc": "Le niveau de la compétence de combat de <H>Flora</> augmente de 10. Lorsque Flora a plus de 36 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les 0.5 s. Lorsque les dégâts de [Symphonie] touchent moins de 3 cibles, elle obtient 9 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
       "charIds": [
         1102
       ]
@@ -9097,7 +9097,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Les effets de [Chasse lunaire] et [Éclipse solaire] déclenchés par [Lamentation entrelacée] de <H>Dame Nifle</> peuvent être renforcés par [Requiem de la Mer du Silence]. De plus, chaque déclenchement de [Lamentation entrelacée] a 60 % de chances d’augmenter de 1 le nombre d’utilisations possibles de [Chasse lunaire] ou [Éclipse solaire] pendant [Rite funéraire], et de prolonger [Rite funéraire] de 0,5 s.",
+      "desc": "Le niveau de la compétence passive de <H>Dame Nifle</> augmente de 10. Les effets de [Chasse lunaire] et [Éclipse solaire] déclenchés par [Lamentation entrelacée] peuvent être renforcés par [Requiem de la Mer du Silence]. De plus, chaque déclenchement de [Lamentation entrelacée] a 60 % de chances d’augmenter de 1 le nombre d’utilisations possibles de [Chasse lunaire] ou [Éclipse solaire] pendant [Rite funéraire], et de prolonger [Rite funéraire] de 0,5 s.",
       "charIds": [
         1502
       ]
@@ -9113,7 +9113,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Après avoir utilisé [Éclipse solaire], <H>Dame Nifle</> ne passe plus à [Chasse lunaire].",
+      "desc": "Le niveau de la compétence de combat de <H>Dame Nifle</> augmente de 10. Après avoir utilisé [Éclipse solaire], elle ne passe plus à [Chasse lunaire].",
       "charIds": [
         1502
       ]
@@ -9129,7 +9129,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Les dégâts de [Chasse lunaire] de <H>Dame Nifle</> augmentent de 150.0%. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
+      "desc": "Le niveau de la compétence de combat de <H>Dame Nifle</> augmente de 10. Les dégâts de [Chasse lunaire] augmentent de 150.0%. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
       "charIds": [
         1502
       ]
@@ -9167,7 +9167,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "L’effet de [« Par une belle journée »] de <H>Fina</> est modifié : consomme une quantité de munitions du chargeur correspondant à 10.0% des [Munitions max] de l’arme à distance (maximum 5 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × 34.0%]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de 3.0% (bonus indépendant), jusqu’à 10 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les 0.5 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide, et le bonus de dégâts est alors réinitialisé.",
+      "desc": "Le niveau de la compétence de combat de <H>Fina</> augmente de 10. L’effet de [« Par une belle journée »] est modifié : consomme une quantité de munitions du chargeur correspondant à 10.0% des [Munitions max] de l’arme à distance (maximum 5 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × 34.0%]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de 3.0% (bonus indépendant), jusqu’à 10 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les 0.5 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide, et le bonus de dégâts est alors réinitialisé.",
       "charIds": [
         1801
       ]
@@ -9194,7 +9194,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "L’effet de [Goûter endiablé] de <H>Fina</> est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, 20.0% de Dégâts supplémentaires pour chacun des quatre attributs correspondants, sous la forme d’un bonus unique. Toutes les 2.0 s, chacun inflige 267.0% Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
+      "desc": "Le niveau de la compétence ultime de <H>Fina</> augmente de 10. L’effet de [Goûter endiablé] est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, 20.0% de Dégâts supplémentaires pour chacun des quatre attributs correspondants, sous la forme d’un bonus unique. Toutes les 2.0 s, chacun inflige 267.0% Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
       "charIds": [
         1801
       ]
@@ -9210,7 +9210,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "À chaque attaque d’[Aurelia] de <H>Rebecca</>, il y a 30.0% de chances d’infliger des Dégâts Hydro supplémentaires aux ennemis dans la zone, avec un multiplicateur de dégâts de 12000.0%.",
+      "desc": "Le niveau de la compétence de combat de <H>Rebecca</> augmente de 10. À chaque attaque d’[Aurelia], il y a 30.0% de chances d’infliger des Dégâts Hydro supplémentaires aux ennemis dans la zone, avec un multiplicateur de dégâts de 12000.0%.",
       "charIds": [
         2101
       ]
@@ -9226,7 +9226,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "La limite du bonus de Puissance de compétence conféré par [Thérapie des neuf aiguilles] de <H>Fushu</> est supprimée.",
+      "desc": "Le niveau de la compétence ultime de <H>Fushu</> augmente de 10. La limite du bonus de Puissance de compétence conféré par [Thérapie des neuf aiguilles] est supprimée.",
       "charIds": [
         2401
       ]
@@ -9242,7 +9242,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Lorsque <H>Fushu</> utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à 3.4% de sa Puissance de compétence.",
+      "desc": "Le niveau de la compétence ultime de <H>Fushu</> augmente de 10. Lorsque Fushu utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à 3.4% de sa Puissance de compétence.",
       "charIds": [
         2401
       ]
@@ -9276,7 +9276,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Le [Nettoyage thermique] de <H>Hilda</> ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à 0.2 et leur multiplicateur de dégâts à 903.6%.",
+      "desc": "Le niveau de la compétence ultime d’<H>Hilda</> augmente de 10. [Nettoyage thermique] ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à 0.2 et leur multiplicateur de dégâts à 903.6%.",
       "charIds": [
         3102
       ]
@@ -9292,7 +9292,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Pendant [Colère raffinée] de <H>Hilda</>, les dégâts infligés augmentent de 200.0% et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
+      "desc": "Le niveau de la compétence passive d’<H>Hilda</> augmente de 10. Pendant [Colère raffinée], les dégâts infligés augmentent de 200.0% et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
       "charIds": [
         3102
       ]
@@ -9319,7 +9319,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de 319.3%, 408.9% et 508.2% par rapport à ceux des petites [Tourelles félines].",
+      "desc": "Le niveau de la compétence ultime de <H>Katya</> augmente de 10. L’effet de [Tourelles félines, à l’attaque !] est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de 319.3%, 408.9% et 508.2% par rapport à ceux des petites [Tourelles félines].",
       "charIds": [
         3203
       ]
@@ -9335,7 +9335,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à 300.0, les dégâts infligés par une [Tourelle féline] consomment 1.0 cumuls de [Désordre Pyro] sur la cible pour lui infliger 700.0% de Dégâts de Surabondance Pyro supplémentaires.",
+      "desc": "Le niveau de la compétence passive de <H>Katya</> augmente de 10. L’effet des [Tourelles félines] est renforcé : lorsque l’[Inspiration destructrice] est supérieure à 300.0, les dégâts infligés par une [Tourelle féline] consomment 1.0 cumuls de [Désordre Pyro] sur la cible pour lui infliger 700.0% de Dégâts de Surabondance Pyro supplémentaires.",
       "charIds": [
         3203
       ]
@@ -9351,7 +9351,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Lorsque <H>Yuming</> utilise [Fracas étoilé] ou [Fracas astral], 24 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent 100.0% de la DÉF de la cible et tous les points de Combo sont consommés.",
+      "desc": "Le niveau de la compétence de combat de <H>Yuming</> augmente de 10. Lorsque Yuming utilise [Fracas étoilé] ou [Fracas astral], 24 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent 100.0% de la DÉF de la cible et tous les points de Combo sont consommés.",
       "charIds": [
         4201
       ]

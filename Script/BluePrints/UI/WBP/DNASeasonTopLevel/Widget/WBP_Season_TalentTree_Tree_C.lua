@@ -168,7 +168,7 @@ function M:RefreshLines()
   end
 end
 
-function M:PlayOperationFeedback(Result)
+function M:PlayOperationFeedback(Result, RequestedAt)
   if not self.Info or self.Info.SeasonId ~= Result.SeasonId then
     return
   end
@@ -186,7 +186,7 @@ function M:PlayOperationFeedback(Result)
     return
   end
   self.LastFeedbackKey = Key
-  Node:PlayOperationFeedback(Result.Operation)
+  Node:PlayOperationFeedback(Result.Operation, RequestedAt)
   if Result.Operation == "Activate" then
     for _, Edge in ipairs(self.Info.Edges) do
       if Edge.bActivated and (Edge.FromId == Result.NodeId or Edge.ToId == Result.NodeId) then

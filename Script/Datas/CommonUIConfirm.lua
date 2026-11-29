@@ -1691,6 +1691,13 @@ return ReadOnly("CommonUIConfirm", {
     InteractiveFailMsg = "UI_EXPLORE_KEY",
     TalkTriggerId = 608001
   },
+  [70004] = {
+    ConfirmText = "UI_EXPLORE_BOX_1",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Box",
+    Id = 70004,
+    InteractiveAngle = 360,
+    InteractiveRadius = 300
+  },
   [70796] = {
     ConfirmText = "UI_Pan_Push",
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",

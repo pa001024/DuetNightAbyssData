@@ -1,2 +1,0 @@
-local RegionUtils = {}
-return RegionUtils
