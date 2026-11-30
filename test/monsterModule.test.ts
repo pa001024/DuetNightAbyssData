@@ -36,3 +36,28 @@ describe("Monster DNASeason 裂隙单位", () => {
         expect(gallery?.source).toEqual(["gallery"])
     })
 })
+
+describe("Monster 季节变体属性", () => {
+    test("SeasonBattleRoleId 仅导出与基础不同的字段", async () => {
+        const monsters = await buildMonsters()
+        const byId = new Map(monsters.map(item => [item.id, item]))
+        // 7009001：基础 def 200/es 136/hp 163，季节行 700900101 为 def 300/es 1177/hp 719，atk/tn 相同。
+        const zhiren = byId.get(7009001)
+        expect(zhiren?.s).toEqual({ def: 300, es: 1177, hp: 719 })
+        expect(zhiren?.s).not.toHaveProperty("atk")
+        expect(zhiren?.s).not.toHaveProperty("tn")
+    })
+
+    test("季节属性与基础完全相同的怪物不输出 s", async () => {
+        const monsters = await buildMonsters()
+        for (const item of monsters) {
+            if (item.s !== undefined) expect(Object.keys(item.s).length).toBeGreaterThan(0)
+        }
+    })
+
+    test("无 SeasonBattleRoleId 的怪物不输出 s", async () => {
+        const monsters = await buildMonsters()
+        const gallery = monsters.find(item => item.id === 115)
+        expect(gallery).not.toHaveProperty("s")
+    })
+})

@@ -239,6 +239,26 @@ export function monsterModule(ctx: ModuleContext): VNodeTree {
             hp: battle.MaxHp ?? 0,
             tn: battle.TN ?? 0,
         }
+        // 季节变体战斗属性：SeasonBattleRoleId 指向 BattleMonster 中的季节行，
+        // 仅导出与基础 BattleRoleId 不同的字段；全部相同则省略 s。
+        const seasonRoleId = Number(monster.SeasonBattleRoleId)
+        if (seasonRoleId) {
+            const seasonBattle = row(ctx, "BattleMonster", seasonRoleId)
+            if (seasonBattle) {
+                const diff: Record<string, number> = {}
+                for (const [statKey, battleKey] of [
+                    ["atk", "ATK"],
+                    ["def", "DEF"],
+                    ["es", "MaxES"],
+                    ["hp", "MaxHp"],
+                    ["tn", "TN"],
+                ] as const) {
+                    const value = seasonBattle[battleKey]
+                    if (typeof value === "number" && value !== battle[battleKey]) diff[statKey] = value
+                }
+                if (Object.keys(diff).length > 0) output.s = diff
+            }
+        }
         const icon = iconFor(ctx, monster, modelToIcon)
         if (icon) output.icon = icon
         if (!output.t) delete output.t
