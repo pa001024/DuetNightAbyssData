@@ -244,6 +244,30 @@ local DevServerList = {
     name = "(1.7geili)海外给力服",
     port = 8000
   },
+  [70001] = {
+    area = "China",
+    branch = "1.8",
+    hostnum = 70001,
+    ip = "47.111.169.7",
+    name = "(1.8)先遣测试服",
+    port = 25100
+  },
+  [70002] = {
+    area = "Asian",
+    branch = "1.8",
+    hostnum = 70002,
+    ip = "101.32.100.102",
+    name = "(1.8)Asia",
+    port = 25200
+  },
+  [70003] = {
+    area = "America",
+    branch = "1.8",
+    hostnum = 70003,
+    ip = "43.130.78.193",
+    name = "(1.8)America",
+    port = 25300
+  },
   [80001] = {
     area = "China",
     branch = "1.8",

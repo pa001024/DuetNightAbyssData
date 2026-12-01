@@ -182,42 +182,21 @@ local function AngleFromHorizontal(From, To)
   return Degrees
 end
 
-local function ShouldStartItemDrag(From, To, Elapsed, bAlreadyScrolling, RecentFrom, PointerEvent)
+local function ShouldStartItemDrag(From, To, Elapsed)
   local bHorizontal = AngleFromHorizontal(From, To) < SeasonBagCommon.DragHorizontalAngle
-  if bAlreadyScrolling and RecentFrom and PointerEvent and UE4.UUIFunctionLibrary.HasTraveledFarEnoughToTriggerDrag(PointerEvent, RecentFrom) then
-    bHorizontal = bHorizontal or AngleFromHorizontal(RecentFrom, To) < SeasonBagCommon.DragHorizontalAngle
-  end
-  local bLongPress = not bAlreadyScrolling and Elapsed >= SeasonBagCommon.DragLongPressTime
+  local bLongPress = Elapsed >= SeasonBagCommon.DragLongPressTime
   return bHorizontal or bLongPress
 end
 
-local function HandleDeferredListDrag(Widget, PointerEvent, DragKey)
-  if not (Widget.bDeferListDrag and Widget.bEnableDrag and Widget:HasMouseCapture()) or not Widget.MouseDownPos then
-    return nil
-  end
-  local Pos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(PointerEvent)
-  local bTraveled = UE4.UUIFunctionLibrary.HasTraveledFarEnoughToTriggerDrag(PointerEvent, Widget.MouseDownPos)
-  if not bTraveled and not Widget.bListScrollGesture then
-    return nil
-  end
-  local Elapsed = UE4.UGameplayStatics.GetRealTimeSeconds(Widget) - (Widget.MouseDownTime or 0)
-  local Last = Widget.LastScrollPos or Widget.MouseDownPos
-  if bTraveled and ShouldStartItemDrag(Widget.MouseDownPos, Pos, Elapsed, Widget.bListScrollGesture, Last, PointerEvent) then
-    Widget.bDeferListDrag = false
-    Widget.bListScrollGesture = false
-    Widget.bListDragGesture = false
-    Widget.bTouchGesture = true
-    Widget.LastScrollPos = nil
-    return UE4.UWidgetBlueprintLibrary.DetectDragIfPressed(PointerEvent, Widget, DragKey)
-  end
-  if not bTraveled then
+local function HandleDeferredListDrag(Widget, PointerEvent)
+  if not (Widget.bDeferListDrag and Widget.bEnableDrag and Widget:HasMouseCapture()) or not Widget.LastScrollPos then
     return nil
   end
   if not Widget.bListScrollGesture then
-    Widget.bListScrollGesture = true
-    Widget.bTouchGesture = true
+    return nil
   end
-  ScrollOwnerListByDelta(Widget, Pos.Y - Last.Y)
+  local Pos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(PointerEvent)
+  ScrollOwnerListByDelta(Widget, Pos.Y - Widget.LastScrollPos.Y)
   Widget.LastScrollPos = Pos
   return UE4.UWidgetBlueprintLibrary.Handled()
 end
@@ -661,6 +640,7 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   self.bListScrollGesture = false
   self.LastScrollPos = nil
   self.bTouchGesture = false
+  self.bTouchListDrag = false
   if self.bEnableDrag then
     self.bDragStarted = false
     self.MouseDownPos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(MouseEvent)
@@ -678,12 +658,12 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   if UIUtils.IsGamepadInput() then
     return UE4.UWidgetBlueprintLibrary.SetUserFocus(UE4.UWidgetBlueprintLibrary.Handled(), self)
   end
-  if bCapture and ShouldDeferListDrag(self) then
-    self.bDeferListDrag = true
-    self.LastScrollPos = self.MouseDownPos
-    return UE4.UWidgetBlueprintLibrary.CaptureMouse(UE4.UWidgetBlueprintLibrary.Handled(), self)
-  end
   if bCapture then
+    self.bDeferListDrag = true == ShouldDeferListDrag(self)
+    self.bTouchListDrag = self.bDeferListDrag
+    if self.bDeferListDrag then
+      self.LastScrollPos = self.MouseDownPos
+    end
     local DetectReply = UE4.UWidgetBlueprintLibrary.DetectDragIfPressed(MouseEvent, self, UE4.EKeys.LeftMouseButton)
     return UE4.UWidgetBlueprintLibrary.CaptureMouse(DetectReply, self)
   end
@@ -702,6 +682,7 @@ function M:OnMouseButtonUp(MyGeometry, MouseEvent)
   self.bDeferListDrag = false
   self.bListScrollGesture = false
   self.LastScrollPos = nil
+  self.bTouchListDrag = false
   if bGesture then
     self.bMouseButtonDown = false
     self.bListDragGesture = false
@@ -737,7 +718,6 @@ end
 function M:OnMouseCaptureLost()
   RecycleInput.Cancel(self)
   self.bDeferListDrag = false
-  self.bListScrollGesture = false
   self.LastScrollPos = nil
   local Bag = BagPanel(self)
   if Bag and Bag.OnBagTipsPressReleased then
@@ -752,7 +732,7 @@ end
 function M:OnMouseMove(MyGeometry, MouseEvent)
   RecycleInput.CancelTouchOnMove(self, MouseEvent)
   if self.bDeferListDrag then
-    return HandleDeferredListDrag(self, MouseEvent, UE4.EKeys.LeftMouseButton) or UE4.UWidgetBlueprintLibrary.Unhandled()
+    return HandleDeferredListDrag(self, MouseEvent) or UE4.UWidgetBlueprintLibrary.Unhandled()
   end
   if not (self.bEnableDrag and self:HasMouseCapture()) or not self.MouseDownPos then
     return UE4.UWidgetBlueprintLibrary.Unhandled()
@@ -775,7 +755,14 @@ function M:OnDragDetected(MyGeometry, PointerEvent)
   if self.bListDragGesture and self.MouseDownPos and not IsOwnerListScrollDisabled(self) then
     local Pos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(PointerEvent)
     local Elapsed = UE4.UGameplayStatics.GetRealTimeSeconds(self) - (self.MouseDownTime or 0)
-    if not ShouldStartItemDrag(self.MouseDownPos, Pos, Elapsed) then
+    local bLatched = self.bTouchListDrag and self.bListScrollGesture
+    if bLatched or not ShouldStartItemDrag(self.MouseDownPos, Pos, Elapsed) then
+      if self.bTouchListDrag then
+        self.bListScrollGesture = true
+        self.bTouchGesture = true
+        self.bVisualPressed = false
+        self:ApplyVisualState(true)
+      end
       return nil
     end
   end

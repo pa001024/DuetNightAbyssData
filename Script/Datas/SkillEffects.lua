@@ -23318,6 +23318,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 601403
   },
   [601404] = {
+    NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_400_360_OtFr",
     TaskId = 601404
   },

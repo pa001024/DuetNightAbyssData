@@ -584,12 +584,23 @@ function M:SyncBagTipsFavorite()
   end
 end
 
+local function ResetPanelVisual(Widget, bShow, Opacity)
+  if not IsValid(Widget) then
+    return
+  end
+  Widget:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  Widget:SetRenderOpacity(Opacity)
+  Widget:SetRenderTranslation(UE4.FVector2D(0, 0))
+  Widget:SetRenderScale(UE4.FVector2D(1, 1))
+end
+
 function M:ApplyPanelMotion(State)
   local bLeftOpen = State.LeftPanel ~= SeasonBagCommon.LeftPanel.None
   local bEquipping = State.RightPanel == SeasonBagCommon.RightPanel.Equipping
   if self.ActiveBagTips and (State.LeftPanel ~= self.ShownLeftPanel or self.ShownRightPanel ~= nil and self.ShownRightPanel ~= State.RightPanel) then
     self:CloseBagTips()
   end
+  local bFirstApply = self.ShownLeftPanel == nil
   local bShownLeftOpen = self.ShownLeftPanel ~= nil and self.ShownLeftPanel ~= SeasonBagCommon.LeftPanel.None
   self.ShownLeftPanel = State.LeftPanel
   if bLeftOpen ~= bShownLeftOpen then
@@ -614,15 +625,16 @@ function M:ApplyPanelMotion(State)
       local TitleName = bLeftOpen and GText("UI_EquipCraft_Title") or self:GetMainTitleName()
       self.TopTab:UpdateTopTitle(TitleName)
     end
+  elseif bFirstApply then
+    self:StopPanelAnimation(self.Craftstash_In)
+    self:StopPanelAnimation(self.Craftstash_Out)
+    ResetPanelVisual(self.Parts.CraftStash, false, 1)
   end
   if self.ShownRightPanel == nil then
-    local Normal = bEquipping and self.Equipping_Normal or self.Backpack_Normal
-    if IsValid(Normal) then
-      self:PlayAnimation(Normal)
-    else
-      SeasonBagUI.Show(self.Parts.Backpack, not bEquipping)
-      SeasonBagUI.Show(self.Parts.Equipping, bEquipping)
-    end
+    self:StopPanelAnimation(self.Equipping_In)
+    self:StopPanelAnimation(self.Backpack_In)
+    ResetPanelVisual(self.Parts.Backpack, not bEquipping, 1)
+    ResetPanelVisual(self.Parts.Equipping, bEquipping, 1)
     self:ApplySideTabSelection(bEquipping, false)
     self.ShownRightPanel = State.RightPanel
   elseif self.ShownRightPanel ~= State.RightPanel then
@@ -670,7 +682,9 @@ function M:ApplySideTabMotion(State)
     end
   else
     self:StopPanelAnimation(self.SideTab_In)
-    if bFirstApply or not IsValid(self.SideTab_Out) then
+    if bFirstApply then
+      ResetPanelVisual(SideTab, false, 1)
+    elseif not IsValid(self.SideTab_Out) then
       SeasonBagUI.Show(SideTab, false)
     else
       self:PlayAnimation(self.SideTab_Out)
@@ -1220,6 +1234,7 @@ function M:Close()
   if IsValid(self.Out) and not bReturnActivity then
     self.Auto_Out = self.Out
   end
+  ResetPanelVisual(self.Parts.CraftStash, false, 1)
   M.Super.Close(self)
 end
 

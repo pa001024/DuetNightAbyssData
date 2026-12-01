@@ -948,16 +948,16 @@ local Data = {
           TextMapContent = "水属性伤害提升"
         },
         Attr_WeaponATKModifierRate_CMelee_Name = {
-          TextMapContent = "普通近战武器基础攻击力"
+          TextMapContent = "普通近战武器攻击力"
         },
         Attr_WeaponATKModifierRate_CRanged_Name = {
-          TextMapContent = "普通远程武器基础攻击力"
+          TextMapContent = "普通远程武器攻击力"
         },
         Attr_WeaponATKModifierRate_UMelee_Name = {
-          TextMapContent = "同律近战武器基础攻击力"
+          TextMapContent = "同律近战武器攻击力"
         },
         Attr_WeaponATKModifierRate_URanged_Name = {
-          TextMapContent = "同律远程武器基础攻击力"
+          TextMapContent = "同律远程武器攻击力"
         },
         Attr_WeaponCRDModifierRate_CMelee_Name = {
           TextMapContent = "普通近战武器暴击伤害"
@@ -87181,103 +87181,103 @@ local Data = {
           TextMapContent = "通关螺旋迷境30层开启梦魇迷境"
         },
         UI_Unlock_Des_RiftLayers_1 = {
-          TextMapContent = "通关任意螺旋迷镜5层"
+          TextMapContent = "通关任意螺旋迷境5层"
         },
         UI_Unlock_Des_RiftLayers_10 = {
-          TextMapContent = "通关任意螺旋迷镜50层"
+          TextMapContent = "通关任意螺旋迷境50层"
         },
         UI_Unlock_Des_RiftLayers_11 = {
-          TextMapContent = "通关任意螺旋迷镜55层"
+          TextMapContent = "通关任意螺旋迷境55层"
         },
         UI_Unlock_Des_RiftLayers_12 = {
-          TextMapContent = "通关任意螺旋迷镜60层"
+          TextMapContent = "通关任意螺旋迷境60层"
         },
         UI_Unlock_Des_RiftLayers_13 = {
-          TextMapContent = "通关任意螺旋迷镜65层"
+          TextMapContent = "通关任意螺旋迷境65层"
         },
         UI_Unlock_Des_RiftLayers_14 = {
-          TextMapContent = "通关任意螺旋迷镜70层"
+          TextMapContent = "通关任意螺旋迷境70层"
         },
         UI_Unlock_Des_RiftLayers_15 = {
-          TextMapContent = "通关任意螺旋迷镜75层"
+          TextMapContent = "通关任意螺旋迷境75层"
         },
         UI_Unlock_Des_RiftLayers_16 = {
-          TextMapContent = "通关任意螺旋迷镜80层"
+          TextMapContent = "通关任意螺旋迷境80层"
         },
         UI_Unlock_Des_RiftLayers_18 = {
-          TextMapContent = "通关任意螺旋迷镜90层"
+          TextMapContent = "通关任意螺旋迷境90层"
         },
         UI_Unlock_Des_RiftLayers_2 = {
-          TextMapContent = "通关任意螺旋迷镜10层"
+          TextMapContent = "通关任意螺旋迷境10层"
         },
         UI_Unlock_Des_RiftLayers_20 = {
-          TextMapContent = "通关任意螺旋迷镜100层"
+          TextMapContent = "通关任意螺旋迷境100层"
         },
         UI_Unlock_Des_RiftLayers_21 = {
-          TextMapContent = "通关任意螺旋迷镜105层"
+          TextMapContent = "通关任意螺旋迷境105层"
         },
         UI_Unlock_Des_RiftLayers_23 = {
-          TextMapContent = "通关任意螺旋迷镜115层"
+          TextMapContent = "通关任意螺旋迷境115层"
         },
         UI_Unlock_Des_RiftLayers_24 = {
-          TextMapContent = "通关任意螺旋迷镜104层"
+          TextMapContent = "通关任意螺旋迷境104层"
         },
         UI_Unlock_Des_RiftLayers_25 = {
-          TextMapContent = "通关任意螺旋迷镜125层"
+          TextMapContent = "通关任意螺旋迷境125层"
         },
         UI_Unlock_Des_RiftLayers_26 = {
-          TextMapContent = "通关任意螺旋迷镜108层"
+          TextMapContent = "通关任意螺旋迷境108层"
         },
         UI_Unlock_Des_RiftLayers_28 = {
-          TextMapContent = "通关任意螺旋迷镜112层"
+          TextMapContent = "通关任意螺旋迷境112层"
         },
         UI_Unlock_Des_RiftLayers_29 = {
-          TextMapContent = "通关任意螺旋迷镜145层"
+          TextMapContent = "通关任意螺旋迷境145层"
         },
         UI_Unlock_Des_RiftLayers_3 = {
-          TextMapContent = "通关任意螺旋迷镜15层"
+          TextMapContent = "通关任意螺旋迷境15层"
         },
         UI_Unlock_Des_RiftLayers_30 = {
-          TextMapContent = "通关任意螺旋迷镜116层"
+          TextMapContent = "通关任意螺旋迷境116层"
         },
         UI_Unlock_Des_RiftLayers_31 = {
-          TextMapContent = "通关任意螺旋迷镜155层"
+          TextMapContent = "通关任意螺旋迷境155层"
         },
         UI_Unlock_Des_RiftLayers_32 = {
-          TextMapContent = "通关任意螺旋迷镜120层"
+          TextMapContent = "通关任意螺旋迷境120层"
         },
         UI_Unlock_Des_RiftLayers_34 = {
-          TextMapContent = "通关任意螺旋迷镜124层"
+          TextMapContent = "通关任意螺旋迷境124层"
         },
         UI_Unlock_Des_RiftLayers_35 = {
-          TextMapContent = "通关任意螺旋迷镜175层"
+          TextMapContent = "通关任意螺旋迷境175层"
         },
         UI_Unlock_Des_RiftLayers_36 = {
-          TextMapContent = "通关任意螺旋迷镜128层"
+          TextMapContent = "通关任意螺旋迷境128层"
         },
         UI_Unlock_Des_RiftLayers_38 = {
-          TextMapContent = "通关任意螺旋迷镜132层"
+          TextMapContent = "通关任意螺旋迷境132层"
         },
         UI_Unlock_Des_RiftLayers_4 = {
-          TextMapContent = "通关任意螺旋迷镜20层"
+          TextMapContent = "通关任意螺旋迷境20层"
         },
         UI_Unlock_Des_RiftLayers_40 = {
-          TextMapContent = "通关任意螺旋迷镜136层"
+          TextMapContent = "通关任意螺旋迷境136层"
         },
         UI_Unlock_Des_RiftLayers_5 = {
-          TextMapContent = "通关任意螺旋迷镜25层"
+          TextMapContent = "通关任意螺旋迷境25层"
         },
         UI_Unlock_Des_RiftLayers_6 = {
-          TextMapContent = "通关任意螺旋迷镜30层"
+          TextMapContent = "通关任意螺旋迷境30层"
         },
         UI_Unlock_Des_RiftLayers_7 = {
-          TextMapContent = "通关任意螺旋迷镜35层"
+          TextMapContent = "通关任意螺旋迷境35层"
         },
         UI_Unlock_Des_RiftLayers_8 = {
-          TextMapContent = "通关任意螺旋迷镜40层"
+          TextMapContent = "通关任意螺旋迷境40层"
         },
         UI_Unlock_Des_RiftLayers_9 = {
-          TextMapContent = "通关任意螺旋迷镜45层"
+          TextMapContent = "通关任意螺旋迷境45层"
         },
         UI_Unlock_Reward = {
           TextMapContent = "解锁奖励"
